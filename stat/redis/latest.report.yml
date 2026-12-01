@@ -7,7 +7,7 @@ about:
   latestVersion: "8.12.0"
   latestRelease: "8.12.0"
   latestPrerelease: "8.12-rc3"
-  collectedAt: 2026-11-29T05:42:04Z
+  collectedAt: 2026-11-30T06:17:23Z
 timeline:
   created: 2009-03-21
   lastCommit: 2026-11-27
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-22
   lastPrerelease: 2026-11-12
 popularity:
-  star: 77741
-  watcher: 2511
-  fork: 24974
+  star: 77791
+  watcher: 2512
+  fork: 24978
   release: 166
   contributor: 866
-  pullRequest: 8705
-  issue: 7201
+  pullRequest: 8708
+  issue: 7202
 language:
   C: 10321358
   Tcl: 5013531
@@ -35,63 +35,63 @@ language:
 totalBytes: 15790783
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 3
-    mergedPR: 64
-    openPR: 93
+    mergedPR: 62
+    openPR: 94
     closedIssue: 24
-    openIssue: 51
+    openIssue: 49
     commit: 107
   last60d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 11
     mergedPR: 164
-    openPR: 168
+    openPR: 170
     closedIssue: 37
-    openIssue: 74
+    openIssue: 75
     commit: 244
   last90d:
-    since: 2026-08-31
+    since: 2026-09-01
     release: 16
-    mergedPR: 225
-    openPR: 215
+    mergedPR: 222
+    openPR: 217
     closedIssue: 48
-    openIssue: 88
+    openIssue: 89
     commit: 298
   last180d:
-    since: 2026-06-02
+    since: 2026-06-03
     release: 37
-    mergedPR: 398
-    openPR: 285
+    mergedPR: 397
+    openPR: 287
     closedIssue: 98
-    openIssue: 120
+    openIssue: 121
     commit: 503
   last360d:
-    since: 2025-12-04
+    since: 2025-12-05
     release: 58
     mergedPR: 709
-    openPR: 365
+    openPR: 368
     closedIssue: 165
-    openIssue: 169
+    openIssue: 170
     commit: 873
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 92
     mergedPR: 1121
-    openPR: 428
+    openPR: 430
     closedIssue: 307
-    openIssue: 316
+    openIssue: 317
     commit: 1184
 total:
   release: 166
   mergedPR: 5020
-  openPR: 829
+  openPR: 832
   closedIssue: 4871
-  openIssue: 2330
+  openIssue: 2331
   commit: 13479
 ---
 path: /home/runner/.x-repo/github.com/redis/redis
-collectedAt: 2026-11-29T05:42:28Z
+collectedAt: 2026-11-30T06:17:48Z
 loc:
   C:
     code: 262405
@@ -419,4 +419,4 @@ checks:
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
 ---
-{"id":454445221,"author":{"login":"YaacovHazan","id":31382944,"node_id":"MDQ6VXNlcjMxMzgyOTQ0","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAJhcs4bFkil","tag_name":"8.12.0","target_commitish":"8.12","name":"8.12.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-22T12:33:24Z","updated_at":"2026-11-22T12:51:56Z","published_at":"2026-11-22T12:50:51Z","assets":[{"id":779061956,"node_id":"RA_kwDOAAJhcs4ub4rE","name":"redis-full-8.12.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":24314056,"digest":"sha256:e9d9fb3a6e62960f064f5281fcb42e99692d2c420701d151fbe4327ff57e30bd","download_count":803,"created_at":"2026-11-22T12:51:55Z","updated_at":"2026-11-22T12:51:56Z"}],"body":"This is the General Availability release of Redis 8.12 in Redis Open Source.\r\n\r\n### Major changes compared to 8.10\r\n\r\n- Compressed bitmaps — Integrated redis-roaring into Redis core for lower memory usage and faster bitmap operations. \r\nSpecial thanks to Antonio Viggiano, the original creator of redis-roaring, for contributing this capability!\r\n- Substantial memory reduction for large sorted set with a new B+ tree encoding \r\n- New command: `BITRANGEINTARRAY` equivalent to redis-roaring’s `R.RANGEINTARRAY`, to return set bit offsets within a specified range\r\n- Set member expiration: New commands: `SEXPIRE`,`SPEXPIRE`,`SEXPIREAT`,`SPEXPIREAT` - set expiration of a Set member; `STTL`, `SPTTL`, `SEXPIRETIME`,`SPEXPIRETIME` - retrieve remaining TTLs or expiration timestamps; `SETPERSIST` - remove the expiration of members \r\n- New command: `BLESS` - avoid eviction of specified keys\r\n- New commands: `ZMOVE`, `BZMOVE` and ‘ZMOVEMEMBER‘ - atomic sorted-set moves for end-of-set batches and destination conditions \r\n- Count-min-sketch extensions\r\n- Auto create JSON deep path\r\n- Opt-in SQ8 new compression is now available for HNSW vector indexes\r\n- `CLUSTER MIGRATION STATUS` now reports progress for both the snapshot and incremental migration phases\r\n- Redis query engine: `FT.ALTER` avoids unnecessary document reindexing during schema additions\r\n- Redis query engine: `EXPLAINSCORE` is now supported for `FT.HYBRID`\r\n- Redis query engine: `RETURN_STRICT` timeout handling is now enabled for local `FT.HYBRID` execution\r\n\r\n### Bug fixes (compared to 8.12 RC-3)\r\n\r\n- #16252 HOTKEYS GET reported a wrong collection-duration-ms after 2^31 milliseconds\r\n- #16219 HPERSIST ignored a replicated or AOF persist of a field the local clock had already expired\r\n- #16207 Replicas misbehaved when replication compression was enabled\r\n- #16267 BITCOUNT returned wrong results on AArch64 for large dense bitmaps \r\n- #16081 Addresses and names announced on the cluster bus were accepted without validation \r\n- RedisTimeSeries/RedisTimeSeries#2234 Fix a crash when loading persisted compaction rules with an invalid aggregation type (MOD-20881).\r\n- RedisJSON/RedisJSON#1692 Fix JSON.ARRINSERT partially modifying arrays before returning a validation error (MOD-9116).\r\n- RedisBloom/RedisBloom#1090 Improve TopK write performance by initializing the seed generator once, reducing per-command random-seed generation overhead.\r\n","reactions":{"total_count":8,"+1":0,"-1":0,"laugh":0,"hooray":6,"confused":0,"heart":2,"rocket":0,"eyes":0}}
+{"id":454445221,"author":{"login":"YaacovHazan","id":31382944,"node_id":"MDQ6VXNlcjMxMzgyOTQ0","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAJhcs4bFkil","tag_name":"8.12.0","target_commitish":"8.12","name":"8.12.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-22T12:33:24Z","updated_at":"2026-11-22T12:51:56Z","published_at":"2026-11-22T12:50:51Z","assets":[{"id":779061956,"node_id":"RA_kwDOAAJhcs4ub4rE","name":"redis-full-8.12.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":24314056,"digest":"sha256:e9d9fb3a6e62960f064f5281fcb42e99692d2c420701d151fbe4327ff57e30bd","download_count":872,"created_at":"2026-11-22T12:51:55Z","updated_at":"2026-11-22T12:51:56Z"}],"body":"This is the General Availability release of Redis 8.12 in Redis Open Source.\r\n\r\n### Major changes compared to 8.10\r\n\r\n- Compressed bitmaps — Integrated redis-roaring into Redis core for lower memory usage and faster bitmap operations. \r\nSpecial thanks to Antonio Viggiano, the original creator of redis-roaring, for contributing this capability!\r\n- Substantial memory reduction for large sorted set with a new B+ tree encoding \r\n- New command: `BITRANGEINTARRAY` equivalent to redis-roaring’s `R.RANGEINTARRAY`, to return set bit offsets within a specified range\r\n- Set member expiration: New commands: `SEXPIRE`,`SPEXPIRE`,`SEXPIREAT`,`SPEXPIREAT` - set expiration of a Set member; `STTL`, `SPTTL`, `SEXPIRETIME`,`SPEXPIRETIME` - retrieve remaining TTLs or expiration timestamps; `SETPERSIST` - remove the expiration of members \r\n- New command: `BLESS` - avoid eviction of specified keys\r\n- New commands: `ZMOVE`, `BZMOVE` and ‘ZMOVEMEMBER‘ - atomic sorted-set moves for end-of-set batches and destination conditions \r\n- Count-min-sketch extensions\r\n- Auto create JSON deep path\r\n- Opt-in SQ8 new compression is now available for HNSW vector indexes\r\n- `CLUSTER MIGRATION STATUS` now reports progress for both the snapshot and incremental migration phases\r\n- Redis query engine: `FT.ALTER` avoids unnecessary document reindexing during schema additions\r\n- Redis query engine: `EXPLAINSCORE` is now supported for `FT.HYBRID`\r\n- Redis query engine: `RETURN_STRICT` timeout handling is now enabled for local `FT.HYBRID` execution\r\n\r\n### Bug fixes (compared to 8.12 RC-3)\r\n\r\n- #16252 HOTKEYS GET reported a wrong collection-duration-ms after 2^31 milliseconds\r\n- #16219 HPERSIST ignored a replicated or AOF persist of a field the local clock had already expired\r\n- #16207 Replicas misbehaved when replication compression was enabled\r\n- #16267 BITCOUNT returned wrong results on AArch64 for large dense bitmaps \r\n- #16081 Addresses and names announced on the cluster bus were accepted without validation \r\n- RedisTimeSeries/RedisTimeSeries#2234 Fix a crash when loading persisted compaction rules with an invalid aggregation type (MOD-20881).\r\n- RedisJSON/RedisJSON#1692 Fix JSON.ARRINSERT partially modifying arrays before returning a validation error (MOD-9116).\r\n- RedisBloom/RedisBloom#1090 Improve TopK write performance by initializing the seed generator once, reducing per-command random-seed generation overhead.\r\n","reactions":{"total_count":9,"+1":0,"-1":0,"laugh":0,"hooray":7,"confused":0,"heart":2,"rocket":0,"eyes":0}}

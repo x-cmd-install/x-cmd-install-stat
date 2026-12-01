@@ -1,27 +1,27 @@
 about:
-  description: "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API."
+  description: "Browser Use: open source browser agent infrastructure"
   license: MIT
   homepage: https://browser-use.com
-  head: 456ff15
+  head: 211fd14
   archived: false
-  latestVersion: "1.0.9"
-  latestRelease: "1.0.9"
+  latestVersion: "1.0.10"
+  latestRelease: "1.0.10"
   latestPrerelease: "1.0.8rc1"
-  collectedAt: 2026-11-29T08:10:12Z
+  collectedAt: 2026-11-30T09:19:03Z
 timeline:
   created: 2024-10-31
-  lastCommit: 2026-11-27
-  lastVersion: 2026-11-26
-  lastRelease: 2026-11-26
+  lastCommit: 2026-11-30
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
   lastPrerelease: 2026-11-20
 popularity:
-  star: 122314
+  star: 122384
   watcher: 474
-  fork: 13692
-  release: 158
+  fork: 13696
+  release: 159
   contributor: 359
-  pullRequest: 4278
-  issue: 1768
+  pullRequest: 4298
+  issue: 1767
 language:
   Python: 1684420
   Dockerfile: 10120
@@ -29,63 +29,63 @@ language:
 totalBytes: 1704054
 recent:
   last30d:
-    since: 2026-10-30
-    release: 17
-    mergedPR: 39
-    openPR: 171
+    since: 2026-10-31
+    release: 18
+    mergedPR: 42
+    openPR: 163
     closedIssue: 5
-    openIssue: 36
-    commit: 1005
+    openIssue: 35
+    commit: 1015
   last60d:
-    since: 2026-09-30
-    release: 21
-    mergedPR: 76
-    openPR: 329
+    since: 2026-10-01
+    release: 22
+    mergedPR: 78
+    openPR: 330
     closedIssue: 12
-    openIssue: 72
-    commit: 1340
+    openIssue: 70
+    commit: 1350
   last90d:
-    since: 2026-08-31
-    release: 23
+    since: 2026-09-01
+    release: 24
     mergedPR: 103
-    openPR: 390
-    closedIssue: 28
-    openIssue: 115
-    commit: 1425
+    openPR: 389
+    closedIssue: 24
+    openIssue: 111
+    commit: 1435
   last180d:
-    since: 2026-06-02
-    release: 32
-    mergedPR: 248
-    openPR: 409
+    since: 2026-06-03
+    release: 33
+    mergedPR: 251
+    openPR: 412
     closedIssue: 87
     openIssue: 149
-    commit: 1994
+    commit: 2004
   last360d:
-    since: 2025-12-04
-    release: 57
-    mergedPR: 546
-    openPR: 410
-    closedIssue: 303
+    since: 2025-12-05
+    release: 58
+    mergedPR: 549
+    openPR: 413
+    closedIssue: 301
     openIssue: 183
-    commit: 3706
+    commit: 3716
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 100
-    mergedPR: 1992
-    openPR: 410
-    closedIssue: 1553
+    mergedPR: 1995
+    openPR: 413
+    closedIssue: 1552
     openIssue: 183
-    commit: 10646
+    commit: 10652
 total:
-  release: 158
-  mergedPR: 2039
-  openPR: 415
-  closedIssue: 1585
+  release: 159
+  mergedPR: 2042
+  openPR: 413
+  closedIssue: 1584
   openIssue: 183
-  commit: 11097
+  commit: 11104
 ---
 path: /home/runner/.x-repo/github.com/browser-use/browser-use
-collectedAt: 2026-11-29T08:10:19Z
+collectedAt: 2026-11-30T09:19:09Z
 loc:
   Python:
     code: 30086
@@ -103,8 +103,8 @@ loc:
     blanks: 27
     files: 1
   Toml:
-    code: 112
-    comments: 9
+    code: 113
+    comments: 10
     blanks: 17
     files: 1
   Json:
@@ -123,11 +123,11 @@ loc:
     blanks: 1105
     files: 28
 total:
-  code: 31543
-  comments: 3533
+  code: 31544
+  comments: 3534
   blanks: 6714
   files: 115
 ---
 
 ---
-{"id":459971638,"author":{"login":"gregpr07","id":36313686,"node_id":"MDQ6VXNlcjM2MzEzNjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONIn9t84bapw2","tag_name":"1.0.9","target_commitish":"main","name":"browser-use 1.0.9","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-26T22:45:23Z","updated_at":"2026-11-26T22:45:43Z","published_at":"2026-11-26T22:45:43Z","assets":[],"body":"`pip install 'browser-use==1.0.9'`\n\n- `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a fallback. The agent is pointed to it only when a page is a block for its IP, at most once per site. For a site that serves one country (.ru, .de, .co.uk, .kr), it's told to use an exit in that country. On 11 sites that block cloud browsers, the pass rate went from 48% to 62% (#6537, #6540).\n- `rotate_proxy()` now fails clearly when the cloud reports no new exit IP. A `Browser(cdp_url=...)` on any browser-use.com host counts as a cloud browser (#6540).\n- Claude prompt caching now works on every route: `openrouter:anthropic/...`, `bedrock:` Claude models, and `ChatOpenAI(..., base_url='https://openrouter.ai/api/v1')`. Before this, every step re-billed the whole prompt there (cache_read was always 0). Bedrock is covered by unit tests only and wasn't tested live (#6546, fixes #6543).\n\nPRs: https://github.com/browser-use/browser-use/pull/6540, https://github.com/browser-use/browser-use/pull/6546","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":463029557,"author":{"login":"reformedot","id":44302869,"node_id":"MDQ6VXNlcjQ0MzAyODY5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONIn9t84bmUU1","tag_name":"1.0.10","target_commitish":"211fd14d6db10abbe843c2da8b567274776910f0","name":"browser-use 1.0.10","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-30T07:21:45Z","updated_at":"2026-11-30T07:21:54Z","published_at":"2026-11-30T07:21:54Z","assets":[],"body":"`pip install 'browser-use==1.0.10'`\n\n- Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.\n- `browser-harness==0.1.13.1` (was 0.1.13): the same code with the `pillow==13.0.0` pin.\n\nNo source change."}

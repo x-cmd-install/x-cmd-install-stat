@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-11-29T08:19:49Z
+  collectedAt: 2026-11-30T11:19:42Z
 timeline:
   created: 2018-11-21
   lastCommit: 2026-03-09
@@ -27,7 +27,7 @@ language:
 totalBytes: 20017
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 0
     mergedPR: 0
     openPR: 0
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 0
     mergedPR: 0
     openPR: 0
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-08-31
+    since: 2026-09-01
     release: 0
     mergedPR: 0
     openPR: 0
@@ -51,7 +51,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-02
+    since: 2026-06-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -59,15 +59,15 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-04
+    since: 2025-12-05
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 1
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 0
     mergedPR: 0
     openPR: 0
@@ -83,7 +83,7 @@ total:
   commit: 32
 ---
 path: /home/runner/.x-repo/github.com/gergelyk/bkp
-collectedAt: 2026-11-29T08:19:50Z
+collectedAt: 2026-11-30T11:19:44Z
 loc:
   Python:
     code: 508
@@ -106,13 +106,13 @@ total:
   blanks: 187
   files: 17
 ---
-date: "2026-11-09"
+date: "2026-11-30"
 repo:
   name: github.com/gergelyk/bkp
   commit: c5889926da64e7a79303d0134b81cedc0eddfe64
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 2.4
 checks:
   - name: Code-Review
@@ -123,39 +123,30 @@ checks:
     score: 0
     reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
     details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: SAST
+    score: 0
+    reason: no SAST tool detected
+    details:
+      - 'Warn: no pull requests merged into dev branch'
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
     details:
       - 'Warn: no topLevel permission defined: .github/workflows/tests.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
-  - name: Pinned-Dependencies
-    score: 0
-    reason: dependency not pinned by hash detected -- score normalized to 0
-    details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/gergelyk/bkp/tests.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/gergelyk/bkp/tests.yml/master?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/tests.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/gergelyk/bkp/tests.yml/master?enable=pin'
-      - 'Info:   0 out of   2 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
-  - name: SAST
-    score: 0
-    reason: no SAST tool detected
-    details:
-      - 'Warn: no pull requests merged into dev branch'
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -168,6 +159,11 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: License
+    score: 0
+    reason: license file not detected
+    details:
+      - 'Warn: project does not have a license file'
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
@@ -177,13 +173,17 @@ checks:
     score: -1
     reason: no releases found
     details: null
-  - name: License
-    score: 0
-    reason: license file not detected
-    details:
-      - 'Warn: project does not have a license file'
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''master'''
+  - name: Pinned-Dependencies
+    score: 0
+    reason: dependency not pinned by hash detected -- score normalized to 0
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/gergelyk/bkp/tests.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/gergelyk/bkp/tests.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/tests.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/gergelyk/bkp/tests.yml/master?enable=pin'
+      - 'Info:   0 out of   2 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'

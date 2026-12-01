@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.24.1"
   latestRelease: "v0.24.1"
   latestPrerelease: "v0.10.0rc3"
-  collectedAt: 2026-11-29T08:57:28Z
+  collectedAt: 2026-11-30T09:34:58Z
 timeline:
   created: 2024-09-19
   lastCommit: 2026-11-21
@@ -30,7 +30,7 @@ language:
 totalBytes: 1375108
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 3
     mergedPR: 9
     openPR: 2
@@ -38,15 +38,15 @@ recent:
     openIssue: 1
     commit: 9
   last60d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 7
-    mergedPR: 34
+    mergedPR: 31
     openPR: 5
     closedIssue: 4
     openIssue: 3
     commit: 23
   last90d:
-    since: 2026-08-31
+    since: 2026-09-01
     release: 8
     mergedPR: 51
     openPR: 5
@@ -54,15 +54,15 @@ recent:
     openIssue: 4
     commit: 56
   last180d:
-    since: 2026-06-02
+    since: 2026-06-03
     release: 13
-    mergedPR: 133
+    mergedPR: 132
     openPR: 5
     closedIssue: 7
     openIssue: 7
     commit: 134
   last360d:
-    since: 2025-12-04
+    since: 2025-12-05
     release: 39
     mergedPR: 230
     openPR: 5
@@ -70,7 +70,7 @@ recent:
     openIssue: 9
     commit: 239
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 72
     mergedPR: 415
     openPR: 5
@@ -86,7 +86,7 @@ total:
   commit: 517
 ---
 path: /home/runner/.x-repo/github.com/Azure/co-op-translator
-collectedAt: 2026-11-29T08:57:38Z
+collectedAt: 2026-11-30T09:35:14Z
 loc:
   Python:
     code: 31941
@@ -149,7 +149,7 @@ total:
   blanks: 55385
   files: 1146
 ---
-date: "2026-11-23T04:48:09Z"
+date: "2026-11-30T04:48:01Z"
 repo:
   name: github.com/Azure/co-op-translator
   commit: 47a4dea0a3b81d4567e76bf40900a3ce10882c71
@@ -158,29 +158,17 @@ scorecard:
   commit: c22063e786c11f9dd714d777a687ff7c4599b600
 score: 5.9
 checks:
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Security-Policy
-    score: 10
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: SECURITY.md:1'
-      - 'Info: Found linked content: SECURITY.md:1'
-      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
-      - 'Info: Found text in security policy: SECURITY.md:1'
   - name: Code-Review
     score: 1
     reason: Found 3/23 approved changesets -- score normalized to 1
     details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10
+    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
     details: null
   - name: Token-Permissions
     score: 0
@@ -190,9 +178,9 @@ checks:
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecard.yml:22'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/scorecard.yml:23'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:9'
-      - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yml:13'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/codeql.yml:14'
       - 'Warn: topLevel ''security-events'' permission set to ''write'': .github/workflows/codeql.yml:15'
+      - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yml:13'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/docker-publish.yml:14'
       - 'Warn: topLevel ''packages'' permission set to ''write'': .github/workflows/docker-publish.yml:15'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/docs.yml:24'
@@ -201,16 +189,39 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/python-publish.yml:8'
       - 'Info: found token with ''none'' permissions: .github/workflows/scorecard.yml:1'
       - 'Info: no jobLevel write permissions found'
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: :0'
   - name: Pinned-Dependencies
     score: 4
     reason: dependency not pinned by hash detected -- score normalized to 4
     details:
-      - 'Warn: containerImage not pinned by hash: Dockerfile:3: pin your Docker image by updating python:3.13-slim to python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90'
-      - 'Warn: containerImage not pinned by hash: Dockerfile:41: pin your Docker image by updating python:3.13-slim to python:3.13-slim@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90'
+      - 'Warn: containerImage not pinned by hash: Dockerfile:3: pin your Docker image by updating python:3.13-slim to python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7'
+      - 'Warn: containerImage not pinned by hash: Dockerfile:41: pin your Docker image by updating python:3.13-slim to python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7'
       - 'Warn: pipCommand not pinned by hash: Dockerfile:20'
       - 'Warn: pipCommand not pinned by hash: Dockerfile:60-61'
       - 'Warn: pipCommand not pinned by hash: .devcontainer/setup.sh:1'
@@ -223,28 +234,28 @@ checks:
       - 'Warn: pipCommand not pinned by hash: .github/workflows/python-publish.yml:28'
       - 'Info:  18 out of  18 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   7 out of   7 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of  10 pipCommand dependencies pinned'
       - 'Info:   0 out of   2 containerImage dependencies pinned'
+      - 'Info:   0 out of  10 pipCommand dependencies pinned'
   - name: Vulnerabilities
     score: 0
     reason: 50 existing vulnerabilities detected
     details:
       - 'Warn: Project is vulnerable to: PYSEC-2026-4394 / GHSA-24c4-3p7v-29cm'
-      - 'Warn: Project is vulnerable to: GHSA-28qf-cpwq-vmc2'
+      - 'Warn: Project is vulnerable to: PYSEC-2026-4398 / GHSA-28qf-cpwq-vmc2'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4389 / GHSA-2g87-pp6c-29x5'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4395 / GHSA-3rp8-rxj8-mvjw'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4365 / GHSA-494j-54xm-rwp3'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4392 / GHSA-5pv8-vvhc-h7jv'
-      - 'Warn: Project is vulnerable to: GHSA-5rmc-48h2-hvcm'
+      - 'Warn: Project is vulnerable to: PYSEC-2026-4400 / GHSA-5rmc-48h2-hvcm'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4366 / GHSA-5wr8-gcqf-gqf3'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4367 / GHSA-6cjc-53gc-5rqm'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4368 / GHSA-9xw5-w5jj-pvcg'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4369 / GHSA-f9xw-jh8m-3mwq'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4370 / GHSA-gx76-c99x-2c96'
-      - 'Warn: Project is vulnerable to: GHSA-h4cc-hm5h-fmm9'
+      - 'Warn: Project is vulnerable to: PYSEC-2026-4399 / GHSA-h4cc-hm5h-fmm9'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4391 / GHSA-jm3w-gw2p-xjfj'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4371 / GHSA-pqxq-w44r-73xw'
-      - 'Warn: Project is vulnerable to: GHSA-pw86-h8fm-j323'
+      - 'Warn: Project is vulnerable to: PYSEC-2026-4397 / GHSA-pw86-h8fm-j323'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4393 / GHSA-xgw8-8ccx-rmqh'
       - 'Warn: Project is vulnerable to: GHSA-cg8m-r9f2-5wm2'
       - 'Warn: Project is vulnerable to: PYSEC-2026-4320 / GHSA-6q48-6c7w-9gw2'
@@ -279,42 +290,31 @@ checks:
       - 'Warn: Project is vulnerable to: PYSEC-2025-183'
       - 'Warn: Project is vulnerable to: PYSEC-2026-175'
       - 'Warn: Project is vulnerable to: PYSEC-2026-177'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/docker-publish.yml:18'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: SAST
     score: 10
     reason: SAST tool is run on all commits
     details:
       - 'Info: SAST configuration detected: CodeQL'
       - 'Info: all commits (28) are checked with a SAST tool'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/docker-publish.yml:18'
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: Dependabot: :0'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''main'''
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: CI-Tests
     score: 10
     reason: 28 out of 28 merged PRs checked by a CI test -- score normalized to 10

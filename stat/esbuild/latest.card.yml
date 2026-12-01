@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.28.2"
   latestRelease: "v0.28.2"
   latestPrerelease: ""
-  collectedAt: 2026-11-29T08:26:16Z
+  collectedAt: 2026-11-30T09:59:58Z
 timeline:
   created: 2016-06-14
   lastCommit: 2026-08-09
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-08-08
   lastPrerelease: 
 popularity:
-  star: 40212
-  watcher: 272
-  fork: 1556
+  star: 40213
+  watcher: 274
+  fork: 1547
   release: 315
   contributor: 127
-  pullRequest: 581
-  issue: 3960
+  pullRequest: 600
+  issue: 3979
 language:
   Go: 5155626
   JavaScript: 1158163
@@ -33,63 +33,63 @@ language:
 totalBytes: 6816549
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 0
     mergedPR: 0
-    openPR: 31
+    openPR: 50
     closedIssue: 4
-    openIssue: 20
+    openIssue: 38
     commit: 0
   last60d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 0
     mergedPR: 0
-    openPR: 40
+    openPR: 59
     closedIssue: 4
-    openIssue: 29
+    openIssue: 46
     commit: 0
   last90d:
-    since: 2026-08-31
+    since: 2026-09-01
     release: 0
     mergedPR: 0
-    openPR: 44
+    openPR: 63
     closedIssue: 5
-    openIssue: 33
+    openIssue: 51
     commit: 0
   last180d:
-    since: 2026-06-02
+    since: 2026-06-03
     release: 2
     mergedPR: 3
-    openPR: 58
+    openPR: 77
     closedIssue: 20
-    openIssue: 50
-    commit: 0
+    openIssue: 69
+    commit: 40
   last360d:
-    since: 2025-12-04
+    since: 2025-12-05
     release: 8
     mergedPR: 9
-    openPR: 66
+    openPR: 85
     closedIssue: 62
-    openIssue: 77
-    commit: 0
+    openIssue: 95
+    commit: 117
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 26
     mergedPR: 29
-    openPR: 77
+    openPR: 96
     closedIssue: 271
-    openIssue: 157
+    openIssue: 176
     commit: 306
 total:
   release: 315
   mergedPR: 263
-  openPR: 111
+  openPR: 130
   closedIssue: 3384
-  openIssue: 576
+  openIssue: 595
   commit: 4478
 ---
 path: /home/runner/.x-repo/github.com/evanw/esbuild
-collectedAt: 2026-11-29T08:26:25Z
+collectedAt: 2026-11-30T10:00:10Z
 loc:
   Go:
     code: 120620
@@ -157,7 +157,7 @@ total:
   blanks: 26363
   files: 328
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/evanw/esbuild
   commit: f6058f8364fe7ab91ca57a83e02577ed74c9cae4
@@ -166,6 +166,10 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.8
 checks:
+  - name: Code-Review
+    score: 1
+    reason: Found 3/30 approved changesets -- score normalized to 1
+    details: null
   - name: Maintained
     score: 0
     reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
@@ -173,14 +177,6 @@ checks:
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
-    details: null
-  - name: Code-Review
-    score: 1
-    reason: Found 3/30 approved changesets -- score normalized to 1
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
     details: null
   - name: Packaging
     score: -1
@@ -196,6 +192,10 @@ checks:
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/publish.yml:5'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/validate.yml:9'
       - 'Info: no jobLevel write permissions found'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: Pinned-Dependencies
     score: 8
     reason: dependency not pinned by hash detected -- score normalized to 8
@@ -219,28 +219,28 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE.md:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE.md:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Signed-Releases
     score: -1
     reason: no releases found
+    details: null
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
       - 'Warn: 0 commits out of 3 are checked with a SAST tool'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
 ---

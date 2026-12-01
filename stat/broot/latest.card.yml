@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.62.0"
   latestRelease: "v1.62.0"
   latestPrerelease: ""
-  collectedAt: 2026-11-29T07:37:19Z
+  collectedAt: 2026-11-30T09:26:11Z
 timeline:
   created: 2018-11-15
   lastCommit: 2026-11-12
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-01
   lastPrerelease: 
 popularity:
-  star: 13234
+  star: 13239
   watcher: 58
   fork: 331
   release: 228
@@ -30,31 +30,31 @@ language:
 totalBytes: 1429865
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 1
     openIssue: 0
-    commit: 10
+    commit: 7
   last60d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 2
     mergedPR: 2
     openPR: 2
     closedIssue: 3
-    openIssue: 3
-    commit: 39
+    openIssue: 2
+    commit: 33
   last90d:
-    since: 2026-08-31
+    since: 2026-09-01
     release: 5
-    mergedPR: 6
+    mergedPR: 5
     openPR: 2
-    closedIssue: 7
+    closedIssue: 6
     openIssue: 6
-    commit: 72
+    commit: 59
   last180d:
-    since: 2026-06-02
+    since: 2026-06-03
     release: 7
     mergedPR: 29
     openPR: 3
@@ -62,19 +62,19 @@ recent:
     openIssue: 6
     commit: 152
   last360d:
-    since: 2025-12-04
+    since: 2025-12-05
     release: 14
     mergedPR: 52
     openPR: 5
     closedIssue: 34
     openIssue: 9
-    commit: 225
+    commit: 220
   last720d:
-    since: 2024-12-09
+    since: 2024-12-10
     release: 36
     mergedPR: 106
     openPR: 5
-    closedIssue: 107
+    closedIssue: 106
     openIssue: 26
     commit: 435
 total:
@@ -86,7 +86,7 @@ total:
   commit: 2169
 ---
 path: /home/runner/.x-repo/github.com/Canop/broot
-collectedAt: 2026-11-29T07:37:21Z
+collectedAt: 2026-11-30T09:26:13Z
 loc:
   Rust:
     code: 36349
@@ -129,7 +129,7 @@ total:
   blanks: 4006
   files: 300
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/Canop/broot
   commit: deed4752b19d72fbbc4f9f59cb58b9061ab13709
@@ -138,13 +138,18 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.4
 checks:
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 26 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Token-Permissions
     score: 0
@@ -152,11 +157,6 @@ checks:
     details:
       - 'Warn: no topLevel permission defined: .github/workflows/tests.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Code-Review
     score: 0
     reason: Found 1/30 approved changesets -- score normalized to 0
@@ -169,6 +169,12 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Security-Policy
     score: 0
     reason: security policy file not detected
@@ -190,12 +196,6 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/Canop/broot/tests.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:40: update your workflow using https://app.stepsecurity.io/secureworkflow/Canop/broot/tests.yml/main?enable=pin'
       - 'Info:   0 out of   3 GitHub-owned GitHubAction dependencies pinned'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
