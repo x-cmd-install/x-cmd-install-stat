@@ -7,7 +7,7 @@ about:
   latestVersion: "RELEASE.2025-10-15T17-29-55Z"
   latestRelease: "RELEASE.2025-10-15T17-29-55Z"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:37:11Z
+  collectedAt: 2026-12-01T18:28:56Z
 timeline:
   created: 2015-01-14
   lastCommit: 2026-02-12
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2025-10-16
   lastPrerelease: 
 popularity:
-  star: 61271
-  watcher: 28
-  fork: 8389
+  star: 61283
+  watcher: 26
+  fork: 8393
   release: 521
   contributor: 500
   pullRequest: 11183
@@ -32,7 +32,7 @@ language:
 totalBytes: 8877933
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 0
     openPR: 0
@@ -40,7 +40,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -48,7 +48,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -56,7 +56,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -64,21 +64,21 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 0
     mergedPR: 0
     openPR: 8
-    closedIssue: 4
+    closedIssue: 3
     openIssue: 4
     commit: 2
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 18
-    mergedPR: 172
+    mergedPR: 170
     openPR: 33
-    closedIssue: 324
+    closedIssue: 322
     openIssue: 30
-    commit: 223
+    commit: 222
 total:
   release: 521
   mergedPR: 9882
@@ -88,7 +88,7 @@ total:
   commit: 12565
 ---
 path: /home/runner/.x-repo/github.com/minio/minio
-collectedAt: 2026-11-30T09:37:46Z
+collectedAt: 2026-12-01T18:29:09Z
 loc:
   Go:
     code: 269881
@@ -161,19 +161,20 @@ total:
   blanks: 37572
   files: 1137
 ---
-date: "2026-11-16"
+date: "2026-11-30"
 repo:
   name: github.com/minio/minio
   commit: 7aac2a2c5b7c882e68c1ce017d8256be2feea27f
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 5.1
 checks:
-  - name: Code-Review
-    score: 7
-    reason: Found 23/30 approved changesets -- score normalized to 7
-    details: null
+  - name: Maintained
+    score: 0
+    reason: project is archived
+    details:
+      - 'Warn: Repository is archived.'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -182,6 +183,10 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Code-Review
+    score: 7
+    reason: Found 23/30 approved changesets -- score normalized to 7
+    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -191,11 +196,6 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Maintained
-    score: 0
-    reason: project is archived
-    details:
-      - 'Warn: Repository is archived.'
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -252,6 +252,11 @@ checks:
       - 'Warn: release artifact RELEASE.2025-07-23T15-54-02Z does not have provenance: https://api.github.com/repos/minio/minio/releases/234692409'
       - 'Warn: release artifact RELEASE.2025-07-18T21-56-31Z does not have provenance: https://api.github.com/repos/minio/minio/releases/233640495'
       - 'Warn: release artifact RELEASE.2025-06-13T11-33-47Z does not have provenance: https://api.github.com/repos/minio/minio/releases/227191682'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 23 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -270,14 +275,14 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/go.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/go.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/helm-lint.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/helm-lint.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/helm-lint.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/helm-lint.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:132: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:133: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:138: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:149: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:150: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:155: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:78: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:79: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:132: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:133: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/iam-integrations.yaml:138: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/iam-integrations.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/issues.yaml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/issues.yaml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/lock.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/lock.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mint.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/minio/minio/mint.yml/master?enable=pin'
@@ -1064,13 +1069,8 @@ checks:
       - 'Warn: goCommand not pinned by hash: .github/workflows/vulncheck.yml:28'
       - 'Info:   0 out of  34 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   4 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   8 containerImage dependencies pinned'
       - 'Info:   3 out of   9 goCommand dependencies pinned'
       - 'Info:   0 out of 754 downloadThenRun dependencies pinned'
-  - name: SAST
-    score: 0
-    reason: SAST tool is not run on all commits -- score normalized to 0
-    details:
-      - 'Warn: 0 commits out of 23 are checked with a SAST tool'
+      - 'Info:   0 out of   8 containerImage dependencies pinned'
 ---
 {"id":255123937,"author":{"login":"harshavardhana","id":622699,"node_id":"MDQ6VXNlcjYyMjY5OQ==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAb5-oc4PNOHh","tag_name":"RELEASE.2025-10-15T17-29-55Z","target_commitish":"master","name":"Security/CVE RELEASE.2025-10-15T17-29-55Z","draft":false,"immutable":false,"prerelease":false,"created_at":"2025-10-15T17:29:55Z","updated_at":"2025-10-16T19:41:08Z","published_at":"2025-10-16T19:33:51Z","assets":[],"body":"## Security\r\n\r\nA CVE was reported [Privilege Escalation via Session Policy Bypass in Service Accounts and STS](https://github.com/minio/minio/security/advisories/GHSA-jjjj-jwhf-8rgr) and fixed in this release,\r\n\r\nAll users are advised to download and upgrade their MinIO setup immediately.\r\n\r\nTo install the latest release\r\n\r\n```\r\ngo install -v github.com/minio/minio@latest\r\n```\r\n\r\nOR\r\n\r\n```\r\ngo install -v github.com/minio/minio@RELEASE.2025-10-15T17-29-55Z\r\n```\r\n\r\nFor container environments, please clone the source and build the latest container. \r\n\r\n```\r\ngit clone https://github.com/minio/minio\r\ngit checkout RELEASE.2025-10-15T17-29-55Z\r\nTAG=myregistry.com/minio/minio:RELEASE.2025-10-15T17-29-55Z make docker\r\n```\r\n\r\n## What's Changed\r\n* fix: remove unnecessary replication checks by @0xMALVEE in https://github.com/minio/minio/pull/21569\r\n* LDAP TLS handshake fails with StartTLS and tls_skip_verify=off by @mosesdd in https://github.com/minio/minio/pull/21582\r\n* fix: incorrect poolID when after decommission adding pools by @jiuker in https://github.com/minio/minio/pull/21590\r\n* fix: after saveRebalanceStats cancel will be empty by @jiuker in https://github.com/minio/minio/pull/21597\r\n* Use new gofumpt by @klauspost in https://github.com/minio/minio/pull/21613\r\n* fix: timeN function return final closure not be called by @drivebyer in https://github.com/minio/minio/pull/21615\r\n* Updating readme for MinIO docs by @ravindk89 in https://github.com/minio/minio/pull/21625\r\n* Update README with Docker and Helm installation instructions by @ravindk89 in https://github.com/minio/minio/pull/21627\r\n* Bump Go version in toolchain directive to 1.24.8 by @marktheunissen in https://github.com/minio/minio/pull/21629\r\n* fix: allow trailing slash in AWS S3 POST policies by @cduzer in https://github.com/minio/minio/pull/21612\r\n* Change documentation link in README by @ravindk89 in https://github.com/minio/minio/pull/21636\r\n* fix: check sub-policy properly when present by @donatello in https://github.com/minio/minio/pull/21642\r\n\r\n## New Contributors\r\n* @mosesdd made their first contribution in https://github.com/minio/minio/pull/21582\r\n* @cduzer made their first contribution in https://github.com/minio/minio/pull/21612\r\n\r\n**Full Changelog**: https://github.com/minio/minio/compare/RELEASE.2025-09-07T16-13-09Z...RELEASE.2025-10-15T17-29-55Z","reactions":{"total_count":30,"+1":17,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":5,"eyes":7},"mentions_count":9}

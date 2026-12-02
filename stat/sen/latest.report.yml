@@ -7,7 +7,7 @@ about:
   latestVersion: "0.8.1"
   latestRelease: "0.8.1"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:40:49Z
+  collectedAt: 2026-12-01T18:20:22Z
 timeline:
   created: 2015-09-25
   lastCommit: 2025-08-12
@@ -28,7 +28,7 @@ language:
 totalBytes: 223923
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 0
     openPR: 1
@@ -36,7 +36,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 0
     openPR: 1
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 0
     openPR: 1
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
     mergedPR: 0
     openPR: 1
@@ -60,7 +60,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 0
     mergedPR: 0
     openPR: 1
@@ -68,7 +68,7 @@ recent:
     openIssue: 2
     commit: 0
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 1
     mergedPR: 5
     openPR: 2
@@ -84,7 +84,7 @@ total:
   commit: 438
 ---
 path: /home/runner/.x-repo/github.com/TomasTomecek/sen
-collectedAt: 2026-11-30T09:40:50Z
+collectedAt: 2026-12-01T18:20:23Z
 loc:
   Python:
     code: 5923
@@ -142,7 +142,7 @@ total:
   blanks: 1252
   files: 65
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/TomasTomecek/sen
   commit: 3a31c949f3732910a1f2e58ef8ee88c4758c1107
@@ -151,6 +151,14 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 2.1
 checks:
+  - name: Token-Permissions
+    score: -1
+    reason: No tokens found
+    details: null
+  - name: Dangerous-Workflow
+    score: -1
+    reason: no workflows found
+    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
@@ -164,14 +172,6 @@ checks:
     score: 0
     reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
     details: null
-  - name: Dangerous-Workflow
-    score: -1
-    reason: no workflows found
-    details: null
-  - name: Token-Permissions
-    score: -1
-    reason: No tokens found
-    details: null
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -180,6 +180,11 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -201,24 +206,19 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Signed-Releases
     score: -1
     reason: no releases found
+    details: null
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
   - name: SAST
     score: 0

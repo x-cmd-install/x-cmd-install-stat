@@ -7,7 +7,7 @@ about:
   latestVersion: "v15.0.0"
   latestRelease: "v15.0.0"
   latestPrerelease: "v12.0.4a"
-  collectedAt: 2026-11-30T08:50:22Z
+  collectedAt: 2026-12-01T17:58:33Z
 timeline:
   created: 2015-05-26
   lastCommit: 2026-09-06
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-09-06
   lastPrerelease: 2020-08-16
 popularity:
-  star: 15162
+  star: 15171
   watcher: 45
   fork: 728
   release: 65
@@ -30,7 +30,7 @@ language:
 totalBytes: 163290
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 0
     openPR: 6
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 0
     openPR: 13
@@ -46,15 +46,15 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 1
     mergedPR: 0
-    openPR: 21
+    openPR: 20
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 1
     mergedPR: 0
     openPR: 28
@@ -62,15 +62,15 @@ recent:
     openIssue: 0
     commit: 2
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 2
-    mergedPR: 14
+    mergedPR: 13
     openPR: 49
     closedIssue: 0
     openIssue: 0
     commit: 15
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 5
     mergedPR: 29
     openPR: 86
@@ -86,7 +86,7 @@ total:
   commit: 1119
 ---
 path: /home/runner/.x-repo/github.com/XAMPPRocky/tokei
-collectedAt: 2026-11-30T08:50:25Z
+collectedAt: 2026-12-01T17:58:36Z
 loc:
   Rust:
     code: 3859
@@ -129,7 +129,7 @@ total:
   blanks: 1014
   files: 39
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/XAMPPRocky/tokei
   commit: c14f744716272fadeb27a74443cdffa0af35f82f
@@ -146,11 +146,6 @@ checks:
     score: 8
     reason: Found 23/27 approved changesets -- score normalized to 8
     details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -163,12 +158,17 @@ checks:
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
     details:
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish_image.yaml:18'
       - 'Warn: jobLevel ''packages'' permission set to ''write'': .github/workflows/publish_image.yaml:17'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish_image.yaml:18'
       - 'Warn: no topLevel permission defined: .github/workflows/mean_bean_ci.yml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/mean_bean_deploy.yml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/publish_image.yaml:1'
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/release-plz.yaml:5'
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -185,6 +185,14 @@ checks:
     details:
       - 'Info: project has a license file: LICENCE-APACHE:0'
       - 'Warn: project license file does not contain an FSF or OSI license.'
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
@@ -194,14 +202,6 @@ checks:
     score: -1
     reason: no releases found
     details: null
-  - name: Security-Policy
-    score: 0
-    reason: security policy file not detected
-    details:
-      - 'Warn: no security policy file detected'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
@@ -218,6 +218,11 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_ci.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_ci.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_ci.yml:95: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_ci.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_ci.yml:97: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_ci.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:55: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:91: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:92: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:101: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
@@ -226,11 +231,6 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:167: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:176: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:187: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:55: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/mean_bean_deploy.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/mean_bean_deploy.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/publish_image.yaml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/publish_image.yaml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish_image.yaml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/publish_image.yaml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/publish_image.yaml:28: update your workflow using https://app.stepsecurity.io/secureworkflow/XAMPPRocky/tokei/publish_image.yaml/master?enable=pin'

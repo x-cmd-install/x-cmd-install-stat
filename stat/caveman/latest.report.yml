@@ -7,7 +7,7 @@ about:
   latestVersion: "v5.1.0"
   latestRelease: "v5.1.0"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:26:24Z
+  collectedAt: 2026-12-01T18:43:26Z
 timeline:
   created: 2026-04-04
   lastCommit: 2026-11-30
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-30
   lastPrerelease: 
 popularity:
-  star: 123791
+  star: 124190
   watcher: 264
-  fork: 7246
+  fork: 7278
   release: 63
   contributor: 133
-  pullRequest: 866
-  issue: 669
+  pullRequest: 870
+  issue: 676
 language:
   Go: 8644874
   JavaScript: 4140130
@@ -36,63 +36,63 @@ language:
 totalBytes: 16832547
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 11
     mergedPR: 36
-    openPR: 47
-    closedIssue: 48
-    openIssue: 30
+    openPR: 51
+    closedIssue: 42
+    openIssue: 37
     commit: 84
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 21
-    mergedPR: 89
-    openPR: 58
+    mergedPR: 86
+    openPR: 62
     closedIssue: 146
-    openIssue: 49
+    openIssue: 56
     commit: 599
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 34
-    mergedPR: 126
-    openPR: 59
-    closedIssue: 232
-    openIssue: 57
+    mergedPR: 125
+    openPR: 63
+    closedIssue: 231
+    openIssue: 64
     commit: 1314
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 49
     mergedPR: 170
-    openPR: 59
-    closedIssue: 420
-    openIssue: 60
+    openPR: 63
+    closedIssue: 418
+    openIssue: 66
     commit: 1647
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 63
     mergedPR: 208
-    openPR: 59
-    closedIssue: 606
-    openIssue: 63
+    openPR: 63
+    closedIssue: 607
+    openIssue: 69
     commit: 1797
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 63
     mergedPR: 208
-    openPR: 59
-    closedIssue: 606
-    openIssue: 63
+    openPR: 63
+    closedIssue: 607
+    openIssue: 69
     commit: 2077
 total:
   release: 63
   mergedPR: 208
-  openPR: 59
-  closedIssue: 606
-  openIssue: 63
+  openPR: 63
+  closedIssue: 607
+  openIssue: 69
   commit: 2077
 ---
 path: /home/runner/.x-repo/github.com/JuliusBrussee/caveman
-collectedAt: 2026-11-30T09:26:30Z
+collectedAt: 2026-12-01T18:43:31Z
 loc:
   Go:
     code: 195687
@@ -412,4 +412,4 @@ checks:
     details:
       - 'Info: found contributions from: anthropics, caveman, caveman-ai, fastinfer, freelance, futurepath ai, supabase, vambe ai'
 ---
-{"id":462953940,"author":{"login":"JuliusBrussee","id":104168679,"node_id":"U_kgDOBjV85w","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOR5h10c4bmB3U","tag_name":"v5.1.0","target_commitish":"main","name":"Caveman 5.1.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-30T05:32:40Z","updated_at":"2026-11-30T05:32:43Z","published_at":"2026-11-30T05:32:43Z","assets":[],"body":"Caveman 5.1.0 hardens `trim-2`, proxy prefix caching, and `caveman_retrieve` recovery across real multi-turn coding and knowledge-work sessions — cutting unnecessary recovery loops with deterministic verified omission summaries, multi-language/UI/SQL/HCL/diff/prose unit pooling, and fail-open verbatim code fallback. Across a new reproducible 32-task wrapped Claude Code benchmark (`claude-sonnet-5-5`, Direct vs Caveman, fail-closed full-file review and all recovery calls included), Caveman cuts total session cost by **42.9%** (`$1.6615 → $0.9482`), session input tokens by **16.3%** (`2,447,108 → 2,047,020`, 95% CI `5.1%–26.6%`), and provider cache-write tokens by **57.2%** (`497,432 → 212,966`) while passing **32/32** tasks with **0** cache busts and **0** recoveries across all 27 SWE tasks.\n\n### New\n\n**Verified omission summaries & multi-domain `trim-2` unit pooling** (#1623)\n- **Deterministic verified annotations (`engine/trim2/annotate.go`):** active `trim-2` runs summarize folded spans with verified facts (`0 errors/warnings`, folded symbol ranges, diff file lists, Markdown headings, YAML keys) plus a 1-line contract note so agents answer directly without unneeded `caveman_retrieve` round trips.\n- **Broad language and document coverage (`engine/trim2/units.go`, `semantic.go`):** adds declaration/unit pooling, rare-symbol pinning, and boilerplate template folding across Go, Python, Rust, React/TSX, CSS, SQL, Terraform HCL, git diffs, and Markdown prose.\n- **Reproducible 32-task Direct vs Caveman benchmark (`benchmarks/trim2-bench/`):** exercises real `caveman-proxy`, `caveman-mcp`, and `codemode` binaries across 26 coding & infrastructure tasks, 5 non-SWE tasks (legal, finance, SecOps, support, data science), and 1 fail-closed full-file review control (32 total), with committed live (`claude-sonnet-5-5`, `benchmark_counterfactual`) and offline wire (`o200k_base`, `inferred`, **85.7%** wire cut) reports.\n\n### Fixed\n\n- **Proxy prefix-cache & cross-session safety (`proxy/internal/gateway/`, `proxy/internal/standalone/`):** scoped `PrefixCache` per session/conversation and hardened parallel tool-result and `<system-reminder>` handling for 0 cache busts and 0 cross-session poisoning (#1623).\n- **Fail-open verbatim code fallback (`proxy/internal/standalone/standalone.go`):** when `trim-2` declines to trim a code payload, passes the original verbatim instead of falling back to query-agnostic body elision (mirrored in `EstimateSegmentRichQuery`) (#1623).\n- **Claude Code `Read` gutter handling (`engine/trim2/trim.go`, `engine/retrieve_query.go`):** strips `N→` line gutters before shape classification, template counting, and `caveman_retrieve(query=...)` section splitting (#1623).\n- **Config parser guard (`engine/compressors/config.go`):** prevents Markdown documents with subheadings from being misclassified as YAML configs (#1623).\n- **CodeMode MCP & shape/refusal guards (`mcp/codemode/`, `engine/trim2/`):** preserves valid JSON structure on oversized CodeMode tool outputs and keeps exhaustive/line-by-line review requests fail-closed (#1623).\n\n### Docs & Maintenance\n\n- Documented the `trim-2` architecture and v5 compress-mode defaults ([trim-2](../technical/trim-2.md), [compress mode](../technical/proxy-and-providers.md#compress-mode-in-50)) and updated `README.md` with the 32-task Direct vs Caveman results (#1620, #1623).\n- Binaries: `bin-v5.1.0`. CLI: `@caveman-ai/cli` 5.1.0.\n\n### Read more\n\n- [32-task Direct vs Caveman report](../../benchmarks/trim2-bench/results/claude-REPORT.md)\n- [Offline proxy wire gate](../../benchmarks/trim2-bench/results/offline-REPORT.md)\n- [trim-2: the line-selection model](../technical/trim-2.md)\n"}
+{"id":462953940,"author":{"login":"JuliusBrussee","id":104168679,"node_id":"U_kgDOBjV85w","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOR5h10c4bmB3U","tag_name":"v5.1.0","target_commitish":"main","name":"Caveman 5.1.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-30T05:32:40Z","updated_at":"2026-11-30T05:32:43Z","published_at":"2026-11-30T05:32:43Z","assets":[],"body":"Caveman 5.1.0 hardens `trim-2`, proxy prefix caching, and `caveman_retrieve` recovery across real multi-turn coding and knowledge-work sessions — cutting unnecessary recovery loops with deterministic verified omission summaries, multi-language/UI/SQL/HCL/diff/prose unit pooling, and fail-open verbatim code fallback. Across a new reproducible 32-task wrapped Claude Code benchmark (`claude-sonnet-5-5`, Direct vs Caveman, fail-closed full-file review and all recovery calls included), Caveman cuts total session cost by **42.9%** (`$1.6615 → $0.9482`), session input tokens by **16.3%** (`2,447,108 → 2,047,020`, 95% CI `5.1%–26.6%`), and provider cache-write tokens by **57.2%** (`497,432 → 212,966`) while passing **32/32** tasks with **0** cache busts and **0** recoveries across all 27 SWE tasks.\n\n### New\n\n**Verified omission summaries & multi-domain `trim-2` unit pooling** (#1623)\n- **Deterministic verified annotations (`engine/trim2/annotate.go`):** active `trim-2` runs summarize folded spans with verified facts (`0 errors/warnings`, folded symbol ranges, diff file lists, Markdown headings, YAML keys) plus a 1-line contract note so agents answer directly without unneeded `caveman_retrieve` round trips.\n- **Broad language and document coverage (`engine/trim2/units.go`, `semantic.go`):** adds declaration/unit pooling, rare-symbol pinning, and boilerplate template folding across Go, Python, Rust, React/TSX, CSS, SQL, Terraform HCL, git diffs, and Markdown prose.\n- **Reproducible 32-task Direct vs Caveman benchmark (`benchmarks/trim2-bench/`):** exercises real `caveman-proxy`, `caveman-mcp`, and `codemode` binaries across 26 coding & infrastructure tasks, 5 non-SWE tasks (legal, finance, SecOps, support, data science), and 1 fail-closed full-file review control (32 total), with committed live (`claude-sonnet-5-5`, `benchmark_counterfactual`) and offline wire (`o200k_base`, `inferred`, **85.7%** wire cut) reports.\n\n### Fixed\n\n- **Proxy prefix-cache & cross-session safety (`proxy/internal/gateway/`, `proxy/internal/standalone/`):** scoped `PrefixCache` per session/conversation and hardened parallel tool-result and `<system-reminder>` handling for 0 cache busts and 0 cross-session poisoning (#1623).\n- **Fail-open verbatim code fallback (`proxy/internal/standalone/standalone.go`):** when `trim-2` declines to trim a code payload, passes the original verbatim instead of falling back to query-agnostic body elision (mirrored in `EstimateSegmentRichQuery`) (#1623).\n- **Claude Code `Read` gutter handling (`engine/trim2/trim.go`, `engine/retrieve_query.go`):** strips `N→` line gutters before shape classification, template counting, and `caveman_retrieve(query=...)` section splitting (#1623).\n- **Config parser guard (`engine/compressors/config.go`):** prevents Markdown documents with subheadings from being misclassified as YAML configs (#1623).\n- **CodeMode MCP & shape/refusal guards (`mcp/codemode/`, `engine/trim2/`):** preserves valid JSON structure on oversized CodeMode tool outputs and keeps exhaustive/line-by-line review requests fail-closed (#1623).\n\n### Docs & Maintenance\n\n- Documented the `trim-2` architecture and v5 compress-mode defaults ([trim-2](../technical/trim-2.md), [compress mode](../technical/proxy-and-providers.md#compress-mode-in-50)) and updated `README.md` with the 32-task Direct vs Caveman results (#1620, #1623).\n- Binaries: `bin-v5.1.0`. CLI: `@caveman-ai/cli` 5.1.0.\n\n### Read more\n\n- [32-task Direct vs Caveman report](../../benchmarks/trim2-bench/results/claude-REPORT.md)\n- [Offline proxy wire gate](../../benchmarks/trim2-bench/results/offline-REPORT.md)\n- [trim-2: the line-selection model](../technical/trim-2.md)\n","reactions":{"total_count":3,"+1":3,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}

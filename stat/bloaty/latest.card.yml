@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.1"
   latestRelease: "v1.1"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:29:35Z
+  collectedAt: 2026-12-01T18:00:35Z
 timeline:
   created: 2016-11-07
   lastCommit: 2026-11-05
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2020-05-24
   lastPrerelease: 
 popularity:
-  star: 5578
+  star: 5580
   watcher: 73
   fork: 383
   release: 2
@@ -30,7 +30,7 @@ language:
 totalBytes: 432871
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 3
     openPR: 6
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 3
     openPR: 6
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 3
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 8
     openPR: 10
@@ -54,7 +54,7 @@ recent:
     openIssue: 1
     commit: 9
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
     mergedPR: 11
     openPR: 14
@@ -62,7 +62,7 @@ recent:
     openIssue: 1
     commit: 12
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 0
     mergedPR: 22
     openPR: 23
@@ -70,7 +70,7 @@ recent:
     openIssue: 9
     commit: 23
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 0
     mergedPR: 64
     openPR: 23
@@ -86,7 +86,7 @@ total:
   commit: 805
 ---
 path: /home/runner/.x-repo/github.com/google/bloaty
-collectedAt: 2026-11-30T09:29:36Z
+collectedAt: 2026-12-01T18:00:37Z
 loc:
   Cpp:
     code: 7599
@@ -154,36 +154,42 @@ total:
   blanks: 2661
   files: 87
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/google/bloaty
   commit: ccb49b0be3d5bc0dd156bcf16f1515726c395ec5
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 7.1
+score: 7
 checks:
-  - name: Code-Review
-    score: 9
-    reason: Found 20/21 approved changesets -- score normalized to 9
-    details: null
   - name: Maintained
-    score: 10
-    reason: 13 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
+    score: 9
+    reason: 11 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 9
     details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Code-Review
+    score: 9
+    reason: Found 20/21 approved changesets -- score normalized to 9
+    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
+  - name: Pinned-Dependencies
+    score: 10
+    reason: all dependencies are pinned
+    details:
+      - 'Info:  14 out of  14 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   4 out of   4 third-party GitHubAction dependencies pinned'
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
@@ -192,22 +198,10 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cifuzz.yml:4'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/clang-format.yml:18'
       - 'Info: no jobLevel write permissions found'
-  - name: Pinned-Dependencies
-    score: 10
-    reason: all dependencies are pinned
-    details:
-      - 'Info:  14 out of  14 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   4 out of   4 third-party GitHubAction dependencies pinned'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed
@@ -219,6 +213,12 @@ checks:
       - 'Info: CppLibFuzzer integration found: tests/fuzz_driver.cc:21'
       - 'Info: CppLibFuzzer integration found: tests/fuzz_driver.cc:34'
       - 'Info: CppLibFuzzer integration found: tests/fuzz_target.cc:63'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.

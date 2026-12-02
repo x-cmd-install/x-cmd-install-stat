@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.1.1"
   latestRelease: "v3.1.1"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:17:07Z
+  collectedAt: 2026-12-01T18:55:47Z
 timeline:
   created: 2017-06-19
   lastCommit: 2026-07-14
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2024-09-17
   lastPrerelease: 
 popularity:
-  star: 3184
+  star: 3186
   watcher: 67
-  fork: 418
+  fork: 420
   release: 14
   contributor: 8
   pullRequest: 308
@@ -30,7 +30,7 @@ language:
 totalBytes: 120525
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 0
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -46,7 +46,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -54,7 +54,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
     mergedPR: 2
     openPR: 5
@@ -62,7 +62,7 @@ recent:
     openIssue: 2
     commit: 2
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 0
     mergedPR: 2
     openPR: 5
@@ -70,7 +70,7 @@ recent:
     openIssue: 2
     commit: 2
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 0
     mergedPR: 12
     openPR: 5
@@ -86,7 +86,7 @@ total:
   commit: 485
 ---
 path: /home/runner/.x-repo/github.com/sa7mon/S3Scanner
-collectedAt: 2026-11-30T09:17:08Z
+collectedAt: 2026-12-01T18:55:48Z
 loc:
   Go:
     code: 3602
@@ -124,13 +124,13 @@ total:
   blanks: 656
   files: 50
 ---
-date: "2026-11-09"
+date: "2026-11-30"
 repo:
   name: github.com/sa7mon/S3Scanner
   commit: 64a00e2f76688d9d59ce3788bde3a5ffc1f74fc8
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 2.9
 checks:
   - name: Code-Review
@@ -141,13 +141,13 @@ checks:
     score: 0
     reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
     details: null
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Token-Permissions
     score: 0
@@ -166,6 +166,11 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Security-Policy
     score: 0
     reason: security policy file not detected
@@ -174,11 +179,45 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
+  - name: License
+    score: 10
+    reason: license file detected
     details:
-      - 'Warn: no fuzzer integrations found'
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact v3.1.1 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/175350180'
+      - 'Warn: release artifact v3.1.0 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/174030752'
+      - 'Warn: release artifact v3.0.4 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/122526474'
+      - 'Warn: release artifact v3.0.3 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/122360098'
+      - 'Warn: release artifact v3.0.2 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/120708326'
+      - 'Warn: release artifact v3.1.1 is not immutable: https://api.github.com/repos/sa7mon/S3Scanner/releases/175350180'
+      - 'Warn: release artifact v3.1.0 is not immutable: https://api.github.com/repos/sa7mon/S3Scanner/releases/174030752'
+      - 'Warn: release artifact v3.0.4 is not immutable: https://api.github.com/repos/sa7mon/S3Scanner/releases/122526474'
+      - 'Warn: release artifact v3.0.3 is not immutable: https://api.github.com/repos/sa7mon/S3Scanner/releases/122360098'
+      - 'Warn: release artifact v3.0.2 is not immutable: https://api.github.com/repos/sa7mon/S3Scanner/releases/120708326'
+      - 'Warn: release artifact v3.1.1 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/175350180'
+      - 'Warn: release artifact v3.1.0 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/174030752'
+      - 'Warn: release artifact v3.0.4 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/122526474'
+      - 'Warn: release artifact v3.0.3 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/122360098'
+      - 'Warn: release artifact v3.0.2 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/120708326'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 28 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 2
     reason: dependency not pinned by hash detected -- score normalized to 2
@@ -196,52 +235,18 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-coverage.yml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-coverage.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/pr_test-coverage.yml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-coverage.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/pr_test-coverage.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-coverage.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-matrix.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-matrix.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-matrix.yml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-matrix.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-matrix.yml:52: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-matrix.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-matrix.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-matrix.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-matrix.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-matrix.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/pr_test-matrix.yml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/pr_test-matrix.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/release.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/sa7mon/S3Scanner/release.yml/main?enable=pin'
-      - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:1: pin your Docker image by updating golang:1.26-alpine to golang:1.26-alpine@sha256:87c65a688975c0b1d4585d204874c45ca78354670e3a5f11368c5a492303d696'
+      - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:1: pin your Docker image by updating golang:1.26-alpine to golang:1.26-alpine@sha256:ecb67f987aa1a57794c91d19ade7ae0209f2f0f5496aaef9e6ae85ddf92d02ab'
       - 'Warn: containerImage not pinned by hash: packaging/docker/Dockerfile:11: pin your Docker image by updating alpine to alpine@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf'
       - 'Info:   0 out of  13 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   1 out of   9 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   2 containerImage dependencies pinned'
       - 'Info:   2 out of   2 goCommand dependencies pinned'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Signed-Releases
-    score: 0
-    reason: Project has not signed or included provenance with any releases.
-    details:
-      - 'Warn: release artifact v3.1.1 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/175350180'
-      - 'Warn: release artifact v3.1.0 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/174030752'
-      - 'Warn: release artifact v3.0.4 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/122526474'
-      - 'Warn: release artifact v3.0.3 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/122360098'
-      - 'Warn: release artifact v3.0.2 not signed: https://api.github.com/repos/sa7mon/S3Scanner/releases/120708326'
-      - 'Warn: release artifact v3.1.1 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/175350180'
-      - 'Warn: release artifact v3.1.0 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/174030752'
-      - 'Warn: release artifact v3.0.4 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/122526474'
-      - 'Warn: release artifact v3.0.3 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/122360098'
-      - 'Warn: release artifact v3.0.2 does not have provenance: https://api.github.com/repos/sa7mon/S3Scanner/releases/120708326'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
-  - name: SAST
-    score: 0
-    reason: SAST tool is not run on all commits -- score normalized to 0
-    details:
-      - 'Warn: 0 commits out of 28 are checked with a SAST tool'
+      - 'Info:   0 out of   2 containerImage dependencies pinned'
 ---

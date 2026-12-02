@@ -2,23 +2,23 @@ about:
   description: "Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)"
   license: GPL-3.0
   homepage: 
-  head: 98842d8
+  head: 94c664a
   archived: false
-  latestVersion: "v4.0.0"
-  latestRelease: "v4.0.0"
+  latestVersion: "v5.0.0"
+  latestRelease: "v5.0.0"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T08:10:29Z
+  collectedAt: 2026-12-01T17:38:59Z
 timeline:
   created: 2024-10-04
-  lastCommit: 2026-11-27
-  lastVersion: 2026-11-06
-  lastRelease: 2026-11-06
+  lastCommit: 2026-11-30
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-30
   lastPrerelease: 
 popularity:
-  star: 201
+  star: 200
   watcher: 1
   fork: 3
-  release: 28
+  release: 29
   contributor: 3
   pullRequest: 95
   issue: 93
@@ -30,63 +30,63 @@ language:
 totalBytes: 1216887
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 2
     mergedPR: 1
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 95
   last60d:
-    since: 2026-10-01
-    release: 3
+    since: 2026-10-02
+    release: 4
     mergedPR: 5
     openPR: 0
     closedIssue: 2
     openIssue: 0
-    commit: 0
+    commit: 159
   last90d:
-    since: 2026-09-01
-    release: 4
+    since: 2026-09-02
+    release: 5
     mergedPR: 9
     openPR: 0
     closedIssue: 2
     openIssue: 0
-    commit: 0
+    commit: 204
   last180d:
-    since: 2026-06-03
-    release: 7
+    since: 2026-06-04
+    release: 8
     mergedPR: 14
     openPR: 0
     closedIssue: 3
     openIssue: 0
-    commit: 0
+    commit: 235
   last360d:
-    since: 2025-12-05
-    release: 12
+    since: 2025-12-06
+    release: 13
     mergedPR: 29
     openPR: 0
-    closedIssue: 30
+    closedIssue: 24
     openIssue: 0
-    commit: 0
+    commit: 350
   last720d:
-    since: 2024-12-10
-    release: 22
+    since: 2024-12-11
+    release: 23
     mergedPR: 76
     openPR: 0
     closedIssue: 54
     openIssue: 0
     commit: 580
 total:
-  release: 28
+  release: 29
   mergedPR: 91
   openPR: 0
   closedIssue: 93
   openIssue: 0
-  commit: 746
+  commit: 748
 ---
 path: /home/runner/.x-repo/github.com/anlar/tewi
-collectedAt: 2026-11-30T08:10:31Z
+collectedAt: 2026-12-01T17:39:00Z
 loc:
   Python:
     code: 29275
@@ -120,8 +120,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 653
-    blanks: 214
+    comments: 655
+    blanks: 217
     files: 3
   Text:
     code: 0
@@ -130,10 +130,10 @@ loc:
     files: 3
 total:
   code: 29675
-  comments: 2787
-  blanks: 6559
+  comments: 2789
+  blanks: 6562
   files: 141
 ---
 
 ---
-{"id":436690648,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOM7gUDM4aB17Y","tag_name":"v4.0.0","target_commitish":"master","name":"v4.0.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-06T15:46:53Z","updated_at":"2026-11-06T15:51:27Z","published_at":"2026-11-06T15:51:27Z","assets":[],"body":"## [4.0.0] - 2026-11-06 - Lucky Handshake\r\n\r\n### Added\r\n\r\n- Add multiple sort orders for torrent list: press `m` in sort dialog to chain orders, where following orders break ties of previous ones (e.g. progress, then age)\r\n- Add HTTPS connection to torrent client with `--tls` option or `https://` prefix in host, with certificate verification (`--no-tls-verify` to disable) and custom CA or self-signed certificate (`--ca-cert`)\r\n- Show connection security badge in status line: `TLS`, `TLS unverified` or `No TLS` (for unencrypted connection to another machine)\r\n\r\n### Changed\r\n\r\n- **Breaking:** Restrict profile and theme names to letters, digits, `.`, `_` and `-`, starting with letter or digit: `--profile` with other name and config with such `[theme.NAME]` section stop with error, profile files with such names are not listed in `--profiles` and shell completion\r\n- **Breaking:** Require Textual 3.1.0 or newer: older versions crash on notifications and, before 2.0, parse markup in labels which must show text literally (ANSI themes need Textual 8.2.5 or newer)\r\n- **Breaking:** Require requests 2.33.0 or newer, as older versions have known vulnerabilities (CVE-2024-47081, CVE-2026-25645)\r\n- **Breaking:** Require transmission-rpc 7.0.12 or newer and stop using its APIs removed in transmission-rpc 8\r\n- Load Jackett indexers without searching trackers [#188](https://github.com/anlar/tewi/pull/188)\r\n- Fix showing square brackets in torrent list name filter without extra backslash\r\n- Show text from torrents, peers, trackers, search providers and torrent client literally, without parsing it as markup (prevent action injection on mouse click)\r\n- Accept only magnet and HTTP(S) links from web search and open only HTTP(S) links, skip search results with malformed info hash, allow only HTTP(S) search provider URLs\r\n- Limit torrent file download from URL: follow up to 5 redirects to magnet or HTTP(S) links only, download files up to 100 MiB, add torrents in background without blocking UI\r\n- Log warning when password is sent to torrent client on another machine without TLS\r\n- Warn in `--password` help that the value is visible in process list and shell history, suggest config file instead\r\n- Limit size of caches for formatted values and peer countries, which grew during whole session\r\n- Create config file and log directory accessible only by owner, restrict existing log directory too\r\n- Remove control characters from text of torrents, peers, trackers and search results, so terminal escape sequences in them aren't passed to terminal\r\n- Add 30 seconds timeout to Deluge requests, so not responding daemon doesn't block refresh forever\r\n- Limit search provider responses to 20 MiB\r\n- Pass search term to Bitmagnet as GraphQL variable instead of inserting it into query\r\n- Fix crash of web search when provider returns several results with empty info hash\r\n- Escape line breaks and control characters in log messages and indent tracebacks, so text from torrent clients and search providers can't forge log entries\r\n- Don't write password and API keys to log on startup\r\n- Mask passwords, API keys and passkeys of URLs and auth headers in log and notifications\r\n- Don't load GeoIP database from current directory, as file with the same name was loaded from there and could run code, and don't fail on start if database can't be loaded\r\n- Don't show GeoIP error text like `<invalid ip address>` as peer country\r\n- Fix Deluge torrent details failing to load and showing client as offline when torrent has IPv6 peers\r\n- Require setuptools 77.0 or newer to build package, as older versions don't support SPDX license field\r\n- Replace geoip2fast with built-in peer country lookup by [ip-location-db](https://github.com/sapics/ip-location-db) data, downloaded on release: adds IPv6 peers, updates data from 2024, loads on first lookup in 25 ms and uses ~5 MiB of memory instead of ~40 MiB on start\r\n- Show Deluge peer country by name instead of code\r\n- Run tests on minimum supported dependency versions in CI\r\n\r\n### Removed\r\n\r\n- Remove `geoip2fast` dependency, replaced by built-in peer country lookup\r\n\r\n"}
+{"id":463349036,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOM7gUDM4bniUs","tag_name":"v5.0.0","target_commitish":"master","name":"v5.0.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-30T12:33:42Z","updated_at":"2026-11-30T12:37:01Z","published_at":"2026-11-30T12:37:01Z","assets":[],"body":"## [5.0.0] - 2026-11-30 - Carrot Harvester\r\n\r\n### Added\r\n\r\n- Add Bitsearch search provider (`bitsearch`), enabled by default\r\n- Add Knaben search provider (`knaben`), meta-indexer of public trackers, enabled by default\r\n- Add TheRARBG search provider (`therarbg`), enabled by default\r\n- Add LimeTorrents search provider (`limetorrents`), enabled by default\r\n- Add nekoBT anime search provider (`nekobt`), enabled by default\r\n- Add maximum search time to web search status while searching\r\n- Add marking torrents in list to run group actions (`space` to mark and move to next torrent, `V` to mark all/clear, `Esc` to clear marks before filters) [#164](https://github.com/anlar/tewi/pull/164)\r\n- Show names of torrents in remove confirmation\r\n- Add publishing release to PyPI from GitHub Actions\r\n- Add filtering torrents by category and label (combined with other filters)\r\n- Add copying magnet links of torrents to clipboard (`M`, marked torrents shown by filter one per line, or highlighted torrent), with v1 info hash also for qBittorrent hybrid torrents (v2-only torrents are skipped)\r\n- Add several torrents at once in add dialog, one per line\r\n- Merge web search results of the same torrent from several providers: categories combined, Source column shows count of other providers (e.g. `TPB +2`), details show every provider (block per provider in extended details)\r\n\r\n### Changed\r\n\r\n- **Breaking:** Read config values literally, without \"%\" interpolation: \"%\" in password or API key no longer crashes startup showing part of the value in error; replace \"%%\" escapes with single \"%\"\r\n- **Breaking:** Move start/stop torrent from `space` to `p` and change torrent priority from `p` to `i` (`space` marks torrents)\r\n- **Breaking:** Change key of \"Checking\" in filter dialog from `c` to `h`\r\n- Show torrent client version in top panel literally, without parsing it as markup, and remove control characters from it\r\n- Don't overwrite existing config file with `--create-config`, create new one readable only by owner from the start\r\n- Remove control characters from notifications and torrent client preferences, which could contain text from torrent client and search providers\r\n- Send torrent file downloaded from URL to Transmission directly, without writing it to temporary file\r\n- Send Prowlarr API key in `X-Api-Key` header instead of URL query\r\n- Warn on start if config file is accessible by other users\r\n- Open search result links the same way as other links, also in browser when running with textual-serve\r\n- Load search result details in background, so UI doesn't freeze while provider fetches extra details\r\n- Change default search providers order to `yts`, `nekobt`, `nyaa`, `tpb`, `therarbg`, `bitsearch`, `knaben`, `limetorrents`, `torrentscsv` (specialized providers first), with Jackett, Prowlarr and Bitmagnet last when all providers are listed\r\n- Remove control characters from search result details\r\n- Apply search timeout (`--search-timeout`) to the whole search: providers not finished in time are skipped and reported, instead of delaying results\r\n- Run torrent actions in background (UI doesn't freeze while torrent client process), and show failed action as warning instead of crashing\r\n- Copy text to system clipboard in addition to terminal one (OSC 52), also when copying selected text in inputs, so copying works in terminals without OSC 52 support\r\n- Don't use system clipboard in SSH session or textual-serve, where it belongs to machine running Tewi (copy only to terminal clipboard, don't fill link in add dialog)\r\n- Read clipboard in add dialog in background, so not responding clipboard program doesn't freeze UI\r\n- Show web search result details as plain text instead of Markdown\r\n- Show all statistics in web search result details, with `-` for empty values\r\n- Label Nyaa own category as \"Nyaa Category\" in search result details, to distinguish it from common \"Category\"\r\n- Load up to 100 Torrents-CSV search results (4 pages) instead of 25, as API ignores requested page size\r\n- Add source type (BluRay, WEB) to YTS result titles, to distinguish torrents of the same quality, and map 480p ones to Movies/SD category\r\n- Update YTS domain to yts.pw and magnet link trackers to ones recommended by YTS\r\n- Search selected Jackett indexers with single request instead of one request per indexer\r\n- Show error when all Jackett indexers failed to search instead of no results, and log failed indexers\r\n- Don't log Jackett API key and don't show Jackett links containing it (poster, blackhole) in search result details\r\n- Hide Jackett internal fields (category duplicate, volume factors, gain) in search result details and show HTML description as text\r\n- Map Bitmagnet games to PC/Games, ebooks to Books/EBook, and torrents of unknown content to Other instead of hiding them when categories are selected\r\n- Load up to 100 Bitmagnet search results instead of 50\r\n- Load Bitmagnet search result details by exact info hash instead of searching it as text, and show torrent files in them\r\n- Skip Usenet results and indexers in Prowlarr search, as only torrents can be added\r\n- Add Prowlarr results by Prowlarr download link instead of magnet link built from info hash, which has no trackers, so private torrents couldn't start\r\n- Show Prowlarr search error message (e.g. all indexers unavailable) instead of HTTP status only\r\n- Hide internal Prowlarr fields (protocol, comments link same as torrent page, zero IDs) in search result details, and don't show empty indexer info\r\n- Require positive values for int options: page size, refresh interval, search timeout and log size\r\n\r\n### Removed\r\n\r\n- **Breaking:** Remove `--debug` option and `debugpy` dev dependency\r\n- **Breaking:** Remove hidden `--limit-torrents` option and `limit_torrents` config option, which had no effect\r\n- Remove Torrentz2 search provider, as its site is shut down; `torrentz2` provider ID is now an alias for `bitsearch`, which serves the same torrent database\r\n- Remove unmaintained Flatpak manifest\r\n\r\n### Fixed\r\n\r\n- Fix missing timeout of rTorrent HTTPS connection, so not responding daemon doesn't block refresh forever\r\n- Fix web search results and details failing to show when a search provider doesn't report torrent size\r\n- Fix search provider counts (seeders, leechers, downloads, size, files) sent as text being parsed as markup in search results\r\n- Fix Jackett, Prowlarr, Bitmagnet, TPB, YTS and Nyaa search result details showing provider text as Markdown, which could add fake details or links with misleading text\r\n- Fix `--filter` not accepting `checking` and `incomplete` states, and show error for invalid `filter` in config instead of failing to initialize application\r\n- Fix setting category on Deluge silently doing nothing, as torrent hash wasn't sent to daemon\r\n- Fix duplicate web search results from different providers, which weren't merged when providers wrote the same info hash in different case or in Base32\r\n- Fix TPB search with several categories selected searching only the first one\r\n- Fix TPB search failing completely on single invalid result\r\n- Fix TPB search by category returning few results when other categories of the same TPB group (e.g. Movies for TV) took the result limit, and not finding PC and Mac games\r\n- Fix Nyaa search with several categories selected searching only the first one, TV search not finding Live Action, and searching all categories when Nyaa has none of selected ones\r\n- Fix YTS being searched when Movies category isn't selected\r\n- Fix YTS search failing completely on single invalid result, and link to movie page built from movie ID not opening\r\n- Fix Jackett search with several categories selected not filtering by category\r\n- Fix Jackett search failing completely on single invalid result\r\n- Fix Bitmagnet search ignoring selected categories, which left few results after filtering\r\n- Fix Bitmagnet search failing completely on single invalid result, show its timestamps in local time and episodes without duplication\r\n- Fix Prowlarr search failing completely on single invalid result, and skipping results without indexer flags\r\n- Fix IMDB links of Jackett and Prowlarr search results for IDs shorter than 7 digits\r\n- Fix crash when Transmission or qBittorrent fails to add torrent, show error instead\r\n- Fix total size of torrents missing in status bar while downloads are incomplete (e.g. \"5.37 GB\" shown instead of \"5.37 GB / 10.74 GB\")\r\n\r\n"}

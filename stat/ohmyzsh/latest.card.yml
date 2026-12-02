@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-11-30T10:50:55Z
+  collectedAt: 2026-12-01T18:28:18Z
 timeline:
   created: 2009-08-28
   lastCommit: 2026-11-29
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 190930
+  star: 191013
   watcher: 2694
-  fork: 27037
+  fork: 27039
   release: 0
   contributor: 2609
-  pullRequest: 8525
+  pullRequest: 8528
   issue: 5112
 language:
   Shell: 2133624
@@ -29,63 +29,63 @@ language:
 totalBytes: 2158722
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
-    mergedPR: 41
-    openPR: 25
-    closedIssue: 9
+    mergedPR: 38
+    openPR: 26
+    closedIssue: 8
     openIssue: 2
     commit: 77
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
-    mergedPR: 75
-    openPR: 34
+    mergedPR: 74
+    openPR: 37
     closedIssue: 17
     openIssue: 2
     commit: 109
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 146
-    openPR: 45
+    openPR: 48
     closedIssue: 26
     openIssue: 5
     commit: 192
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
-    mergedPR: 235
-    openPR: 50
+    mergedPR: 233
+    openPR: 53
     closedIssue: 50
     openIssue: 9
     commit: 280
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 0
-    mergedPR: 381
-    openPR: 60
+    mergedPR: 380
+    openPR: 63
     closedIssue: 90
     openIssue: 14
     commit: 416
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 0
     mergedPR: 591
-    openPR: 65
-    closedIssue: 252
+    openPR: 68
+    closedIssue: 251
     openIssue: 21
     commit: 644
 total:
   release: 0
   mergedPR: 3873
-  openPR: 76
+  openPR: 79
   closedIssue: 5076
   openIssue: 36
   commit: 8081
 ---
 path: /home/runner/.x-repo/github.com/ohmyzsh/ohmyzsh
-collectedAt: 2026-11-30T10:50:57Z
+collectedAt: 2026-12-01T18:28:21Z
 loc:
   Zsh:
     code: 30241
@@ -148,7 +148,7 @@ total:
   blanks: 9645
   files: 840
 ---
-date: "2026-11-29T17:10:04Z"
+date: "2026-12-01T07:35:20Z"
 repo:
   name: github.com/ohmyzsh/ohmyzsh
   commit: f8277e5043302a15094bedffcaca48e497fbcbac
@@ -157,10 +157,26 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.1
 checks:
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 21 issue activity found in the last 90 days -- score normalized to 10
     details: null
+  - name: Pinned-Dependencies
+    score: 6
+    reason: dependency not pinned by hash detected -- score normalized to 6
+    details:
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/dependencies.yml:45'
+      - 'Warn: npmCommand not pinned by hash: .github/workflows/installer.yml:58'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:57'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:58'
+      - 'Info:  13 out of  13 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   7 out of   7 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   3 pipCommand dependencies pinned'
+      - 'Info:   0 out of   1 npmCommand dependencies pinned'
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
@@ -173,10 +189,6 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
@@ -202,18 +214,6 @@ checks:
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Pinned-Dependencies
-    score: 6
-    reason: dependency not pinned by hash detected -- score normalized to 6
-    details:
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/dependencies.yml:45'
-      - 'Warn: npmCommand not pinned by hash: .github/workflows/installer.yml:58'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:57'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/main.yml:58'
-      - 'Info:  13 out of  13 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   7 out of   7 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   3 pipCommand dependencies pinned'
-      - 'Info:   0 out of   1 npmCommand dependencies pinned'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -231,6 +231,12 @@ checks:
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
       - 'Warn: 2 commits out of 30 are checked with a SAST tool'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.txt:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE.txt:0'
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
@@ -253,12 +259,6 @@ checks:
       - 'Warn: ''last push approval'' is disabled on branch ''master'''
       - 'Warn: no status checks found to merge onto branch ''master'''
       - 'Info: PRs are required in order to make changes on branch ''master'''
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE.txt:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE.txt:0'
   - name: CI-Tests
     score: 9
     reason: 28 out of 30 merged PRs checked by a CI test -- score normalized to 9

@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-11-30T10:27:00Z
+  collectedAt: 2026-12-01T18:26:15Z
 timeline:
   created: 2015-03-13
   lastCommit: 2026-11-25
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 2263
   watcher: 34
-  fork: 174
+  fork: 175
   release: 0
   contributor: 140
   pullRequest: 399
@@ -28,7 +28,7 @@ language:
 totalBytes: 316444
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 1
     openPR: 0
@@ -36,7 +36,7 @@ recent:
     openIssue: 1
     commit: 3
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 11
     openPR: 1
@@ -44,7 +44,7 @@ recent:
     openIssue: 1
     commit: 24
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 16
     openPR: 2
@@ -52,7 +52,7 @@ recent:
     openIssue: 1
     commit: 31
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
     mergedPR: 27
     openPR: 3
@@ -60,7 +60,7 @@ recent:
     openIssue: 1
     commit: 51
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 0
     mergedPR: 36
     openPR: 4
@@ -68,7 +68,7 @@ recent:
     openIssue: 2
     commit: 63
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 0
     mergedPR: 79
     openPR: 5
@@ -84,7 +84,7 @@ total:
   commit: 1475
 ---
 path: /home/runner/.x-repo/github.com/pypa/flit
-collectedAt: 2026-11-30T10:27:00Z
+collectedAt: 2026-12-01T18:26:16Z
 loc:
   Python:
     code: 7789
@@ -152,19 +152,15 @@ total:
   blanks: 2075
   files: 231
 ---
-date: "2026-11-16"
+date: "2026-11-30"
 repo:
   name: github.com/pypa/flit
-  commit: eeaf9e783c87c331f1d73bb2f5553fc79016aae1
+  commit: 98db9ce28f770ba0d1beece09de3381d5004cb64
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
-score: 6
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 5.9
 checks:
-  - name: Code-Review
-    score: 6
-    reason: Found 8/12 approved changesets -- score normalized to 6
-    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -181,6 +177,10 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Code-Review
+    score: 5
+    reason: Found 8/15 approved changesets -- score normalized to 5
+    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -191,23 +191,6 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Pinned-Dependencies
-    score: 0
-    reason: dependency not pinned by hash detected -- score normalized to 0
-    details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:38: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:63: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:78: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:84: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
-      - 'Warn: pipCommand not pinned by hash: flit_core/update-vendored-tomli.sh:9'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test.yml:73'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test.yml:44'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test.yml:45'
-      - 'Info:   0 out of   5 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   4 pipCommand dependencies pinned'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -223,21 +206,38 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Signed-Releases
     score: -1
     reason: no releases found
     details: null
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
+  - name: Pinned-Dependencies
+    score: 0
+    reason: dependency not pinned by hash detected -- score normalized to 0
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:39: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test.yml:82: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:88: update your workflow using https://app.stepsecurity.io/secureworkflow/pypa/flit/test.yml/main?enable=pin'
+      - 'Warn: pipCommand not pinned by hash: flit_core/update-vendored-tomli.sh:9'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test.yml:48'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test.yml:49'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test.yml:77'
+      - 'Info:   0 out of   5 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   4 pipCommand dependencies pinned'
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/test.yml:55'
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/test.yml:59'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
-      - 'Warn: 0 commits out of 29 are checked with a SAST tool'
+      - 'Warn: 0 commits out of 27 are checked with a SAST tool'

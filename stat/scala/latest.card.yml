@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.12.21"
   latestRelease: "v2.12.21"
   latestPrerelease: "v2.13.0-RC3"
-  collectedAt: 2026-11-30T11:16:50Z
+  collectedAt: 2026-12-01T19:22:28Z
 timeline:
   created: 2011-12-01
   lastCommit: 2026-11-27
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2025-12-08
   lastPrerelease: 2019-05-29
 popularity:
-  star: 14542
+  star: 14543
   watcher: 713
-  fork: 3187
+  fork: 3188
   release: 80
   contributor: 602
-  pullRequest: 11379
+  pullRequest: 11380
   issue: 0
 language:
   Scala: 21019901
@@ -38,63 +38,63 @@ language:
 totalBytes: 21533579
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 51
-    openPR: 34
+    openPR: 35
     closedIssue: 0
     openIssue: 0
     commit: 90
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 110
-    openPR: 37
+    openPR: 38
     closedIssue: 0
     openIssue: 0
     commit: 346
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 0
     mergedPR: 115
-    openPR: 38
+    openPR: 39
     closedIssue: 0
     openIssue: 0
     commit: 363
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 0
     mergedPR: 137
-    openPR: 38
+    openPR: 39
     closedIssue: 0
     openIssue: 0
     commit: 418
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 1
     mergedPR: 187
-    openPR: 41
+    openPR: 42
     closedIssue: 0
     openIssue: 0
     commit: 534
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 4
-    mergedPR: 386
-    openPR: 44
+    mergedPR: 384
+    openPR: 45
     closedIssue: 0
     openIssue: 0
     commit: 992
 total:
   release: 80
   mergedPR: 8848
-  openPR: 47
+  openPR: 48
   closedIssue: 0
   openIssue: 0
   commit: 41029
 ---
 path: /home/runner/.x-repo/github.com/scala/scala
-collectedAt: 2026-11-30T11:17:19Z
+collectedAt: 2026-12-01T19:23:13Z
 loc:
   Scala:
     code: 396083
@@ -192,36 +192,28 @@ total:
   blanks: 78965
   files: 10314
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/scala/scala
-  commit: 713241d26f48c91b5cf3a70e7429f259feb0d132
+  commit: 15a46484e01f502855f9dee2cb26e5d232d4d602
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 5.9
+score: 6.1
 checks:
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Code-Review
-    score: 8
-    reason: Found 17/19 approved changesets -- score normalized to 8
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Token-Permissions
+  - name: Maintained
     score: 10
-    reason: GitHub workflow tokens follow principle of least privilege
-    details:
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:13'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:16'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/validate.yml:6'
-      - 'Info: no jobLevel write permissions found'
+    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
   - name: Security-Policy
     score: 9
     reason: security policy file detected
@@ -230,6 +222,14 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Token-Permissions
+    score: 10
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:13'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:16'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/validate.yml:6'
+      - 'Info: no jobLevel write permissions found'
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -258,6 +258,18 @@ checks:
       - 'Info: Possibly incomplete results: error parsing shell code: a command can only contain words and redirects; encountered `(`: test/files/run/t7791-script-linenums.script:0'
       - 'Info:   7 out of   7 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   4 out of   4 third-party GitHubAction dependencies pinned'
+  - name: Binary-Artifacts
+    score: 2
+    reason: binaries present in source code
+    details:
+      - 'Warn: binary detected: test/files/jvm/libnatives-32.so:1'
+      - 'Warn: binary detected: test/files/jvm/libnatives-64.so:1'
+      - 'Warn: binary detected: test/files/jvm/libnatives-arm.jnilib:1'
+      - 'Warn: binary detected: test/files/jvm/libnatives-x86.jnilib:1'
+      - 'Warn: binary detected: test/files/jvm/natives-32.dll:1'
+      - 'Warn: binary detected: test/files/jvm/natives-64.dll:1'
+      - 'Warn: binary detected: test/sbt-test/source-dependencies/canon/actual/a.jar:1'
+      - 'Warn: binary detected: test/sbt-test/source-dependencies/canon/lib/a.jar:1'
   - name: Branch-Protection
     score: 4
     reason: branch protection is not maximal on development and all release branches
@@ -272,18 +284,6 @@ checks:
       - 'Warn: ''up-to-date branches'' is disabled on branch ''2.13.x'''
       - 'Info: status check found to merge onto on branch ''2.13.x'''
       - 'Info: PRs are required in order to make changes on branch ''2.13.x'''
-  - name: Binary-Artifacts
-    score: 2
-    reason: binaries present in source code
-    details:
-      - 'Warn: binary detected: test/files/jvm/libnatives-32.so:1'
-      - 'Warn: binary detected: test/files/jvm/libnatives-64.so:1'
-      - 'Warn: binary detected: test/files/jvm/libnatives-arm.jnilib:1'
-      - 'Warn: binary detected: test/files/jvm/libnatives-x86.jnilib:1'
-      - 'Warn: binary detected: test/files/jvm/natives-32.dll:1'
-      - 'Warn: binary detected: test/files/jvm/natives-64.dll:1'
-      - 'Warn: binary detected: test/sbt-test/source-dependencies/canon/actual/a.jar:1'
-      - 'Warn: binary detected: test/sbt-test/source-dependencies/canon/lib/a.jar:1'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.

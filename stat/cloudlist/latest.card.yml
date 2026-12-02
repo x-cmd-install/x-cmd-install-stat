@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.5.1"
   latestRelease: "v1.5.1"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T08:43:34Z
+  collectedAt: 2026-12-01T18:09:14Z
 timeline:
   created: 2020-10-25
   lastCommit: 2026-11-30
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 1060
   watcher: 31
-  fork: 133
+  fork: 135
   release: 19
   contributor: 41
-  pullRequest: 713
-  issue: 106
+  pullRequest: 721
+  issue: 108
 language:
   Go: 732427
   Dockerfile: 553
@@ -29,63 +29,63 @@ language:
 totalBytes: 733386
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 8
-    openPR: 0
+    openPR: 8
     closedIssue: 3
-    openIssue: 0
+    openIssue: 2
     commit: 6
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 2
     mergedPR: 36
-    openPR: 0
+    openPR: 8
     closedIssue: 29
-    openIssue: 0
+    openIssue: 2
     commit: 61
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 2
     mergedPR: 37
-    openPR: 0
+    openPR: 8
     closedIssue: 29
-    openIssue: 0
+    openIssue: 2
     commit: 62
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 2
     mergedPR: 42
-    openPR: 0
+    openPR: 8
     closedIssue: 30
-    openIssue: 0
+    openIssue: 2
     commit: 72
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 4
     mergedPR: 61
-    openPR: 0
+    openPR: 8
     closedIssue: 39
-    openIssue: 0
+    openIssue: 2
     commit: 120
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 7
     mergedPR: 123
-    openPR: 0
+    openPR: 8
     closedIssue: 59
-    openIssue: 0
+    openIssue: 2
     commit: 292
 total:
   release: 19
   mergedPR: 476
-  openPR: 0
+  openPR: 8
   closedIssue: 106
-  openIssue: 0
+  openIssue: 2
   commit: 1031
 ---
 path: /home/runner/.x-repo/github.com/projectdiscovery/cloudlist
-collectedAt: 2026-11-30T08:43:35Z
+collectedAt: 2026-12-01T18:09:15Z
 loc:
   Go:
     code: 19715
@@ -118,19 +118,15 @@ total:
   blanks: 3493
   files: 148
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/projectdiscovery/cloudlist
-  commit: f3fcaece8771296ffe71010b6650c31051af149d
+  commit: 4af006b09b5e399d698e9f39253a750d9277587b
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 6.2
 checks:
-  - name: Code-Review
-    score: 8
-    reason: Found 8/9 approved changesets -- score normalized to 8
-    details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 29 issue activity found in the last 90 days -- score normalized to 10
@@ -138,6 +134,10 @@ checks:
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
+    details: null
+  - name: Code-Review
+    score: 8
+    reason: Found 7/8 approved changesets -- score normalized to 8
     details: null
   - name: Binary-Artifacts
     score: 10
@@ -147,8 +147,8 @@ checks:
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
     details:
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:16'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql-analysis.yml:15'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:16'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/dependabot-auto-merge.yaml:12'
       - 'Warn: no topLevel permission defined: .github/workflows/build-test.yml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/codeql-analysis.yml:1'
@@ -202,11 +202,6 @@ checks:
     score: -1
     reason: 'internal error: error during GetBranch(main): error during branchesHandler.query: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release-test.yml:12'
   - name: SAST
     score: 9
     reason: SAST tool detected but not run on all commits
@@ -238,4 +233,9 @@ checks:
       - 'Info:   0 out of   8 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   9 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   1 containerImage dependencies pinned'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release-test.yml:12'
 ---

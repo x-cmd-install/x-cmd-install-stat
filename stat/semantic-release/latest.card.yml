@@ -2,91 +2,91 @@ about:
   description: "📦🚀 Fully automated version management and package publishing"
   license: MIT
   homepage: https://semantic-release.org
-  head: 259938d
+  head: a32df2e
   archived: false
   latestVersion: "v26.0.2-beta.1"
   latestRelease: "v26.0.1"
   latestPrerelease: "v26.0.2-beta.1"
-  collectedAt: 2026-11-30T10:44:09Z
+  collectedAt: 2026-12-01T18:18:56Z
 timeline:
   created: 2014-09-15
-  lastCommit: 2026-11-26
+  lastCommit: 2026-11-30
   lastVersion: 2026-11-20
   lastRelease: 2026-11-16
   lastPrerelease: 2026-11-20
 popularity:
-  star: 24208
+  star: 24215
   watcher: 63
   fork: 1809
   release: 467
   contributor: 259
-  pullRequest: 2198
+  pullRequest: 2199
   issue: 1547
 language:
   JavaScript: 153111
 totalBytes: 153111
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 6
-    mergedPR: 28
+    mergedPR: 29
     openPR: 10
     closedIssue: 1
     openIssue: 7
-    commit: 33
+    commit: 34
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 10
-    mergedPR: 32
+    mergedPR: 33
     openPR: 16
     closedIssue: 4
     openIssue: 7
-    commit: 36
+    commit: 37
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 11
     mergedPR: 45
     openPR: 17
     closedIssue: 5
     openIssue: 7
-    commit: 50
+    commit: 51
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 18
-    mergedPR: 120
-    openPR: 23
+    mergedPR: 119
+    openPR: 22
     closedIssue: 13
     openIssue: 8
-    commit: 129
+    commit: 130
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 19
     mergedPR: 277
     openPR: 32
-    closedIssue: 27
+    closedIssue: 26
     openIssue: 18
-    commit: 290
+    commit: 291
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 56
-    mergedPR: 582
+    mergedPR: 583
     openPR: 39
     closedIssue: 72
-    openIssue: 26
-    commit: 651
+    openIssue: 25
+    commit: 650
 total:
   release: 467
-  mergedPR: 1764
+  mergedPR: 1765
   openPR: 72
   closedIssue: 1207
   openIssue: 340
-  commit: 2275
+  commit: 2276
 ---
 path: /home/runner/.x-repo/github.com/semantic-release/semantic-release
-collectedAt: 2026-11-30T10:44:14Z
+collectedAt: 2026-12-01T18:19:01Z
 loc:
   Json:
-    code: 17167
+    code: 17159
     comments: 0
     blanks: 0
     files: 2
@@ -116,23 +116,35 @@ loc:
     blanks: 163
     files: 3
 total:
-  code: 20829
+  code: 20821
   comments: 1184
   blanks: 718
   files: 33
 ---
-date: "2026-11-30T02:36:11Z"
+date: "2026-11-30T19:14:24Z"
 repo:
   name: github.com/semantic-release/semantic-release
-  commit: 259938dafea38af036ece652e4ef3b7447c309f3
+  commit: a32df2ecde3748fa6b3c7be979a240cd0e56a849
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 7.8
 checks:
+  - name: Token-Permissions
+    score: 10
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:11'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecard.yml:8'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:16'
+      - 'Info: no jobLevel write permissions found'
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Maintained
     score: 10
@@ -142,25 +154,13 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
-  - name: Token-Permissions
-    score: 10
-    reason: GitHub workflow tokens follow principle of least privilege
-    details:
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:11'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecard.yml:8'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:16'
-      - 'Info: no jobLevel write permissions found'
   - name: Pinned-Dependencies
     score: 4
     reason: dependency not pinned by hash detected -- score normalized to 4
     details:
       - 'Warn: npmCommand not pinned by hash: .github/workflows/release.yml:29'
-      - 'Warn: npmCommand not pinned by hash: .github/workflows/test.yml:64'
       - 'Warn: npmCommand not pinned by hash: .github/workflows/test.yml:45'
+      - 'Warn: npmCommand not pinned by hash: .github/workflows/test.yml:64'
       - 'Info:   9 out of   9 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   1 out of   1 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   3 npmCommand dependencies pinned'
@@ -168,11 +168,21 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
     details:
-      - 'Info: detected update tool: Dependabot: :0'
+      - 'Warn: no fuzzer integrations found'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Vulnerabilities
     score: 0
     reason: 12 existing vulnerabilities detected
@@ -194,26 +204,6 @@ checks:
     reason: SAST tool is run on all commits
     details:
       - 'Info: all commits (30) are checked with a SAST tool'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:13'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -222,6 +212,16 @@ checks:
       - 'Info: Found linked content: github.com/semantic-release/.github/.github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/semantic-release/.github/.github/SECURITY.md:1'
       - 'Info: Found text in security policy: github.com/semantic-release/.github/.github/SECURITY.md:1'
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: :0'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:13'
   - name: Branch-Protection
     score: 5
     reason: branch protection is not maximal on development and all release branches

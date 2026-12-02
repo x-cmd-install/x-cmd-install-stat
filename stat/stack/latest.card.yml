@@ -7,7 +7,7 @@ about:
   latestVersion: "rc/v4.1.0.3"
   latestRelease: "v3.11.1"
   latestPrerelease: "rc/v4.1.0.3"
-  collectedAt: 2026-11-30T09:13:21Z
+  collectedAt: 2026-12-01T16:51:38Z
 timeline:
   created: 2015-04-29
   lastCommit: 2026-11-25
@@ -33,7 +33,7 @@ language:
 totalBytes: 2631029
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 3
     openPR: 1
@@ -41,7 +41,7 @@ recent:
     openIssue: 1
     commit: 11
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 1
     mergedPR: 8
     openPR: 1
@@ -49,7 +49,7 @@ recent:
     openIssue: 1
     commit: 32
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 1
     mergedPR: 13
     openPR: 1
@@ -57,15 +57,15 @@ recent:
     openIssue: 1
     commit: 45
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 3
-    mergedPR: 29
+    mergedPR: 28
     openPR: 2
     closedIssue: 15
     openIssue: 4
     commit: 134
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 7
     mergedPR: 95
     openPR: 2
@@ -73,13 +73,13 @@ recent:
     openIssue: 10
     commit: 396
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 13
-    mergedPR: 191
+    mergedPR: 189
     openPR: 5
     closedIssue: 80
-    openIssue: 31
-    commit: 802
+    openIssue: 30
+    commit: 799
 total:
   release: 82
   mergedPR: 2251
@@ -89,7 +89,7 @@ total:
   commit: 11915
 ---
 path: /home/runner/.x-repo/github.com/commercialhaskell/stack
-collectedAt: 2026-11-30T09:13:28Z
+collectedAt: 2026-12-01T16:51:48Z
 loc:
   Haskell:
     code: 50591
@@ -177,10 +177,10 @@ total:
   blanks: 13274
   files: 1267
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/commercialhaskell/stack
-  commit: 0d9a04ef2dda5130a7851cce7cd5fe9a9952c42a
+  commit: 4bb6291108d9bd70fa4e1a38904c9145fe42b365
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -188,21 +188,21 @@ score: 4.9
 checks:
   - name: Code-Review
     score: 1
-    reason: Found 3/17 approved changesets -- score normalized to 1
+    reason: Found 3/18 approved changesets -- score normalized to 1
     details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -264,6 +264,11 @@ checks:
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''master'''
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 19 are checked with a SAST tool'
   - name: Signed-Releases
     score: 8
     reason: 5 out of the last 5 releases have a total of 5 signed artifacts.
@@ -278,11 +283,6 @@ checks:
       - 'Warn: release artifact v3.11.1 does not have provenance: https://api.github.com/repos/commercialhaskell/stack/releases/339023687'
       - 'Warn: release artifact rc/v3.11.0.1 does not have provenance: https://api.github.com/repos/commercialhaskell/stack/releases/332020658'
       - 'Warn: release artifact v3.9.3 does not have provenance: https://api.github.com/repos/commercialhaskell/stack/releases/288379929'
-  - name: SAST
-    score: 0
-    reason: SAST tool is not run on all commits -- score normalized to 0
-    details:
-      - 'Warn: 0 commits out of 21 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -308,11 +308,11 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/stan.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/stan.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/stan.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/stan.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/tmate.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/tmate.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:58: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:61: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/unit-tests.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/commercialhaskell/stack/unit-tests.yml/master?enable=pin'
       - 'Warn: containerImage not pinned by hash: .devcontainer/GHC.Dockerfile:12'
       - 'Warn: containerImage not pinned by hash: .devcontainer/GHC.Dockerfile:26'
       - 'Warn: containerImage not pinned by hash: .devcontainer/GHC.Dockerfile:28: pin your Docker image by updating quay.io/benz0li/hlsi:latest to quay.io/benz0li/hlsi:latest@sha256:f22bf64150d817acc05dea5db3467862c27683b4b3de086c07cdcd7f392553ed'
@@ -326,6 +326,6 @@ checks:
       - 'Warn: downloadThenRun not pinned by hash: .github/workflows/unit-tests.yml:84'
       - 'Info:   0 out of  18 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   8 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   8 containerImage dependencies pinned'
       - 'Info:   0 out of   3 downloadThenRun dependencies pinned'
+      - 'Info:   0 out of   8 containerImage dependencies pinned'
 ---
