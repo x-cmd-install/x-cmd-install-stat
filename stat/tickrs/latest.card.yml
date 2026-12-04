@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.15.0"
   latestRelease: "v0.15.0"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T05:38:03Z
+  collectedAt: 2026-12-04T12:25:01Z
 timeline:
   created: 2020-02-20
   lastCommit: 2026-05-19
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2025-12-15
   lastPrerelease: 
 popularity:
-  star: 1715
+  star: 1717
   watcher: 17
   fork: 99
   release: 35
@@ -27,7 +27,7 @@ language:
 totalBytes: 223931
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 1
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-01
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 1
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-01
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 1
@@ -51,7 +51,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-03
+    since: 2026-06-07
     release: 0
     mergedPR: 0
     openPR: 1
@@ -59,7 +59,7 @@ recent:
     openIssue: 1
     commit: 0
   last360d:
-    since: 2025-12-05
+    since: 2025-12-09
     release: 1
     mergedPR: 6
     openPR: 2
@@ -67,7 +67,7 @@ recent:
     openIssue: 3
     commit: 11
   last720d:
-    since: 2024-12-10
+    since: 2024-12-14
     release: 2
     mergedPR: 8
     openPR: 2
@@ -83,7 +83,7 @@ total:
   commit: 208
 ---
 path: /home/runner/.x-repo/github.com/tarkah/tickrs
-collectedAt: 2026-11-30T05:38:03Z
+collectedAt: 2026-12-04T12:25:01Z
 loc:
   Rust:
     code: 5946
@@ -106,7 +106,7 @@ total:
   blanks: 1073
   files: 40
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/tarkah/tickrs
   commit: dbeaa747c2a7265bf09f9ab32c8655d1f118fc3a
@@ -119,10 +119,11 @@ checks:
     score: 0
     reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
     details: null
-  - name: Code-Review
-    score: 3
-    reason: Found 9/30 approved changesets -- score normalized to 3
-    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -131,11 +132,10 @@ checks:
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Code-Review
+    score: 3
+    reason: Found 9/30 approved changesets -- score normalized to 3
+    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -194,6 +194,11 @@ checks:
       - 'Warn: release artifact v0.14.10 does not have provenance: https://api.github.com/repos/tarkah/tickrs/releases/160936038'
       - 'Warn: release artifact v0.14.9 does not have provenance: https://api.github.com/repos/tarkah/tickrs/releases/113579977'
       - 'Warn: release artifact v0.14.8 does not have provenance: https://api.github.com/repos/tarkah/tickrs/releases/93328714'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 12 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -228,9 +233,4 @@ checks:
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/test.yml:56: update your workflow using https://app.stepsecurity.io/secureworkflow/tarkah/tickrs/test.yml/master?enable=pin'
       - 'Info:   0 out of  13 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of  15 third-party GitHubAction dependencies pinned'
-  - name: SAST
-    score: 0
-    reason: SAST tool is not run on all commits -- score normalized to 0
-    details:
-      - 'Warn: 0 commits out of 12 are checked with a SAST tool'
 ---

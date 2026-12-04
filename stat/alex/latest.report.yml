@@ -7,7 +7,7 @@ about:
   latestVersion: "11.0.1"
   latestRelease: "11.0.1"
   latestPrerelease: ""
-  collectedAt: 2026-11-29T06:48:09Z
+  collectedAt: 2026-12-04T00:42:41Z
 timeline:
   created: 2015-08-15
   lastCommit: 2024-11-27
@@ -27,7 +27,7 @@ language:
 totalBytes: 28001
 recent:
   last30d:
-    since: 2026-10-30
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-09-30
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-08-31
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -51,7 +51,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-02
+    since: 2026-06-07
     release: 0
     mergedPR: 0
     openPR: 0
@@ -59,7 +59,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-04
+    since: 2025-12-09
     release: 0
     mergedPR: 0
     openPR: 1
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-09
+    since: 2024-12-14
     release: 0
     mergedPR: 0
     openPR: 3
@@ -83,7 +83,7 @@ total:
   commit: 301
 ---
 path: /home/runner/.x-repo/github.com/get-alex/alex
-collectedAt: 2026-11-29T06:48:10Z
+collectedAt: 2026-12-04T00:42:42Z
 loc:
   JavaScript:
     code: 832
@@ -126,7 +126,7 @@ total:
   blanks: 338
   files: 22
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/get-alex/alex
   commit: 9a57595d1050d8fff99dc073670ee2bb41c925f6
@@ -135,9 +135,19 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 2.6
 checks:
-  - name: Dangerous-Workflow
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Warn: no topLevel permission defined: .github/workflows/main.yml:1'
+      - 'Info: no jobLevel write permissions found'
+  - name: Maintained
+    score: 0
+    reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+    details: null
+  - name: Binary-Artifacts
     score: 10
-    reason: no dangerous workflow patterns detected
+    reason: no binaries found in the repo
     details: null
   - name: Code-Review
     score: 1
@@ -148,20 +158,10 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Maintained
-    score: 0
-    reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-    details: null
-  - name: Binary-Artifacts
+  - name: Dangerous-Workflow
     score: 10
-    reason: no binaries found in the repo
+    reason: no dangerous workflow patterns detected
     details: null
-  - name: Token-Permissions
-    score: 0
-    reason: detected GitHub workflow tokens with excessive permissions
-    details:
-      - 'Warn: no topLevel permission defined: .github/workflows/main.yml:1'
-      - 'Info: no jobLevel write permissions found'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -177,6 +177,19 @@ checks:
     details:
       - 'Info: project has a license file: license:0'
       - 'Info: FSF or OSI recognized license: MIT License: license:0'
+  - name: Branch-Protection
+    score: 0
+    reason: branch protection not enabled on development/release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''main'''
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -184,11 +197,6 @@ checks:
       - 'Warn: release artifact 9.1.0 not signed: https://api.github.com/repos/get-alex/alex/releases/33910552'
       - 'Warn: release artifact 9.1.0 is not immutable: https://api.github.com/repos/get-alex/alex/releases/33910552'
       - 'Warn: release artifact 9.1.0 does not have provenance: https://api.github.com/repos/get-alex/alex/releases/33910552'
-  - name: Branch-Protection
-    score: 0
-    reason: branch protection not enabled on development/release branches
-    details:
-      - 'Warn: branch protection not enabled for branch ''main'''
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -200,14 +208,6 @@ checks:
       - 'Info:   0 out of   2 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   1 npmCommand dependencies pinned'
-  - name: Security-Policy
-    score: 0
-    reason: security policy file not detected
-    details:
-      - 'Warn: no security policy file detected'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0

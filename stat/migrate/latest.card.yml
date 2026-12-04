@@ -7,7 +7,7 @@ about:
   latestVersion: "v4.20.1"
   latestRelease: "v4.20.1"
   latestPrerelease: "v4.15.0-beta.1"
-  collectedAt: 2026-12-01T18:13:54Z
+  collectedAt: 2026-12-04T03:19:28Z
 timeline:
   created: 2018-01-19
   lastCommit: 2026-11-16
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-09-09
   lastPrerelease: 2021-08-04
 popularity:
-  star: 19127
+  star: 19160
   watcher: 83
-  fork: 1759
+  fork: 1749
   release: 57
   contributor: 245
-  pullRequest: 725
-  issue: 696
+  pullRequest: 726
+  issue: 697
 language:
   Go: 586420
   Makefile: 4546
@@ -31,63 +31,63 @@ language:
 totalBytes: 592473
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-04
     release: 0
     mergedPR: 1
     openPR: 6
     closedIssue: 0
-    openIssue: 0
+    openIssue: 1
     commit: 2
   last60d:
-    since: 2026-10-02
+    since: 2026-10-05
     release: 0
     mergedPR: 2
-    openPR: 15
+    openPR: 13
     closedIssue: 1
-    openIssue: 3
+    openIssue: 4
     commit: 2
   last90d:
-    since: 2026-09-02
+    since: 2026-09-05
     release: 2
-    mergedPR: 4
-    openPR: 25
+    mergedPR: 3
+    openPR: 26
     closedIssue: 1
-    openIssue: 6
+    openIssue: 7
     commit: 9
   last180d:
-    since: 2026-06-04
+    since: 2026-06-07
     release: 2
     mergedPR: 9
-    openPR: 41
+    openPR: 42
     closedIssue: 1
-    openIssue: 11
+    openIssue: 12
     commit: 15
   last360d:
-    since: 2025-12-06
+    since: 2025-12-09
     release: 2
     mergedPR: 16
-    openPR: 60
+    openPR: 61
     closedIssue: 3
-    openIssue: 21
+    openIssue: 22
     commit: 17
   last720d:
-    since: 2024-12-11
+    since: 2024-12-14
     release: 6
     mergedPR: 41
-    openPR: 87
+    openPR: 88
     closedIssue: 13
-    openIssue: 48
+    openIssue: 49
     commit: 75
 total:
   release: 57
   mergedPR: 295
-  openPR: 187
+  openPR: 188
   closedIssue: 380
-  openIssue: 316
+  openIssue: 317
   commit: 1448
 ---
 path: /home/runner/.x-repo/github.com/golang-migrate/migrate
-collectedAt: 2026-12-01T18:13:56Z
+collectedAt: 2026-12-04T03:19:29Z
 loc:
   Go:
     code: 19132
@@ -130,22 +130,26 @@ total:
   blanks: 3738
   files: 380
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/golang-migrate/migrate
   commit: a746b101346e08a053e579a1a9259b79ecd8a9fd
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 5.5
+score: 5.3
 checks:
-  - name: Maintained
+  - name: Dangerous-Workflow
     score: 10
-    reason: 11 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Code-Review
     score: 8
     reason: Found 16/20 approved changesets -- score normalized to 8
+    details: null
+  - name: Maintained
+    score: 8
+    reason: 9 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 8
     details: null
   - name: Security-Policy
     score: 10
@@ -155,10 +159,6 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -219,6 +219,11 @@ checks:
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/ci.yaml:52'
+  - name: SAST
+    score: 2
+    reason: SAST tool is not run on all commits -- score normalized to 2
+    details:
+      - 'Warn: 8 commits out of 30 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -250,9 +255,4 @@ checks:
       - 'Info:   0 out of   8 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of  11 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   5 containerImage dependencies pinned'
-  - name: SAST
-    score: 2
-    reason: SAST tool is not run on all commits -- score normalized to 2
-    details:
-      - 'Warn: 8 commits out of 30 are checked with a SAST tool'
 ---

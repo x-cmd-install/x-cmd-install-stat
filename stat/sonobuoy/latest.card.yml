@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.57.5"
   latestRelease: "v0.57.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:32:51Z
+  collectedAt: 2026-12-04T02:09:19Z
 timeline:
   created: 2017-07-26
   lastCommit: 2026-11-27
@@ -33,7 +33,7 @@ language:
 totalBytes: 1093138
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-04
     release: 0
     mergedPR: 1
     openPR: 3
@@ -41,7 +41,7 @@ recent:
     openIssue: 2
     commit: 1
   last60d:
-    since: 2026-10-02
+    since: 2026-10-05
     release: 0
     mergedPR: 2
     openPR: 4
@@ -49,7 +49,7 @@ recent:
     openIssue: 3
     commit: 3
   last90d:
-    since: 2026-09-02
+    since: 2026-09-05
     release: 0
     mergedPR: 2
     openPR: 5
@@ -57,7 +57,7 @@ recent:
     openIssue: 4
     commit: 3
   last180d:
-    since: 2026-06-04
+    since: 2026-06-07
     release: 1
     mergedPR: 6
     openPR: 8
@@ -65,15 +65,15 @@ recent:
     openIssue: 13
     commit: 9
   last360d:
-    since: 2025-12-06
+    since: 2025-12-09
     release: 1
     mergedPR: 8
     openPR: 10
-    closedIssue: 6
-    openIssue: 14
+    closedIssue: 4
+    openIssue: 13
     commit: 12
   last720d:
-    since: 2024-12-11
+    since: 2024-12-14
     release: 2
     mergedPR: 17
     openPR: 12
@@ -89,7 +89,7 @@ total:
   commit: 1275
 ---
 path: /home/runner/.x-repo/github.com/vmware-tanzu/sonobuoy
-collectedAt: 2026-12-01T18:32:55Z
+collectedAt: 2026-12-04T02:09:26Z
 loc:
   Go:
     code: 23798
@@ -172,26 +172,18 @@ total:
   blanks: 28033
   files: 1698
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/vmware-tanzu/sonobuoy
-  commit: 37713df2d474af7dd4501fd9af336acc8ff7f9cd
+  commit: d82268330bd29c046ba1d5762f00928391fd2faa
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 5.3
+score: 5.5
 checks:
   - name: Code-Review
     score: 9
-    reason: Found 23/24 approved changesets -- score normalized to 9
-    details: null
-  - name: Maintained
-    score: 1
-    reason: 2 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 1
-    details: null
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
+    reason: Found 24/25 approved changesets -- score normalized to 9
     details: null
   - name: Security-Policy
     score: 10
@@ -201,6 +193,14 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Maintained
+    score: 2
+    reason: 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -233,6 +233,10 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -252,21 +256,17 @@ checks:
       - 'Warn: release artifact v0.57.2 does not have provenance: https://api.github.com/repos/vmware-tanzu/sonobuoy/releases/172531949'
       - 'Warn: release artifact v0.57.1 does not have provenance: https://api.github.com/repos/vmware-tanzu/sonobuoy/releases/129868182'
       - 'Warn: release artifact v0.57.0 does not have provenance: https://api.github.com/repos/vmware-tanzu/sonobuoy/releases/125720805'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/ci-test.yaml:174'
   - name: SAST
-    score: 7
+    score: 8
     reason: SAST tool detected but not run on all commits
     details:
       - 'Info: SAST configuration detected: CodeQL'
-      - 'Warn: 11 commits out of 30 are checked with a SAST tool'
+      - 'Warn: 12 commits out of 30 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -279,6 +279,16 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-lint.yaml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-lint.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-lint.yaml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-lint.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-lint.yaml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-lint.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:72: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:83: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:88: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:99: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:111: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:133: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:143: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:145: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:150: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
@@ -290,16 +300,6 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:72: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:83: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:88: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:99: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:111: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci-test.yaml:133: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/ci-test.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yaml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/codeql-analysis.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yaml:40: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/codeql-analysis.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/codeql-analysis.yaml:51: update your workflow using https://app.stepsecurity.io/secureworkflow/vmware-tanzu/sonobuoy/codeql-analysis.yaml/main?enable=pin'
@@ -313,7 +313,7 @@ checks:
       - 'Warn: containerImage not pinned by hash: DockerfileWindows:16'
       - 'Warn: containerImage not pinned by hash: DockerfileWindows:17'
       - 'Warn: containerImage not pinned by hash: scripts/gathere2e/Dockerfile:1: pin your Docker image by updating debian:stable-slim to debian:stable-slim@sha256:a64d9dbf633e2a2503afac76be521dc25d9b5765150b30d31a3914d4ae969cab'
-      - 'Warn: containerImage not pinned by hash: test/integration/testImage/Dockerfile:15: pin your Docker image by updating golang:1.26.10 to golang:1.26.10@sha256:cfa27959837144bf4649802ba38e59daffd0dd2a7994aa83daaf113285b0f551'
+      - 'Warn: containerImage not pinned by hash: test/integration/testImage/Dockerfile:15: pin your Docker image by updating golang:1.26.11 to golang:1.26.11@sha256:dd1390438221f8eeb6ac8d2c298a22a55a7212a09d2e66bee100f6103e036d62'
       - 'Warn: containerImage not pinned by hash: test/integration/testImage/Dockerfile:27: pin your Docker image by updating gcr.io/distroless/static-debian10:latest to gcr.io/distroless/static-debian10:latest@sha256:73c9f3f9ee72a6070499e46826dacfda8cb428cb97bef9a70ee6f67957ec99c6'
       - 'Info:   0 out of  26 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   1 out of  13 third-party GitHubAction dependencies pinned'
