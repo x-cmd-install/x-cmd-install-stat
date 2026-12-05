@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.22.22"
   latestRelease: "v1.22.22"
   latestPrerelease: "v1.20.0"
-  collectedAt: 2026-12-01T16:52:33Z
+  collectedAt: 2026-12-04T03:22:49Z
 timeline:
   created: 2016-01-19
   lastCommit: 2026-02-12
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2024-03-09
   lastPrerelease: 2019-12-01
 popularity:
-  star: 41460
+  star: 41458
   watcher: 533
   fork: 2694
   release: 153
   contributor: 519
   pullRequest: 2376
-  issue: 6619
+  issue: 6620
 language:
   JavaScript: 1605879
   Shell: 16650
@@ -31,63 +31,63 @@ language:
 totalBytes: 1627294
 recent:
   last30d:
-    since: 2026-11-01
-    release: 0
-    mergedPR: 0
-    openPR: 0
-    closedIssue: 0
-    openIssue: 1
-    commit: 0
-  last60d:
-    since: 2026-10-02
-    release: 0
-    mergedPR: 0
-    openPR: 0
-    closedIssue: 0
-    openIssue: 1
-    commit: 0
-  last90d:
-    since: 2026-09-02
-    release: 0
-    mergedPR: 0
-    openPR: 0
-    closedIssue: 0
-    openIssue: 1
-    commit: 0
-  last180d:
-    since: 2026-06-04
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 2
     commit: 0
+  last60d:
+    since: 2026-10-05
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 2
+    commit: 0
+  last90d:
+    since: 2026-09-05
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 2
+    commit: 0
+  last180d:
+    since: 2026-06-07
+    release: 0
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 3
+    commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-09
     release: 0
     mergedPR: 1
     openPR: 1
     closedIssue: 8
-    openIssue: 2
+    openIssue: 3
     commit: 1
   last720d:
-    since: 2024-12-11
+    since: 2024-12-14
     release: 0
     mergedPR: 1
     openPR: 51
     closedIssue: 15
-    openIssue: 14
+    openIssue: 15
     commit: 1
 total:
   release: 153
   mergedPR: 1655
   openPR: 186
   closedIssue: 4749
-  openIssue: 1870
+  openIssue: 1871
   commit: 2358
 ---
 path: /home/runner/.x-repo/github.com/yarnpkg/yarn
-collectedAt: 2026-12-01T16:52:44Z
+collectedAt: 2026-12-04T03:22:55Z
 loc:
   JavaScript:
     code: 43172
@@ -150,19 +150,15 @@ total:
   blanks: 10303
   files: 1597
 ---
-date: "2026-11-09"
+date: "2026-11-30"
 repo:
   name: github.com/yarnpkg/yarn
   commit: c2dda503f3759b5be5f0e24ecd9cf5c97a540147
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4
 checks:
-  - name: Code-Review
-    score: 1
-    reason: Found 4/30 approved changesets -- score normalized to 1
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
@@ -180,6 +176,10 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Code-Review
+    score: 1
+    reason: Found 4/30 approved changesets -- score normalized to 1
+    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -204,6 +204,31 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Warn: project license file does not contain an FSF or OSI license.'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: Signed-Releases
+    score: 4
+    reason: 3 out of the last 5 releases have a total of 3 signed artifacts.
+    details:
+      - 'Info: signed release artifact: yarn-1.22.22-1.noarch.rpm.asc: https://github.com/yarnpkg/yarn/releases/tag/v1.22.22'
+      - 'Warn: release artifact v1.22.21 not signed: https://api.github.com/repos/yarnpkg/yarn/releases/129420972'
+      - 'Warn: release artifact v1.22.20 not signed: https://api.github.com/repos/yarnpkg/yarn/releases/129317157'
+      - 'Info: signed release artifact: yarn-1.22.19.js.asc: https://github.com/yarnpkg/yarn/releases/tag/v1.22.19'
+      - 'Info: signed release artifact: yarn-1.22.18.js.asc: https://github.com/yarnpkg/yarn/releases/tag/v1.22.18'
+      - 'Warn: release artifact v1.22.21 is not immutable: https://api.github.com/repos/yarnpkg/yarn/releases/129420972'
+      - 'Warn: release artifact v1.22.20 is not immutable: https://api.github.com/repos/yarnpkg/yarn/releases/129317157'
+      - 'Warn: release artifact v1.22.22 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/145660714'
+      - 'Warn: release artifact v1.22.21 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/129420972'
+      - 'Warn: release artifact v1.22.20 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/129317157'
+      - 'Warn: release artifact v1.22.19 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/66514022'
+      - 'Warn: release artifact v1.22.18 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/61935478'
   - name: Pinned-Dependencies
     score: 2
     reason: dependency not pinned by hash detected -- score normalized to 2
@@ -215,29 +240,6 @@ checks:
       - 'Info:   1 out of   1 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   1 containerImage dependencies pinned'
       - 'Info:   0 out of   1 downloadThenRun dependencies pinned'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
-  - name: Signed-Releases
-    score: 4
-    reason: 3 out of the last 5 releases have a total of 3 signed artifacts.
-    details:
-      - 'Info: signed release artifact: yarn-1.22.22-1.noarch.rpm.asc: https://github.com/yarnpkg/yarn/releases/tag/v1.22.22'
-      - 'Warn: release artifact v1.22.21 not signed: https://api.github.com/repos/yarnpkg/yarn/releases/129420972'
-      - 'Warn: release artifact v1.22.20 not signed: https://api.github.com/repos/yarnpkg/yarn/releases/129317157'
-      - 'Info: signed release artifact: yarn-1.22.19.js.asc: https://github.com/yarnpkg/yarn/releases/tag/v1.22.19'
-      - 'Info: signed release artifact: yarn-1.22.18.js.asc: https://github.com/yarnpkg/yarn/releases/tag/v1.22.18'
-      - 'Warn: release artifact v1.22.22 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/145660714'
-      - 'Warn: release artifact v1.22.21 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/129420972'
-      - 'Warn: release artifact v1.22.20 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/129317157'
-      - 'Warn: release artifact v1.22.19 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/66514022'
-      - 'Warn: release artifact v1.22.18 does not have provenance: https://api.github.com/repos/yarnpkg/yarn/releases/61935478'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0

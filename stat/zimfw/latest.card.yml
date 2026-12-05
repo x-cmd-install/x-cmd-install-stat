@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.21.1"
   latestRelease: "v1.21.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:55:24Z
+  collectedAt: 2026-12-04T02:29:55Z
 timeline:
   created: 2015-12-15
   lastCommit: 2026-11-17
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-17
   lastPrerelease: 
 popularity:
-  star: 4726
+  star: 4729
   watcher: 38
-  fork: 181
+  fork: 182
   release: 45
   contributor: 42
-  pullRequest: 168
+  pullRequest: 169
   issue: 328
 language:
   Shell: 109783
@@ -29,63 +29,63 @@ language:
 totalBytes: 162187
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-04
     release: 2
     mergedPR: 0
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 10
   last60d:
-    since: 2026-10-02
+    since: 2026-10-05
     release: 3
     mergedPR: 0
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 16
   last90d:
-    since: 2026-09-02
+    since: 2026-09-05
     release: 3
     mergedPR: 0
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 17
   last180d:
-    since: 2026-06-04
+    since: 2026-06-07
     release: 4
     mergedPR: 0
-    openPR: 0
+    openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 21
   last360d:
-    since: 2025-12-06
+    since: 2025-12-09
     release: 5
     mergedPR: 0
-    openPR: 0
+    openPR: 1
     closedIssue: 1
     openIssue: 2
     commit: 27
   last720d:
-    since: 2024-12-11
+    since: 2024-12-14
     release: 10
     mergedPR: 1
-    openPR: 0
+    openPR: 1
     closedIssue: 9
     openIssue: 5
     commit: 78
 total:
   release: 45
   mergedPR: 30
-  openPR: 0
+  openPR: 1
   closedIssue: 306
   openIssue: 22
   commit: 767
 ---
 path: /home/runner/.x-repo/github.com/zimfw/zimfw
-collectedAt: 2026-12-01T16:55:25Z
+collectedAt: 2026-12-04T02:29:55Z
 loc:
   RubyHtml:
     code: 1178
@@ -118,31 +118,27 @@ total:
   blanks: 244
   files: 35
 ---
-date: "2026-11-09"
+date: "2026-11-30"
 repo:
   name: github.com/zimfw/zimfw
-  commit: 8ba1a51ce7f96a3b95fdbb594314687d94a2745b
+  commit: b892020d091f0a6ccb5cc91cff870169063bf975
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.8
 checks:
+  - name: Code-Review
+    score: 0
+    reason: Found 0/30 approved changesets -- score normalized to 0
+    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Code-Review
-    score: 0
-    reason: Found 0/30 approved changesets -- score normalized to 0
-    details: null
-  - name: Maintained
+  - name: Dangerous-Workflow
     score: 10
-    reason: 19 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Token-Permissions
     score: 0
@@ -150,9 +146,13 @@ checks:
     details:
       - 'Warn: no topLevel permission defined: .github/workflows/main.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: Dangerous-Workflow
+  - name: Maintained
     score: 10
-    reason: no dangerous workflow patterns detected
+    reason: 17 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
     details: null
   - name: SAST
     score: 0
@@ -163,6 +163,11 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -177,11 +182,6 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Branch-Protection
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
@@ -190,16 +190,21 @@ checks:
     score: 0
     reason: Project has not signed or included provenance with any releases.
     details:
+      - 'Warn: release artifact v1.21.1 not signed: https://api.github.com/repos/zimfw/zimfw/releases/448686817'
       - 'Warn: release artifact v1.21.0 not signed: https://api.github.com/repos/zimfw/zimfw/releases/439188068'
       - 'Warn: release artifact v1.20.2 not signed: https://api.github.com/repos/zimfw/zimfw/releases/428581863'
       - 'Warn: release artifact v1.20.1 not signed: https://api.github.com/repos/zimfw/zimfw/releases/371451364'
       - 'Warn: release artifact v1.20.0 not signed: https://api.github.com/repos/zimfw/zimfw/releases/271759411'
-      - 'Warn: release artifact v1.19.1 not signed: https://api.github.com/repos/zimfw/zimfw/releases/263818754'
+      - 'Warn: release artifact v1.21.1 is not immutable: https://api.github.com/repos/zimfw/zimfw/releases/448686817'
+      - 'Warn: release artifact v1.21.0 is not immutable: https://api.github.com/repos/zimfw/zimfw/releases/439188068'
+      - 'Warn: release artifact v1.20.2 is not immutable: https://api.github.com/repos/zimfw/zimfw/releases/428581863'
+      - 'Warn: release artifact v1.20.1 is not immutable: https://api.github.com/repos/zimfw/zimfw/releases/371451364'
+      - 'Warn: release artifact v1.20.0 is not immutable: https://api.github.com/repos/zimfw/zimfw/releases/271759411'
+      - 'Warn: release artifact v1.21.1 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/448686817'
       - 'Warn: release artifact v1.21.0 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/439188068'
       - 'Warn: release artifact v1.20.2 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/428581863'
       - 'Warn: release artifact v1.20.1 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/371451364'
       - 'Warn: release artifact v1.20.0 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/271759411'
-      - 'Warn: release artifact v1.19.1 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/263818754'
   - name: Security-Policy
     score: 0
     reason: security policy file not detected

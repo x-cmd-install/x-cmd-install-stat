@@ -7,7 +7,7 @@ about:
   latestVersion: "0.9.0"
   latestRelease: "0.9.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:32:00Z
+  collectedAt: 2026-12-04T00:44:18Z
 timeline:
   created: 2018-02-15
   lastCommit: 2026-02-14
@@ -20,7 +20,7 @@ popularity:
   fork: 114
   release: 22
   contributor: 42
-  pullRequest: 103
+  pullRequest: 104
   issue: 115
 language:
   Rust: 118360
@@ -28,63 +28,63 @@ language:
 totalBytes: 119768
 recent:
   last30d:
-    since: 2026-11-01
-    release: 0
-    mergedPR: 0
-    openPR: 0
-    closedIssue: 0
-    openIssue: 0
-    commit: 0
-  last60d:
-    since: 2026-10-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 1
     closedIssue: 0
     openIssue: 0
     commit: 0
-  last90d:
-    since: 2026-09-02
+  last60d:
+    since: 2026-10-05
     release: 0
     mergedPR: 0
-    openPR: 3
+    openPR: 2
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-05
+    release: 0
+    mergedPR: 0
+    openPR: 4
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-07
     release: 0
     mergedPR: 0
-    openPR: 3
+    openPR: 4
     closedIssue: 0
     openIssue: 2
     commit: 0
   last360d:
-    since: 2025-12-06
+    since: 2025-12-09
     release: 1
     mergedPR: 3
-    openPR: 5
+    openPR: 6
     closedIssue: 2
     openIssue: 7
-    commit: 4
+    commit: 0
   last720d:
-    since: 2024-12-11
+    since: 2024-12-14
     release: 4
     mergedPR: 35
-    openPR: 5
+    openPR: 6
     closedIssue: 27
     openIssue: 11
     commit: 121
 total:
   release: 22
   mergedPR: 88
-  openPR: 5
+  openPR: 6
   closedIssue: 89
   openIssue: 26
   commit: 378
 ---
 path: /home/runner/.x-repo/github.com/tummychow/git-absorb
-collectedAt: 2026-12-01T15:32:10Z
+collectedAt: 2026-12-04T00:44:19Z
 loc:
   Rust:
     code: 2690
@@ -122,7 +122,7 @@ total:
   blanks: 534
   files: 15
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/tummychow/git-absorb
   commit: debdcd28d9db2ac6b36205bda307b6693a6a91e7
@@ -131,6 +131,10 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.2
 checks:
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: Code-Review
     score: 8
     reason: Found 11/13 approved changesets -- score normalized to 8
@@ -139,19 +143,15 @@ checks:
     score: 0
     reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
     details: null
-  - name: Binary-Artifacts
+  - name: Dangerous-Workflow
     score: 10
-    reason: no binaries found in the repo
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -206,18 +206,23 @@ checks:
       - 'Warn: release artifact 0.7.0 does not have provenance: https://api.github.com/repos/tummychow/git-absorb/releases/204608891'
       - 'Warn: release artifact 0.6.17 does not have provenance: https://api.github.com/repos/tummychow/git-absorb/releases/194022462'
       - 'Warn: release artifact 0.6.16 does not have provenance: https://api.github.com/repos/tummychow/git-absorb/releases/183268543'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 28 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
     details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:52: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:74: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/build.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/release.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:61: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/release.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:72: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/release.yml/master?enable=pin'
@@ -232,9 +237,4 @@ checks:
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:195: update your workflow using https://app.stepsecurity.io/secureworkflow/tummychow/git-absorb/release.yml/master?enable=pin'
       - 'Info:   0 out of  13 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   7 third-party GitHubAction dependencies pinned'
-  - name: SAST
-    score: 0
-    reason: SAST tool is not run on all commits -- score normalized to 0
-    details:
-      - 'Warn: 0 commits out of 28 are checked with a SAST tool'
 ---

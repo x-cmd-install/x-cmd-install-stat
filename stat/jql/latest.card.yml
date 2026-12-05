@@ -7,7 +7,7 @@ about:
   latestVersion: "jql-v9.0.5"
   latestRelease: "jql-v9.0.5"
   latestPrerelease: ""
-  collectedAt: 2026-11-30T09:06:10Z
+  collectedAt: 2026-12-04T03:31:35Z
 timeline:
   created: 2018-09-02
   lastCommit: 2026-11-15
@@ -29,7 +29,7 @@ language:
 totalBytes: 166417
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-04
     release: 2
     mergedPR: 7
     openPR: 0
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 9
   last60d:
-    since: 2026-10-01
+    since: 2026-10-05
     release: 2
     mergedPR: 7
     openPR: 0
@@ -45,7 +45,7 @@ recent:
     openIssue: 0
     commit: 9
   last90d:
-    since: 2026-09-01
+    since: 2026-09-05
     release: 9
     mergedPR: 22
     openPR: 0
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 31
   last180d:
-    since: 2026-06-03
+    since: 2026-06-07
     release: 9
     mergedPR: 22
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 31
   last360d:
-    since: 2025-12-05
+    since: 2025-12-09
     release: 13
     mergedPR: 29
     openPR: 0
@@ -69,7 +69,7 @@ recent:
     openIssue: 0
     commit: 42
   last720d:
-    since: 2024-12-10
+    since: 2024-12-14
     release: 20
     mergedPR: 43
     openPR: 0
@@ -85,7 +85,7 @@ total:
   commit: 608
 ---
 path: /home/runner/.x-repo/github.com/yamafaktory/jql
-collectedAt: 2026-11-30T09:06:11Z
+collectedAt: 2026-12-04T03:31:37Z
 loc:
   Json:
     code: 104284
@@ -133,7 +133,7 @@ total:
   blanks: 1371
   files: 45
 ---
-date: "2026-11-23"
+date: "2026-11-30"
 repo:
   name: github.com/yamafaktory/jql
   commit: 648f3e95ebfa5310afcc89708320dd3a936e8754
@@ -154,15 +154,15 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
   - name: Token-Permissions
     score: 9
     reason: detected GitHub workflow tokens with excessive permissions
@@ -177,13 +177,6 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/fuzz-lazy.rs:3'
-      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/fuzz-parser.rs:3'
-      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/fuzz-parser.rs:5'
   - name: Security-Policy
     score: 0
     reason: security policy file not detected
@@ -192,12 +185,23 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/fuzz-lazy.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/fuzz-parser.rs:3'
+      - 'Info: RustCargoFuzzer integration found: fuzz/fuzz_targets/fuzz-parser.rs:5'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE-APACHE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE-APACHE:0'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -217,10 +221,6 @@ checks:
       - 'Warn: release artifact jql-v9.0.3 does not have provenance: https://api.github.com/repos/yamafaktory/jql/releases/385020137'
       - 'Warn: release artifact jql-v9.0.2 does not have provenance: https://api.github.com/repos/yamafaktory/jql/releases/385010066'
       - 'Warn: release artifact jql-v9.0.1 does not have provenance: https://api.github.com/repos/yamafaktory/jql/releases/384702513'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
@@ -232,6 +232,15 @@ checks:
     details:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/audit.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/audit.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/audit.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/audit.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:84: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:87: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:90: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:144: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:147: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:148: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:164: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:169: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:172: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
@@ -244,15 +253,6 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:49: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:52: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:84: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:87: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:90: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:144: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:147: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:148: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/ci.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/release.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/yamafaktory/jql/release.yml/main?enable=pin'
