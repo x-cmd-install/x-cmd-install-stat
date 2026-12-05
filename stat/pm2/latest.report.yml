@@ -2,25 +2,25 @@ about:
   description: "Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer."
   license: NOASSERTION
   homepage: https://pm2.keymetrics.io/docs/usage/quick-start/
-  head: 085f3f3
+  head: 0ee4aa2
   archived: false
-  latestVersion: "v7.1.3"
-  latestRelease: "v7.1.3"
+  latestVersion: "v7.1.4"
+  latestRelease: "v7.1.4"
   latestPrerelease: "4.0.0-rc1"
-  collectedAt: 2026-12-04T02:40:46Z
+  collectedAt: 2026-12-05T09:08:59Z
 timeline:
   created: 2013-05-21
-  lastCommit: 2026-12-02
-  lastVersion: 2026-12-02
-  lastRelease: 2026-12-02
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-04
+  lastRelease: 2026-12-04
   lastPrerelease: 2019-10-08
 popularity:
-  star: 43344
+  star: 43343
   watcher: 624
-  fork: 2734
-  release: 143
+  fork: 2735
+  release: 144
   contributor: 288
-  pullRequest: 993
+  pullRequest: 997
   issue: 5158
 language:
   JavaScript: 2066319
@@ -34,63 +34,63 @@ language:
 totalBytes: 2272872
 recent:
   last30d:
-    since: 2026-11-04
-    release: 1
-    mergedPR: 0
-    openPR: 3
-    closedIssue: 1
-    openIssue: 2
-    commit: 5
-  last60d:
-    since: 2026-10-05
-    release: 4
+    since: 2026-11-05
+    release: 2
     mergedPR: 0
     openPR: 6
-    closedIssue: 7
-    openIssue: 2
-    commit: 37
-  last90d:
-    since: 2026-09-05
-    release: 4
-    mergedPR: 1
-    openPR: 15
+    closedIssue: 2
+    openIssue: 1
+    commit: 7
+  last60d:
+    since: 2026-10-06
+    release: 5
+    mergedPR: 0
+    openPR: 10
     closedIssue: 8
-    openIssue: 3
-    commit: 38
+    openIssue: 1
+    commit: 39
+  last90d:
+    since: 2026-09-06
+    release: 5
+    mergedPR: 1
+    openPR: 19
+    closedIssue: 9
+    openIssue: 2
+    commit: 40
   last180d:
-    since: 2026-06-07
-    release: 7
+    since: 2026-06-08
+    release: 8
     mergedPR: 1
-    openPR: 28
-    closedIssue: 17
-    openIssue: 9
-    commit: 70
+    openPR: 32
+    closedIssue: 18
+    openIssue: 8
+    commit: 72
   last360d:
-    since: 2025-12-09
-    release: 9
+    since: 2025-12-10
+    release: 10
     mergedPR: 1
-    openPR: 37
-    closedIssue: 31
-    openIssue: 22
-    commit: 128
+    openPR: 40
+    closedIssue: 32
+    openIssue: 21
+    commit: 130
   last720d:
-    since: 2024-12-14
-    release: 19
+    since: 2024-12-15
+    release: 20
     mergedPR: 8
-    openPR: 52
-    closedIssue: 71
-    openIssue: 85
-    commit: 214
+    openPR: 56
+    closedIssue: 72
+    openIssue: 84
+    commit: 216
 total:
-  release: 143
+  release: 144
   mergedPR: 559
-  openPR: 96
-  closedIssue: 4171
-  openIssue: 987
-  commit: 5296
+  openPR: 100
+  closedIssue: 4172
+  openIssue: 986
+  commit: 5298
 ---
 path: /home/runner/.x-repo/github.com/Unitech/pm2
-collectedAt: 2026-12-04T02:40:49Z
+collectedAt: 2026-12-05T09:09:03Z
 loc:
   JavaScript:
     code: 59011
@@ -184,8 +184,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 2668
-    blanks: 905
+    comments: 2671
+    blanks: 908
     files: 30
   Text:
     code: 0
@@ -194,8 +194,8 @@ loc:
     files: 1
 total:
   code: 68685
-  comments: 14529
-  blanks: 13635
+  comments: 14532
+  blanks: 13638
   files: 925
 ---
 date: "2026-11-30"
@@ -306,4 +306,4 @@ checks:
       - 'Info:   0 out of  11 npmCommand dependencies pinned'
       - 'Info:   0 out of   3 downloadThenRun dependencies pinned'
 ---
-{"id":466571013,"author":{"login":"Unitech","id":757747,"node_id":"MDQ6VXNlcjc1Nzc0Nw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAJtxSs4bz08F","tag_name":"v7.1.3","target_commitish":"master","name":"7.1.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-02T16:06:20Z","updated_at":"2026-12-02T16:12:13Z","published_at":"2026-12-02T16:12:13Z","assets":[],"body":"## 7.1.3\n\n### Bug Fixes\n\n- `cli-tableau` is now vendored in `modules/cli-tableau` with a prototype pollution fix (keymetrics/cli-tableau#13), dropping `chalk` and its 5 dependencies\n- Cluster mode: apps started or reloaded together no longer give their workers each other's `node_args` (regression in 7.1.0) #6182\n- A stop, restart or reload of a `wait_ready` app still booting no longer starts it twice, and a stopped app with a restart delay no longer stays `waiting restart` #6178\n- TAR modules: folder names, versions and archive module names no longer reach a shell or a path outside `PM2_HOME/modules` on `pm2 package`, `publish`, `install` and `uninstall` (GHSA-wg6h-79r6-hmj7, GHSA-47x5-53jc-g6m5)\n- `pm2.flush(cb)` without a process name now flushes all logs; TypeScript types fixed (`disconnect`, `restart`, `sendDataToProcessId`, `waiting restart` status)\n\n"}
+{"id":468888161,"author":{"login":"Unitech","id":757747,"node_id":"MDQ6VXNlcjc1Nzc0Nw==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAJtxSs4b8qph","tag_name":"v7.1.4","target_commitish":"master","name":"7.1.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-04T08:16:34Z","updated_at":"2026-12-04T08:43:03Z","published_at":"2026-12-04T08:43:03Z","assets":[],"body":"## 7.1.4\n\n### Bug Fixes\n\n- `ws` 8.23.1 (GHSA-37g9-w4hg-h9qr) #6187\n\n"}
