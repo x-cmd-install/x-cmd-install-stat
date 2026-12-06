@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.3.0"
   latestRelease: "v0.3.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-05T07:22:15Z
+  collectedAt: 2026-12-06T07:09:16Z
 timeline:
   created: 2025-12-24
   lastCommit: 2026-11-30
@@ -31,47 +31,47 @@ language:
 totalBytes: 1438178
 recent:
   last30d:
-    since: 2026-11-05
+    since: 2026-11-06
     release: 1
     mergedPR: 46
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 58
+    commit: 0
   last60d:
-    since: 2026-10-06
+    since: 2026-10-07
     release: 2
     mergedPR: 117
     openPR: 1
     closedIssue: 0
     openIssue: 0
-    commit: 145
+    commit: 0
   last90d:
-    since: 2026-09-06
+    since: 2026-09-07
     release: 2
-    mergedPR: 132
+    mergedPR: 129
     openPR: 1
     closedIssue: 0
     openIssue: 0
-    commit: 163
+    commit: 0
   last180d:
-    since: 2026-06-08
+    since: 2026-06-09
     release: 3
     mergedPR: 177
     openPR: 1
     closedIssue: 0
     openIssue: 0
-    commit: 216
+    commit: 0
   last360d:
-    since: 2025-12-10
+    since: 2025-12-11
     release: 21
     mergedPR: 252
     openPR: 1
     closedIssue: 0
     openIssue: 0
-    commit: 505
+    commit: 0
   last720d:
-    since: 2024-12-15
+    since: 2024-12-16
     release: 21
     mergedPR: 252
     openPR: 1
@@ -87,7 +87,7 @@ total:
   commit: 747
 ---
 path: /home/runner/.x-repo/github.com/kpumuk/lazykiq
-collectedAt: 2026-12-05T07:22:17Z
+collectedAt: 2026-12-06T07:09:18Z
 loc:
   Go:
     code: 43050
@@ -150,26 +150,19 @@ total:
   blanks: 5563
   files: 270
 ---
-date: "2026-11-30T16:39:16Z"
+date: "2026-12-05T09:29:08Z"
 repo:
   name: github.com/kpumuk/lazykiq
   commit: 5edd5ad21bfcc65e6d625a2d48fcb3e84e9dba61
 scorecard:
   version: v5.6.0
   commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
-score: 8.6
+score: 8.4
 checks:
   - name: Code-Review
     score: 0
     reason: Found 0/5 approved changesets -- score normalized to 0
     details: null
-  - name: Pinned-Dependencies
-    score: 10
-    reason: all dependencies are pinned
-    details:
-      - 'Info:  24 out of  24 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   9 out of   9 third-party GitHubAction dependencies pinned'
-      - 'Info:   1 out of   1 containerImage dependencies pinned'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -178,6 +171,30 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Pinned-Dependencies
+    score: 10
+    reason: all dependencies are pinned
+    details:
+      - 'Info:  24 out of  24 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   9 out of   9 third-party GitHubAction dependencies pinned'
+      - 'Info:   1 out of   1 containerImage dependencies pinned'
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
@@ -196,43 +213,23 @@ checks:
       - 'Info: topLevel ''pull-requests'' permission set to ''read'': .github/workflows/sync-demo-ruby.yml:12'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/test.yml:12'
       - 'Info: no jobLevel write permissions found'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
+  - name: CII-Best-Practices
+    score: 2
+    reason: 'badge detected: InProgress'
     details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
+  - name: Vulnerabilities
+    score: 7
+    reason: 3 existing vulnerabilities detected
     details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
-    details: null
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-qxr8-q827-836c'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-c859-jr93-m5j4'
+      - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-hqmv-qgp3-jx75'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: CII-Best-Practices
-    score: 2
-    reason: 'badge detected: InProgress'
-    details: null
-  - name: Vulnerabilities
-    score: 10
-    reason: 0 existing vulnerabilities detected
-    details: null
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed
@@ -241,11 +238,12 @@ checks:
       - 'Info: GoBuiltInFuzzer integration found: internal/ui/components/jsonview/scroll_test.go:50'
       - 'Info: GoBuiltInFuzzer integration found: internal/ui/components/table/retained_widths_test.go:81'
       - 'Info: GoBuiltInFuzzer integration found: internal/ui/display/display_test.go:270'
-  - name: Packaging
+  - name: SAST
     score: 10
-    reason: packaging workflow detected
+    reason: SAST tool is run on all commits
     details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:16'
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Branch-Protection
     score: 4
     reason: branch protection is not maximal on development and all release branches
@@ -274,6 +272,11 @@ checks:
       - 'Info: provenance for release artifact: checksums.txt.intoto.jsonl: https://github.com/kpumuk/lazykiq/releases/tag/v0.1.2'
       - 'Info: provenance for release artifact: checksums.txt.intoto.jsonl: https://github.com/kpumuk/lazykiq/releases/tag/v0.1.1'
       - 'Info: provenance for release artifact: checksums.txt.intoto.jsonl: https://github.com/kpumuk/lazykiq/releases/tag/v0.1.0'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:16'
   - name: Contributors
     score: 6
     reason: project has 2 contributing companies or organizations -- score normalized to 6
@@ -284,4 +287,4 @@ checks:
     reason: 15 out of 15 merged PRs checked by a CI test -- score normalized to 10
     details: null
 ---
-{"id":462636446,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQuEzk84bk0We","tag_name":"v0.3.0","target_commitish":"main","name":"v0.3.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-29T20:12:29Z","updated_at":"2026-11-29T22:11:07Z","published_at":"2026-11-29T22:11:07Z","assets":[{"id":809737530,"node_id":"RA_kwDOQuEzk84wQ506","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":1254,"digest":"sha256:0213a4a2daf7976432d565a40ba9c613bf2b7cc71c98fb1bdf3a15c1d812ae65","download_count":1,"created_at":"2026-11-29T20:16:19Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809738555,"node_id":"RA_kwDOQuEzk84wQ6E7","name":"checksums.txt.intoto.jsonl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":12536,"digest":"sha256:833ba663774d095dd44296d9a9b1f32a9d50a1cb46587846ebedbedf6efb60ec","download_count":1,"created_at":"2026-11-29T20:16:37Z","updated_at":"2026-11-29T20:16:38Z"},{"id":809737534,"node_id":"RA_kwDOQuEzk84wQ50-","name":"checksums.txt.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10187,"digest":"sha256:6e6e040cf5bf3f649674e634ebe94cba22280fa745da80ed00890d134ae452e8","download_count":1,"created_at":"2026-11-29T20:16:19Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809737385,"node_id":"RA_kwDOQuEzk84wQ5yp","name":"lazykiq-0.3.0-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6594421,"digest":"sha256:a18b626f39ec242cf23988ae2525743acb6c688381f61ade5625174c4483863c","download_count":2,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737456,"node_id":"RA_kwDOQuEzk84wQ5zw","name":"lazykiq-0.3.0-darwin-arm64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55688,"digest":"sha256:3f4f165e8676d7cb64b8ca55b203abf55576f09dca516da98e85c88ad020fdde","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737442,"node_id":"RA_kwDOQuEzk84wQ5zi","name":"lazykiq-0.3.0-darwin-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":7245205,"digest":"sha256:00dca1edf633b32712480a3222a2565747e9315b557270b93a32a000439b60f0","download_count":1,"created_at":"2026-11-29T20:16:17Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737520,"node_id":"RA_kwDOQuEzk84wQ50w","name":"lazykiq-0.3.0-darwin-x86_64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55729,"digest":"sha256:2adf3230a2d52f471230d83b75db7c4f39131ca7958cbc8517a279975d972466","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809737454,"node_id":"RA_kwDOQuEzk84wQ5zu","name":"lazykiq-0.3.0-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6331916,"digest":"sha256:6df58e3e64ec7a80787f3db786e427fd49a23a531ee117fd9bcbd3d2db9e271a","download_count":2,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737513,"node_id":"RA_kwDOQuEzk84wQ50p","name":"lazykiq-0.3.0-linux-arm64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55647,"digest":"sha256:ebf6c36901d6e44623951263f6a33a2e071e718a89905940f0666e81c02295d0","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809737391,"node_id":"RA_kwDOQuEzk84wQ5yv","name":"lazykiq-0.3.0-linux-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":7145120,"digest":"sha256:52dd99d881ad88a38c62b199b5bdc63377618bdeb44e78886bcf082fa834e9df","download_count":14,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737499,"node_id":"RA_kwDOQuEzk84wQ50b","name":"lazykiq-0.3.0-linux-x86_64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55688,"digest":"sha256:a71f807e6e09f713c7ab7b1b0a57a8df63fa52aad3f14bcc642a2075a53c1223","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737386,"node_id":"RA_kwDOQuEzk84wQ5yq","name":"lazykiq-0.3.0-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6423488,"digest":"sha256:4ed729906d4cc908a6c1f9de008a29937a2f784d2f6dd763ed3f3a8ae8363ad5","download_count":1,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737444,"node_id":"RA_kwDOQuEzk84wQ5zk","name":"lazykiq-0.3.0-windows-arm64.zip.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":56840,"digest":"sha256:26d75b96a5183ee451609706ee852450351fcc959a1929f2d390da4d5d795089","download_count":1,"created_at":"2026-11-29T20:16:17Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737383,"node_id":"RA_kwDOQuEzk84wQ5yn","name":"lazykiq-0.3.0-windows-x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7381599,"digest":"sha256:66d93aba9b242bae00f534bbf6ab701ea8a6c385f23092fc8374b2db7daefa66","download_count":1,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737492,"node_id":"RA_kwDOQuEzk84wQ50U","name":"lazykiq-0.3.0-windows-x86_64.zip.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":56882,"digest":"sha256:6ef44306401e7f3f054fdaadf7f3b5aac04a9cff1fadc2314cb604857393800b","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"}],"body":"This release brings sidekiq Enterprise periodic jobs, a navigation palette, and a long list of safety fixes.\r\n\r\n<img width=\"2960\" height=\"2164\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d32239e4-bc4e-4b2d-8cb0-adc3e98ed7b3\" />\r\n\r\n* **Periodic jobs** (key `9`) show Sidekiq Enterprise recurring schedules and their enqueue history with `--enable=ent`. \r\n* Press `Ctrl+T` to open the **navigation palette** and search for any screen, Busy layout, or queue by name.\r\n* **Copy to the clipboard** now also uses OSC 52, so it works over SSH and inside tmux. #252\r\n\r\n## Fixes\r\n\r\n- **Safer destructive actions:** confirmations are bound to the exact operation they were prepared for, and dialogs, navigation, and other UI intents act only on the view that opened them. #202, #207, #209, #219, #243\r\n- **No job loss on failed moves:** jobs are preserved when moving between sorted sets fails, and stale retry kills no longer recreate jobs. Deleting an entry that is already gone reports that the job was not found. #218, #220, #256\r\n- **Embedded processes:** quiet and stop signals are rejected for embedded Sidekiq processes. #230\r\n- **Job data fidelity:** compatible Sidekiq job timestamps are preserved, large integers and decimals stay exact in job details and copied JSON, Unicode is kept in retry and dead error previews, and active work entries without job payloads are skipped. #216, #217, #228, #231\r\n- **Credentials:** Redis URL credentials no longer leak in startup errors. #215\r\n- **Responsiveness:** slow Busy reads finish between polls instead of piling up, stale view and stats replies are ignored, and pending requests are canceled on exit. #200, #204, #211\r\n- **Input and layout:** text input in modal dialogs keeps focus, cursors stay visible after resizing, empty quoted console arguments are preserved, and layouts fit small terminals. #199, #201, #203, #206\r\n\r\n**Full Changelog**: https://github.com/kpumuk/lazykiq/compare/v0.2.0...v0.3.0\r\n"}
+{"id":462636446,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQuEzk84bk0We","tag_name":"v0.3.0","target_commitish":"main","name":"v0.3.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-29T20:12:29Z","updated_at":"2026-11-29T22:11:07Z","published_at":"2026-11-29T22:11:07Z","assets":[{"id":809737530,"node_id":"RA_kwDOQuEzk84wQ506","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":1254,"digest":"sha256:0213a4a2daf7976432d565a40ba9c613bf2b7cc71c98fb1bdf3a15c1d812ae65","download_count":1,"created_at":"2026-11-29T20:16:19Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809738555,"node_id":"RA_kwDOQuEzk84wQ6E7","name":"checksums.txt.intoto.jsonl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":12536,"digest":"sha256:833ba663774d095dd44296d9a9b1f32a9d50a1cb46587846ebedbedf6efb60ec","download_count":1,"created_at":"2026-11-29T20:16:37Z","updated_at":"2026-11-29T20:16:38Z"},{"id":809737534,"node_id":"RA_kwDOQuEzk84wQ50-","name":"checksums.txt.sigstore.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":10187,"digest":"sha256:6e6e040cf5bf3f649674e634ebe94cba22280fa745da80ed00890d134ae452e8","download_count":1,"created_at":"2026-11-29T20:16:19Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809737385,"node_id":"RA_kwDOQuEzk84wQ5yp","name":"lazykiq-0.3.0-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6594421,"digest":"sha256:a18b626f39ec242cf23988ae2525743acb6c688381f61ade5625174c4483863c","download_count":2,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737456,"node_id":"RA_kwDOQuEzk84wQ5zw","name":"lazykiq-0.3.0-darwin-arm64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55688,"digest":"sha256:3f4f165e8676d7cb64b8ca55b203abf55576f09dca516da98e85c88ad020fdde","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737442,"node_id":"RA_kwDOQuEzk84wQ5zi","name":"lazykiq-0.3.0-darwin-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":7245205,"digest":"sha256:00dca1edf633b32712480a3222a2565747e9315b557270b93a32a000439b60f0","download_count":1,"created_at":"2026-11-29T20:16:17Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737520,"node_id":"RA_kwDOQuEzk84wQ50w","name":"lazykiq-0.3.0-darwin-x86_64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55729,"digest":"sha256:2adf3230a2d52f471230d83b75db7c4f39131ca7958cbc8517a279975d972466","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809737454,"node_id":"RA_kwDOQuEzk84wQ5zu","name":"lazykiq-0.3.0-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":6331916,"digest":"sha256:6df58e3e64ec7a80787f3db786e427fd49a23a531ee117fd9bcbd3d2db9e271a","download_count":2,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737513,"node_id":"RA_kwDOQuEzk84wQ50p","name":"lazykiq-0.3.0-linux-arm64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55647,"digest":"sha256:ebf6c36901d6e44623951263f6a33a2e071e718a89905940f0666e81c02295d0","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:19Z"},{"id":809737391,"node_id":"RA_kwDOQuEzk84wQ5yv","name":"lazykiq-0.3.0-linux-x86_64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":7145120,"digest":"sha256:52dd99d881ad88a38c62b199b5bdc63377618bdeb44e78886bcf082fa834e9df","download_count":15,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737499,"node_id":"RA_kwDOQuEzk84wQ50b","name":"lazykiq-0.3.0-linux-x86_64.tar.gz.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":55688,"digest":"sha256:a71f807e6e09f713c7ab7b1b0a57a8df63fa52aad3f14bcc642a2075a53c1223","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737386,"node_id":"RA_kwDOQuEzk84wQ5yq","name":"lazykiq-0.3.0-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6423488,"digest":"sha256:4ed729906d4cc908a6c1f9de008a29937a2f784d2f6dd763ed3f3a8ae8363ad5","download_count":1,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737444,"node_id":"RA_kwDOQuEzk84wQ5zk","name":"lazykiq-0.3.0-windows-arm64.zip.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":56840,"digest":"sha256:26d75b96a5183ee451609706ee852450351fcc959a1929f2d390da4d5d795089","download_count":1,"created_at":"2026-11-29T20:16:17Z","updated_at":"2026-11-29T20:16:18Z"},{"id":809737383,"node_id":"RA_kwDOQuEzk84wQ5yn","name":"lazykiq-0.3.0-windows-x86_64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7381599,"digest":"sha256:66d93aba9b242bae00f534bbf6ab701ea8a6c385f23092fc8374b2db7daefa66","download_count":1,"created_at":"2026-11-29T20:16:16Z","updated_at":"2026-11-29T20:16:17Z"},{"id":809737492,"node_id":"RA_kwDOQuEzk84wQ50U","name":"lazykiq-0.3.0-windows-x86_64.zip.sbom.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":56882,"digest":"sha256:6ef44306401e7f3f054fdaadf7f3b5aac04a9cff1fadc2314cb604857393800b","download_count":1,"created_at":"2026-11-29T20:16:18Z","updated_at":"2026-11-29T20:16:18Z"}],"body":"This release brings sidekiq Enterprise periodic jobs, a navigation palette, and a long list of safety fixes.\r\n\r\n<img width=\"2960\" height=\"2164\" alt=\"image\" src=\"https://github.com/user-attachments/assets/d32239e4-bc4e-4b2d-8cb0-adc3e98ed7b3\" />\r\n\r\n* **Periodic jobs** (key `9`) show Sidekiq Enterprise recurring schedules and their enqueue history with `--enable=ent`. \r\n* Press `Ctrl+T` to open the **navigation palette** and search for any screen, Busy layout, or queue by name.\r\n* **Copy to the clipboard** now also uses OSC 52, so it works over SSH and inside tmux. #252\r\n\r\n## Fixes\r\n\r\n- **Safer destructive actions:** confirmations are bound to the exact operation they were prepared for, and dialogs, navigation, and other UI intents act only on the view that opened them. #202, #207, #209, #219, #243\r\n- **No job loss on failed moves:** jobs are preserved when moving between sorted sets fails, and stale retry kills no longer recreate jobs. Deleting an entry that is already gone reports that the job was not found. #218, #220, #256\r\n- **Embedded processes:** quiet and stop signals are rejected for embedded Sidekiq processes. #230\r\n- **Job data fidelity:** compatible Sidekiq job timestamps are preserved, large integers and decimals stay exact in job details and copied JSON, Unicode is kept in retry and dead error previews, and active work entries without job payloads are skipped. #216, #217, #228, #231\r\n- **Credentials:** Redis URL credentials no longer leak in startup errors. #215\r\n- **Responsiveness:** slow Busy reads finish between polls instead of piling up, stale view and stats replies are ignored, and pending requests are canceled on exit. #200, #204, #211\r\n- **Input and layout:** text input in modal dialogs keeps focus, cursors stay visible after resizing, empty quoted console arguments are preserved, and layouts fit small terminals. #199, #201, #203, #206\r\n\r\n**Full Changelog**: https://github.com/kpumuk/lazykiq/compare/v0.2.0...v0.3.0\r\n"}

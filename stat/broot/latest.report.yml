@@ -2,22 +2,22 @@ about:
   description: "A new way to see and navigate directory trees"
   license: MIT
   homepage: https://dystroy.org/broot
-  head: 0a063fd
+  head: 01a054d
   archived: false
   latestVersion: "v1.62.0"
   latestRelease: "v1.62.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-05T07:55:41Z
+  collectedAt: 2026-12-06T07:38:34Z
 timeline:
   created: 2018-11-15
-  lastCommit: 2026-12-04
+  lastCommit: 2026-12-05
   lastVersion: 2026-11-01
   lastRelease: 2026-11-01
   lastPrerelease: 
 popularity:
-  star: 13292
+  star: 13306
   watcher: 58
-  fork: 336
+  fork: 338
   release: 228
   contributor: 128
   pullRequest: 353
@@ -25,68 +25,68 @@ popularity:
 language:
   Rust: 1377536
   Shell: 33475
-  CSS: 14269
+  CSS: 15938
   JavaScript: 2002
-totalBytes: 1427282
+totalBytes: 1428951
 recent:
   last30d:
-    since: 2026-11-05
+    since: 2026-11-06
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 1
     openIssue: 0
-    commit: 11
+    commit: 12
   last60d:
-    since: 2026-10-06
+    since: 2026-10-07
     release: 1
     mergedPR: 2
-    openPR: 2
-    closedIssue: 3
+    openPR: 1
+    closedIssue: 2
     openIssue: 1
-    commit: 37
+    commit: 38
   last90d:
-    since: 2026-09-06
+    since: 2026-09-07
     release: 4
     mergedPR: 4
-    openPR: 2
-    closedIssue: 6
+    openPR: 1
+    closedIssue: 5
     openIssue: 3
-    commit: 63
+    commit: 64
   last180d:
-    since: 2026-06-08
+    since: 2026-06-09
     release: 7
     mergedPR: 29
-    openPR: 2
+    openPR: 1
     closedIssue: 16
     openIssue: 6
-    commit: 156
+    commit: 157
   last360d:
-    since: 2025-12-10
+    since: 2025-12-11
     release: 14
     mergedPR: 52
-    openPR: 5
+    openPR: 4
     closedIssue: 34
     openIssue: 9
-    commit: 224
+    commit: 225
   last720d:
-    since: 2024-12-15
+    since: 2024-12-16
     release: 36
     mergedPR: 105
-    openPR: 5
+    openPR: 4
     closedIssue: 106
     openIssue: 26
-    commit: 439
+    commit: 440
 total:
   release: 228
   mergedPR: 291
-  openPR: 9
+  openPR: 8
   closedIssue: 740
   openIssue: 94
-  commit: 2173
+  commit: 2174
 ---
 path: /home/runner/.x-repo/github.com/Canop/broot
-collectedAt: 2026-12-05T07:55:42Z
+collectedAt: 2026-12-06T07:38:36Z
 loc:
   Rust:
     code: 36278
@@ -94,9 +94,9 @@ loc:
     blanks: 1987
     files: 239
   Css:
-    code: 704
-    comments: 20
-    blanks: 42
+    code: 777
+    comments: 12
+    blanks: 43
     files: 3
   Sh:
     code: 530
@@ -124,9 +124,9 @@ loc:
     blanks: 1708
     files: 33
 total:
-  code: 38791
-  comments: 7076
-  blanks: 3998
+  code: 38864
+  comments: 7068
+  blanks: 3999
   files: 300
 ---
 date: "2026-11-30"
@@ -226,4 +226,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 1 are checked with a SAST tool'
 ---
-{"id":430713003,"author":{"login":"Canop","id":617006,"node_id":"MDQ6VXNlcjYxNzAwNg==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCWdTec4ZrCir","tag_name":"v1.62.0","target_commitish":"main","name":"broot v1.62.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-01T16:03:34Z","updated_at":"2026-11-01T16:41:53Z","published_at":"2026-11-01T16:41:53Z","assets":[{"id":698888099,"node_id":"RA_kwDOCWdTec4pqC-j","name":"broot_1.62.0.zip","label":null,"uploader":{"login":"Canop","id":617006,"node_id":"MDQ6VXNlcjYxNzAwNg==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":68129888,"digest":"sha256:13630ae5d3b011ddc81fca05cb80dbee6189dad3ba393dd477f5f687c7b5106d","download_count":5955,"created_at":"2026-11-01T16:41:31Z","updated_at":"2026-11-01T16:41:47Z"}],"body":"- fix nushell launcher rejected by upcoming nushell versions (reserved `--help` flag) - Fix #1230\r\n- an invalid flag in a verb argument, eg `{file:space_separated}`, is now reported as a configuration error\r\n- a flag in the `terminal_title` pattern, where flags have no effect, is now a configuration error\r\n- an unknown argument in a verb, eg `{flie}`, is now reported as a configuration error\r\n- an unknown argument in the `terminal_title` pattern is now a configuration error\r\n- a `path-from-parent` or `path-from-directory` flag on an argument provided by broot, eg `{file:path-from-parent}`, is now a configuration error\r\n- contradictory or repeated flags on a verb argument, eg `{file:space-separated,comma-separated}`, are now a configuration error\r\n- a space between the flags of a verb argument no longer breaks the argument when the execution is given as a single string\r\n- fix quotes in verb executions, broken since 1.56: quotes of an execution given as a single string were passed to the program, and items of an array with spaces weren't quoted when run through a shell\r\n- in a command run through a shell, all inserted values are now escaped, not only paths (eg `{file-name}`), and an empty value is passed as an empty argument\r\n- a `path-from-parent` argument now starts from the selection itself when it has no parent (the filesystem root), instead of being empty\r\n- an invalid verb in the configuration now prevents broot from starting, with an error giving its file and definition\r\n- errors displayed on exit are now highlighted\r\n- a verb argument defined in the invocation, eg `{file}` in `invocation: \"say {file}\"`, now takes precedence over the standard argument with the same name\r\n- tab completion of the argument of `:copy`, `:move`, or of verbs using `path-from-parent` or `path-from-directory`, now starts from the directory the command will use\r\n- client-server features (`--listen`, `--send`, `--get-root`) now available on Windows - Fix #1206\r\n- on Windows, a trailing `\\` in a verb argument path is now kept after normalization\r\n- the `mode` of a preview transformer is now applied when no preview mode is requested - Thanks @matthewhadley\r\n- more nerdfont icons: hjson, Docker, README, envrc, LLVM, CMake, gdb, ghci, Cabal, fish, Nix, Just, ignore files, jsonc, jsonl - Thanks @noahkawaguchi\r\n","reactions":{"total_count":9,"+1":4,"-1":0,"laugh":2,"hooray":0,"confused":0,"heart":3,"rocket":0,"eyes":0},"mentions_count":2}
+{"id":430713003,"author":{"login":"Canop","id":617006,"node_id":"MDQ6VXNlcjYxNzAwNg==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCWdTec4ZrCir","tag_name":"v1.62.0","target_commitish":"main","name":"broot v1.62.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-01T16:03:34Z","updated_at":"2026-11-01T16:41:53Z","published_at":"2026-11-01T16:41:53Z","assets":[{"id":698888099,"node_id":"RA_kwDOCWdTec4pqC-j","name":"broot_1.62.0.zip","label":null,"uploader":{"login":"Canop","id":617006,"node_id":"MDQ6VXNlcjYxNzAwNg==","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":68129888,"digest":"sha256:13630ae5d3b011ddc81fca05cb80dbee6189dad3ba393dd477f5f687c7b5106d","download_count":6097,"created_at":"2026-11-01T16:41:31Z","updated_at":"2026-11-01T16:41:47Z"}],"body":"- fix nushell launcher rejected by upcoming nushell versions (reserved `--help` flag) - Fix #1230\r\n- an invalid flag in a verb argument, eg `{file:space_separated}`, is now reported as a configuration error\r\n- a flag in the `terminal_title` pattern, where flags have no effect, is now a configuration error\r\n- an unknown argument in a verb, eg `{flie}`, is now reported as a configuration error\r\n- an unknown argument in the `terminal_title` pattern is now a configuration error\r\n- a `path-from-parent` or `path-from-directory` flag on an argument provided by broot, eg `{file:path-from-parent}`, is now a configuration error\r\n- contradictory or repeated flags on a verb argument, eg `{file:space-separated,comma-separated}`, are now a configuration error\r\n- a space between the flags of a verb argument no longer breaks the argument when the execution is given as a single string\r\n- fix quotes in verb executions, broken since 1.56: quotes of an execution given as a single string were passed to the program, and items of an array with spaces weren't quoted when run through a shell\r\n- in a command run through a shell, all inserted values are now escaped, not only paths (eg `{file-name}`), and an empty value is passed as an empty argument\r\n- a `path-from-parent` argument now starts from the selection itself when it has no parent (the filesystem root), instead of being empty\r\n- an invalid verb in the configuration now prevents broot from starting, with an error giving its file and definition\r\n- errors displayed on exit are now highlighted\r\n- a verb argument defined in the invocation, eg `{file}` in `invocation: \"say {file}\"`, now takes precedence over the standard argument with the same name\r\n- tab completion of the argument of `:copy`, `:move`, or of verbs using `path-from-parent` or `path-from-directory`, now starts from the directory the command will use\r\n- client-server features (`--listen`, `--send`, `--get-root`) now available on Windows - Fix #1206\r\n- on Windows, a trailing `\\` in a verb argument path is now kept after normalization\r\n- the `mode` of a preview transformer is now applied when no preview mode is requested - Thanks @matthewhadley\r\n- more nerdfont icons: hjson, Docker, README, envrc, LLVM, CMake, gdb, ghci, Cabal, fish, Nix, Just, ignore files, jsonc, jsonl - Thanks @noahkawaguchi\r\n","reactions":{"total_count":9,"+1":4,"-1":0,"laugh":2,"hooray":0,"confused":0,"heart":3,"rocket":0,"eyes":0},"mentions_count":2}

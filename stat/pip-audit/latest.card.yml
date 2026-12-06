@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.10.1"
   latestRelease: "v2.10.1"
   latestPrerelease: "v0.0.1-rc.2"
-  collectedAt: 2026-12-05T08:19:37Z
+  collectedAt: 2026-12-06T08:01:20Z
 timeline:
   created: 2021-09-02
   lastCommit: 2026-11-19
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-06-10
   lastPrerelease: 2021-10-12
 popularity:
-  star: 1420
+  star: 1421
   watcher: 27
-  fork: 179
+  fork: 180
   release: 63
   contributor: 102
   pullRequest: 851
@@ -28,47 +28,47 @@ language:
 totalBytes: 260304
 recent:
   last30d:
-    since: 2026-11-05
+    since: 2026-11-06
     release: 0
     mergedPR: 2
     openPR: 4
     closedIssue: 2
     openIssue: 2
-    commit: 4
+    commit: 0
   last60d:
-    since: 2026-10-06
+    since: 2026-10-07
     release: 0
     mergedPR: 11
     openPR: 4
     closedIssue: 2
     openIssue: 2
-    commit: 11
+    commit: 0
   last90d:
-    since: 2026-09-06
+    since: 2026-09-07
     release: 0
-    mergedPR: 15
+    mergedPR: 14
     openPR: 4
     closedIssue: 2
     openIssue: 2
-    commit: 16
+    commit: 0
   last180d:
-    since: 2026-06-08
+    since: 2026-06-09
     release: 1
-    mergedPR: 43
+    mergedPR: 40
     openPR: 4
     closedIssue: 7
     openIssue: 2
-    commit: 49
+    commit: 0
   last360d:
-    since: 2025-12-10
+    since: 2025-12-11
     release: 1
     mergedPR: 72
     openPR: 7
     closedIssue: 16
     openIssue: 4
-    commit: 74
+    commit: 0
   last720d:
-    since: 2024-12-15
+    since: 2024-12-16
     release: 4
     mergedPR: 162
     openPR: 8
@@ -84,7 +84,7 @@ total:
   commit: 866
 ---
 path: /home/runner/.x-repo/github.com/pypa/pip-audit
-collectedAt: 2026-12-05T08:19:37Z
+collectedAt: 2026-12-06T08:01:20Z
 loc:
   Python:
     code: 5942
@@ -112,7 +112,7 @@ total:
   blanks: 1830
   files: 67
 ---
-date: "2026-11-29T04:25:44Z"
+date: "2026-12-06T04:25:12Z"
 repo:
   name: github.com/pypa/pip-audit
   commit: 864264baeb9a9e30115a0f2838fe4769cf5a0840
@@ -124,10 +124,6 @@ checks:
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
     details: null
   - name: Dangerous-Workflow
     score: 10
@@ -147,8 +143,17 @@ checks:
       - 'Info: no jobLevel write permissions found'
   - name: Maintained
     score: 10
-    reason: 18 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10
+    reason: 16 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10
     details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
   - name: Pinned-Dependencies
     score: 8
     reason: dependency not pinned by hash detected -- score normalized to 8
@@ -157,11 +162,12 @@ checks:
       - 'Info:  26 out of  26 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   4 out of   4 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   1 pipCommand dependencies pinned'
-  - name: Dependency-Update-Tool
+  - name: License
     score: 10
-    reason: update tool detected
+    reason: license file detected
     details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: Vulnerabilities
     score: 10
     reason: 0 existing vulnerabilities detected
@@ -175,36 +181,17 @@ checks:
     reason: SAST tool is run on all commits
     details:
       - 'Info: all commits (30) are checked with a SAST tool'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:38'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Signed-Releases
     score: 8
     reason: 1 out of the last 1 releases have a total of 1 signed artifacts.
     details:
       - 'Info: signed release artifact: pip_audit-2.7.3-py3-none-any.whl.sigstore: https://github.com/pypa/pip-audit/releases/tag/v2.7.3'
       - 'Warn: release artifact v2.7.3 does not have provenance: https://api.github.com/repos/pypa/pip-audit/releases/153572767'
-  - name: Security-Policy
+  - name: Fuzzing
     score: 0
-    reason: security policy file not detected
+    reason: project is not fuzzed
     details:
-      - 'Warn: no security policy file detected'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
+      - 'Warn: no fuzzer integrations found'
   - name: Branch-Protection
     score: 8
     reason: branch protection is not maximal on development and all release branches
@@ -215,6 +202,19 @@ checks:
       - 'Warn: codeowners review is not required on branch ''main'''
       - 'Info: status check found to merge onto on branch ''main'''
       - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:38'
   - name: CI-Tests
     score: 10
     reason: 30 out of 30 merged PRs checked by a CI test -- score normalized to 10

@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.7.4"
   latestRelease: "v3.7.4"
   latestPrerelease: "v3.7.0-rc.0"
-  collectedAt: 2026-12-05T01:29:44Z
+  collectedAt: 2026-12-06T07:28:54Z
 timeline:
   created: 2013-07-06
   lastCommit: 2026-12-04
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-19
   lastPrerelease: 2026-06-01
 popularity:
-  star: 52698
+  star: 52700
   watcher: 1277
   fork: 10652
   release: 301
   contributor: 1016
-  pullRequest: 15000
-  issue: 7420
+  pullRequest: 15002
+  issue: 7421
 language:
   Go: 5878615
   Shell: 157334
@@ -32,63 +32,63 @@ language:
 totalBytes: 6135427
 recent:
   last30d:
-    since: 2026-11-05
+    since: 2026-11-06
     release: 3
     mergedPR: 68
-    openPR: 136
-    closedIssue: 27
-    openIssue: 73
-    commit: 112
+    openPR: 135
+    closedIssue: 12
+    openIssue: 71
+    commit: 60
   last60d:
-    since: 2026-10-06
+    since: 2026-10-07
     release: 6
-    mergedPR: 140
+    mergedPR: 138
     openPR: 168
     closedIssue: 40
-    openIssue: 88
-    commit: 209
+    openIssue: 89
+    commit: 184
   last90d:
-    since: 2026-09-06
+    since: 2026-09-07
     release: 9
-    mergedPR: 185
-    openPR: 203
+    mergedPR: 184
+    openPR: 201
     closedIssue: 54
     openIssue: 105
-    commit: 273
+    commit: 251
   last180d:
-    since: 2026-06-08
+    since: 2026-06-09
     release: 15
-    mergedPR: 361
-    openPR: 287
+    mergedPR: 357
+    openPR: 288
     closedIssue: 80
-    openIssue: 144
-    commit: 553
+    openIssue: 145
+    commit: 531
   last360d:
-    since: 2025-12-10
+    since: 2025-12-11
     release: 35
-    mergedPR: 800
-    openPR: 352
+    mergedPR: 798
+    openPR: 353
     closedIssue: 182
-    openIssue: 160
-    commit: 1358
+    openIssue: 161
+    commit: 1342
   last720d:
-    since: 2024-12-15
+    since: 2024-12-16
     release: 60
-    mergedPR: 1838
-    openPR: 372
+    mergedPR: 1832
+    openPR: 373
     closedIssue: 504
-    openIssue: 185
-    commit: 3260
+    openIssue: 186
+    commit: 3259
 total:
   release: 301
   mergedPR: 10837
-  openPR: 383
+  openPR: 384
   closedIssue: 7210
-  openIssue: 210
+  openIssue: 211
   commit: 25481
 ---
 path: /home/runner/.x-repo/github.com/etcd-io/etcd
-collectedAt: 2026-12-05T01:29:55Z
+collectedAt: 2026-12-06T07:29:05Z
 loc:
   Go:
     code: 168811
@@ -161,7 +161,7 @@ total:
   blanks: 31331
   files: 1300
 ---
-date: "2026-12-04T12:21:23Z"
+date: "2026-12-06T01:47:10Z"
 repo:
   name: github.com/etcd-io/etcd
   commit: ba12fade988899cbf8e708feb38d23b0954f4587
@@ -170,14 +170,37 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 7
 checks:
-  - name: Code-Review
-    score: 10
-    reason: all changesets reviewed
-    details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 6 issue activity found in the last 90 days -- score normalized to 10
     details: null
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:29'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql-analysis.yml:28'
+      - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/gh-workflow-approve.yaml:22'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/antithesis-test.yml:33'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/antithesis-verify.yml:5'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/antithesis.debugger.yml:25'
+      - 'Info: topLevel ''pull-requests'' permission set to ''read'': .github/workflows/bump-devcontainer-version.yml:6'
+      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/bump-devcontainer-version.yml:5'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/cherrypick-bot-ok-to-test.yaml:3'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/codeql-analysis.yml:22'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/gh-workflow-approve.yaml:3'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/measure-testgrid-flakiness.yaml:8'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards.yml:12'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/verify-released-assets.yaml:3'
+  - name: Dangerous-Workflow
+    score: 0
+    reason: dangerous workflow patterns detected
+    details:
+      - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
   - name: Security-Policy
     score: 9
     reason: security policy file detected
@@ -186,34 +209,11 @@ checks:
       - 'Info: Found linked content: .github/SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: .github/SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 0
-    reason: dangerous workflow patterns detected
-    details:
-      - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Token-Permissions
-    score: 0
-    reason: detected GitHub workflow tokens with excessive permissions
-    details:
-      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql-analysis.yml:28'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:29'
-      - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/gh-workflow-approve.yaml:22'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/antithesis-test.yml:33'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/antithesis-verify.yml:5'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/antithesis.debugger.yml:25'
-      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/bump-devcontainer-version.yml:5'
-      - 'Info: topLevel ''pull-requests'' permission set to ''read'': .github/workflows/bump-devcontainer-version.yml:6'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/cherrypick-bot-ok-to-test.yaml:3'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/codeql-analysis.yml:22'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/gh-workflow-approve.yaml:3'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/measure-testgrid-flakiness.yaml:8'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards.yml:12'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/verify-released-assets.yaml:3'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -222,6 +222,11 @@ checks:
     score: 5
     reason: 'badge detected: Passing'
     details: null
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/antithesis-test.yml:40'
   - name: Pinned-Dependencies
     score: 6
     reason: dependency not pinned by hash detected -- score normalized to 6
@@ -238,6 +243,24 @@ checks:
       - 'Info:   5 out of   5 third-party GitHubAction dependencies pinned'
       - 'Info:   2 out of   7 containerImage dependencies pinned'
       - 'Info:   5 out of   8 goCommand dependencies pinned'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
+      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:30'
+      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:76'
+      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:121'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Vulnerabilities
     score: 9
     reason: 1 existing vulnerabilities detected
@@ -249,11 +272,6 @@ checks:
     details:
       - 'Info: SAST configuration detected: CodeQL'
       - 'Info: all commits (30) are checked with a SAST tool'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/antithesis-test.yml:40'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -273,24 +291,6 @@ checks:
       - 'Warn: release artifact v3.5.36 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450534649'
       - 'Warn: release artifact v3.7.3 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/421287207'
       - 'Warn: release artifact v3.6.16 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/421282607'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: OSSFuzz integration found'
-      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:30'
-      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:76'
-      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:121'
   - name: CI-Tests
     score: 10
     reason: 17 out of 17 merged PRs checked by a CI test -- score normalized to 10

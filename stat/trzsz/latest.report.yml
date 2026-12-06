@@ -2,95 +2,95 @@ about:
   description: "trzsz ( trz / tsz ) is a simple file transfer tool, similar to lrzsz ( rz / sz ), but compatible with tmux."
   license: MIT
   homepage: https://trzsz.github.io
-  head: f73b234
+  head: a005767
   archived: false
-  latestVersion: "v1.1.7"
-  latestRelease: "v1.1.7"
+  latestVersion: "v1.1.8"
+  latestRelease: "v1.1.8"
   latestPrerelease: ""
-  collectedAt: 2026-12-05T08:56:12Z
+  collectedAt: 2026-12-06T09:10:10Z
 timeline:
   created: 2021-12-08
-  lastCommit: 2026-08-28
-  lastVersion: 2026-08-28
-  lastRelease: 2026-08-28
+  lastCommit: 2026-12-06
+  lastVersion: 2026-12-06
+  lastRelease: 2026-12-06
   lastPrerelease: 
 popularity:
-  star: 1465
+  star: 1464
   watcher: 10
   fork: 65
-  release: 16
+  release: 17
   contributor: 1
   pullRequest: 5
   issue: 69
 language:
-  Python: 146099
+  Python: 183610
   Shell: 135
-totalBytes: 146234
+totalBytes: 183745
 recent:
   last30d:
-    since: 2026-11-05
-    release: 0
+    since: 2026-11-06
+    release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-06
-    release: 0
+    since: 2026-10-07
+    release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-09-06
-    release: 0
+    since: 2026-09-07
+    release: 1
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 1
     commit: 0
   last180d:
-    since: 2026-06-08
-    release: 2
+    since: 2026-06-09
+    release: 3
     mergedPR: 1
     openPR: 0
     closedIssue: 1
     openIssue: 1
-    commit: 9
+    commit: 0
   last360d:
-    since: 2025-12-10
-    release: 2
+    since: 2025-12-11
+    release: 3
     mergedPR: 1
     openPR: 0
     closedIssue: 1
     openIssue: 1
-    commit: 9
+    commit: 0
   last720d:
-    since: 2024-12-15
-    release: 2
+    since: 2024-12-16
+    release: 3
     mergedPR: 1
     openPR: 0
     closedIssue: 12
     openIssue: 1
-    commit: 9
+    commit: 15
 total:
-  release: 16
+  release: 17
   mergedPR: 4
   openPR: 0
   closedIssue: 68
   openIssue: 1
-  commit: 78
+  commit: 84
 ---
 path: /home/runner/.x-repo/github.com/trzsz/trzsz
-collectedAt: 2026-12-05T08:56:13Z
+collectedAt: 2026-12-06T09:10:10Z
 loc:
   Python:
-    code: 2624
-    comments: 639
-    blanks: 556
-    files: 29
+    code: 3375
+    comments: 679
+    blanks: 694
+    files: 30
   Sh:
     code: 1
     comments: 2
@@ -98,15 +98,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 380
-    blanks: 197
+    comments: 383
+    blanks: 201
     files: 4
 total:
-  code: 2625
-  comments: 1021
-  blanks: 755
-  files: 34
+  code: 3376
+  comments: 1064
+  blanks: 897
+  files: 35
 ---
 
 ---
-{"id":378613679,"author":{"login":"lonnywong","id":20320324,"node_id":"MDQ6VXNlcjIwMzIwMzI0","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGf7Elc4WkS-v","tag_name":"v1.1.7","target_commitish":"main","name":"v1.1.7","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-08-28T16:18:27Z","updated_at":"2026-08-28T16:22:52Z","published_at":"2026-08-28T16:22:52Z","assets":[],"body":"### Bug Fixes\r\n\r\n* **iterm2:** Fix a regression introduced in 1.1.6 where `trzsz-iterm2` hangs indefinitely during file uploads and downloads. The client now correctly starts the `TrzszIO` background stdin reader thread before awaiting transfer configurations, resolving the blocked pipe issue in the iTerm2 coprocess integration.\r\n\r\n**Full Changelog**: https://github.com/trzsz/trzsz/compare/v1.1.6...v1.1.7"}
+{"id":470794377,"author":{"login":"lonnywong","id":20320324,"node_id":"MDQ6VXNlcjIwMzIwMzI0","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGf7Elc4cD8CJ","tag_name":"v1.1.8","target_commitish":"main","name":"v1.1.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-06T01:09:03Z","updated_at":"2026-12-06T01:13:49Z","published_at":"2026-12-06T01:13:49Z","assets":[],"body":"## What's Changed\r\n\r\n### Security\r\n\r\n- Fixed a path traversal vulnerability when receiving files or directories from a malicious or compromised remote server via `trzsz-iterm2`. Crafted file or directory names could cause received files to be written outside the selected destination directory, potentially overwriting existing files that the current user has permission to modify. This issue only applies to file transfers from malicious or compromised servers; logging in to a trusted server is not affected. Upgrading to this version is recommended.\r\n\r\n  **Security recommendation:** We recommend leaving the default download directory unset, especially when connecting to servers that are not fully trusted. This ensures that you are prompted to choose a destination for each incoming transfer, giving you an opportunity to recognize and cancel unexpected transfers before any files are saved locally. Only configure a default download directory for trusted servers.\r\n\r\n  Thanks to [Fabio](https://github.com/fabio-artiphishell) for reporting this vulnerability, and to [Artiphishell, Inc.](https://github.com/Artiphishell) and [Praneeth Bala](https://github.com/praneeth-bala) for their research and responsible disclosure.\r\n\r\n### Bug Fixes\r\n\r\n- Fix Windows-specific framing and terminal junk stripping in tunnel mode (#80).\r\n\r\n- Prevent the iTerm2 text progress bar from wrapping onto the next line.\r\n\r\n**Full Changelog**: https://github.com/trzsz/trzsz/compare/v1.1.7...v1.1.8"}
