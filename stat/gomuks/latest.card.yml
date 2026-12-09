@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.2611.1"
   latestRelease: "v0.2611.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-06T08:13:41Z
+  collectedAt: 2026-12-08T12:36:47Z
 timeline:
   created: 2018-02-24
   lastCommit: 2026-12-05
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-18
   lastPrerelease: 
 popularity:
-  star: 1739
+  star: 1740
   watcher: 22
   fork: 156
   release: 24
@@ -34,7 +34,7 @@ language:
 totalBytes: 2183447
 recent:
   last30d:
-    since: 2026-11-06
+    since: 2026-11-08
     release: 2
     mergedPR: 0
     openPR: 0
@@ -42,7 +42,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-07
+    since: 2026-10-09
     release: 3
     mergedPR: 0
     openPR: 0
@@ -50,7 +50,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-07
+    since: 2026-09-09
     release: 4
     mergedPR: 0
     openPR: 0
@@ -58,7 +58,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-09
+    since: 2026-06-11
     release: 7
     mergedPR: 0
     openPR: 0
@@ -66,7 +66,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-11
+    since: 2025-12-13
     release: 13
     mergedPR: 0
     openPR: 0
@@ -74,7 +74,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-16
+    since: 2024-12-18
     release: 14
     mergedPR: 0
     openPR: 0
@@ -90,7 +90,7 @@ total:
   commit: 2571
 ---
 path: /home/runner/.x-repo/github.com/tulir/gomuks
-collectedAt: 2026-12-06T08:13:46Z
+collectedAt: 2026-12-08T12:36:50Z
 loc:
   Json:
     code: 33481
@@ -173,13 +173,13 @@ total:
   blanks: 5896
   files: 562
 ---
-date: "2026-11-16"
+date: "2026-12-07"
 repo:
   name: github.com/tulir/gomuks
-  commit: f26a63b708423c0ad9943017ae05b51dc467543f
+  commit: 58cd3a6c8f5e4258b823773782b592c7422ca76e
 scorecard:
-  version: v5.6.0
-  commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4
 checks:
   - name: Maintained
@@ -188,17 +188,17 @@ checks:
     details: null
   - name: Code-Review
     score: 1
-    reason: Found 4/30 approved changesets -- score normalized to 1
+    reason: Found 3/30 approved changesets -- score normalized to 1
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -210,23 +210,6 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Pinned-Dependencies
-    score: 2
-    reason: dependency not pinned by hash detected -- score normalized to 2
-    details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/go.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/go.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/go.yml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/go.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/go.yml:40: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/go.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/js.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/js.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/stale.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/stale.yml/main?enable=pin'
-      - 'Warn: containerImage not pinned by hash: Dockerfile.ci:3'
-      - 'Warn: goCommand not pinned by hash: .github/workflows/go.yml:30'
-      - 'Warn: goCommand not pinned by hash: .github/workflows/go.yml:31'
-      - 'Info:   0 out of   3 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   0 out of   2 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   1 containerImage dependencies pinned'
-      - 'Info:   0 out of   2 goCommand dependencies pinned'
-      - 'Info:   2 out of   2 npmCommand dependencies pinned'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -239,38 +222,60 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: GNU Affero General Public License v3.0: LICENSE:0'
-  - name: Signed-Releases
+  - name: Fuzzing
     score: 0
-    reason: Project has not signed or included provenance with any releases.
+    reason: project is not fuzzed
     details:
-      - 'Warn: release artifact v0.2611.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/447149627'
-      - 'Warn: release artifact v0.2610.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/414996064'
-      - 'Warn: release artifact v0.2609.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/389862803'
-      - 'Warn: release artifact v0.2608.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/371331267'
-      - 'Warn: release artifact v0.2607.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/355001460'
-      - 'Warn: release artifact v0.2611.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/447149627'
-      - 'Warn: release artifact v0.2610.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/414996064'
-      - 'Warn: release artifact v0.2609.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/389862803'
-      - 'Warn: release artifact v0.2608.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/371331267'
-      - 'Warn: release artifact v0.2607.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/355001460'
+      - 'Warn: no fuzzer integrations found'
   - name: Branch-Protection
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
+  - name: Pinned-Dependencies
+    score: 2
+    reason: dependency not pinned by hash detected -- score normalized to 2
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/go.yml:19: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/go.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/go.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/go.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/go.yml:39: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/go.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/js.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/js.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/stale.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/gomuks/gomuks/stale.yml/main?enable=pin'
+      - 'Warn: containerImage not pinned by hash: Dockerfile.ci:3'
+      - 'Warn: goCommand not pinned by hash: .github/workflows/go.yml:29'
+      - 'Warn: goCommand not pinned by hash: .github/workflows/go.yml:30'
+      - 'Info:   0 out of   3 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   2 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   1 containerImage dependencies pinned'
+      - 'Info:   0 out of   2 goCommand dependencies pinned'
+      - 'Info:   2 out of   2 npmCommand dependencies pinned'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
-      - 'Warn: 0 commits out of 4 are checked with a SAST tool'
+      - 'Warn: 0 commits out of 3 are checked with a SAST tool'
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact v0.2611.1 not signed: https://api.github.com/repos/gomuks/gomuks/releases/450581183'
+      - 'Warn: release artifact v0.2611.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/447149627'
+      - 'Warn: release artifact v0.2610.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/414996064'
+      - 'Warn: release artifact v0.2609.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/389862803'
+      - 'Warn: release artifact v0.2608.0 not signed: https://api.github.com/repos/gomuks/gomuks/releases/371331267'
+      - 'Warn: release artifact v0.2611.1 is not immutable: https://api.github.com/repos/gomuks/gomuks/releases/450581183'
+      - 'Warn: release artifact v0.2611.0 is not immutable: https://api.github.com/repos/gomuks/gomuks/releases/447149627'
+      - 'Warn: release artifact v0.2610.0 is not immutable: https://api.github.com/repos/gomuks/gomuks/releases/414996064'
+      - 'Warn: release artifact v0.2609.0 is not immutable: https://api.github.com/repos/gomuks/gomuks/releases/389862803'
+      - 'Warn: release artifact v0.2608.0 is not immutable: https://api.github.com/repos/gomuks/gomuks/releases/371331267'
+      - 'Warn: release artifact v0.2611.1 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/450581183'
+      - 'Warn: release artifact v0.2611.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/447149627'
+      - 'Warn: release artifact v0.2610.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/414996064'
+      - 'Warn: release artifact v0.2609.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/389862803'
+      - 'Warn: release artifact v0.2608.0 does not have provenance: https://api.github.com/repos/gomuks/gomuks/releases/371331267'
 ---

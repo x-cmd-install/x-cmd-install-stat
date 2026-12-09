@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.2.3"
   latestRelease: "v1.2.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-06T08:09:01Z
+  collectedAt: 2026-12-08T13:02:33Z
 timeline:
   created: 2020-11-07
   lastCommit: 2026-11-28
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-11-28
   lastPrerelease: 
 popularity:
-  star: 3180
+  star: 3185
   watcher: 13
-  fork: 89
+  fork: 90
   release: 46
   contributor: 24
   pullRequest: 191
@@ -34,47 +34,47 @@ language:
 totalBytes: 1581946
 recent:
   last30d:
-    since: 2026-11-06
+    since: 2026-11-08
     release: 1
     mergedPR: 3
     openPR: 0
     closedIssue: 4
     openIssue: 1
-    commit: 0
+    commit: 4
   last60d:
-    since: 2026-10-07
+    since: 2026-10-09
     release: 3
     mergedPR: 8
     openPR: 0
     closedIssue: 9
-    openIssue: 4
-    commit: 0
+    openIssue: 3
+    commit: 26
   last90d:
-    since: 2026-09-07
+    since: 2026-09-09
     release: 3
     mergedPR: 9
     openPR: 0
     closedIssue: 9
     openIssue: 6
-    commit: 0
+    commit: 27
   last180d:
-    since: 2026-06-09
+    since: 2026-06-11
     release: 4
     mergedPR: 17
     openPR: 0
     closedIssue: 14
     openIssue: 7
-    commit: 0
+    commit: 45
   last360d:
-    since: 2025-12-11
+    since: 2025-12-13
     release: 8
     mergedPR: 44
     openPR: 0
     closedIssue: 41
     openIssue: 7
-    commit: 0
+    commit: 186
   last720d:
-    since: 2024-12-16
+    since: 2024-12-18
     release: 11
     mergedPR: 56
     openPR: 0
@@ -90,7 +90,7 @@ total:
   commit: 1496
 ---
 path: /home/runner/.x-repo/github.com/veeso/termscp
-collectedAt: 2026-12-06T08:09:04Z
+collectedAt: 2026-12-08T13:02:36Z
 loc:
   Rust:
     code: 36589
@@ -158,7 +158,7 @@ total:
   blanks: 5285
   files: 280
 ---
-date: "2026-11-30"
+date: "2026-12-07"
 repo:
   name: github.com/veeso/termscp
   commit: ea49b7acbe3e72dd28c7740454af18704629c6ee
@@ -167,17 +167,17 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 5.5
 checks:
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
   - name: Code-Review
     score: 0
     reason: Found 2/21 approved changesets -- score normalized to 0
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 27 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Security-Policy
     score: 4
@@ -192,16 +192,16 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Dangerous-Workflow
+  - name: Binary-Artifacts
     score: 10
-    reason: no dangerous workflow patterns detected
+    reason: no binaries found in the repo
     details: null
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
     details:
-      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:333'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:402'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:333'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:19'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/install.yml:13'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pages.yml:13'
@@ -218,31 +218,17 @@ checks:
     details:
       - 'Info:  24 out of  24 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:  18 out of  18 third-party GitHubAction dependencies pinned'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Branch-Protection
-    score: 3
-    reason: branch protection is not maximal on development and all release branches
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
     details:
-      - 'Info: ''allow deletion'' disabled on branch ''main'''
-      - 'Info: ''force pushes'' disabled on branch ''main'''
-      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
-      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
-      - 'Warn: branch ''main'' does not require approvers'
-      - 'Warn: codeowners review is not required on branch ''main'''
-      - 'Warn: ''last push approval'' is disabled on branch ''main'''
-      - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
-      - 'Info: status check found to merge onto on branch ''main'''
-      - 'Info: PRs are required in order to make changes on branch ''main'''
+      - 'Warn: no fuzzer integrations found'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -262,10 +248,24 @@ checks:
       - 'Warn: release artifact v1.2.1 does not have provenance: https://api.github.com/repos/veeso/termscp/releases/417500272'
       - 'Warn: release artifact v1.2.0 does not have provenance: https://api.github.com/repos/veeso/termscp/releases/382000487'
       - 'Warn: release artifact v1.1.1 does not have provenance: https://api.github.com/repos/veeso/termscp/releases/336186946'
+  - name: Branch-Protection
+    score: 3
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: branch ''main'' does not require approvers'
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
       - 'Warn: 0 commits out of 18 are checked with a SAST tool'
 ---
-{"id":461647746,"author":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOEoerD84bhC-C","tag_name":"v1.2.3","target_commitish":"main","name":"v1.2.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-28T14:39:52Z","updated_at":"2026-11-28T15:16:47Z","published_at":"2026-11-28T15:16:47Z","assets":[{"id":804993016,"node_id":"RA_kwDOEoerD84v-zf4","name":"termscp-v1.2.3-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18341417,"digest":"sha256:089ccd75d82a68f981316f66b62c0f241488e025b01737114b2e3d251193206c","download_count":166,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993017,"node_id":"RA_kwDOEoerD84v-zf5","name":"termscp-v1.2.3-aarch64-pc-windows-msvc.zip","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":18907534,"digest":"sha256:8f74a77862b5bd4aa95b986ba0056be42c3b9b0e9aed64280920b2bfc1bc990b","download_count":57,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993019,"node_id":"RA_kwDOEoerD84v-zf7","name":"termscp-v1.2.3-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":24517205,"digest":"sha256:7863bf6213c3e3f38b379012c98179a220c94a929dfcae684885b21788905f1c","download_count":28,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993015,"node_id":"RA_kwDOEoerD84v-zf3","name":"termscp-v1.2.3-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":17287013,"digest":"sha256:51b2681c0dbba0735cd4f409fbed5a9f419803652aa2957cf169c18449b2bde0","download_count":31,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993018,"node_id":"RA_kwDOEoerD84v-zf6","name":"termscp-v1.2.3-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":20098939,"digest":"sha256:1e9b22ab4f64c7c7e8871a8b0843020ef25c3f7f564f7afd50c1d352000cf763","download_count":363,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993088,"node_id":"RA_kwDOEoerD84v-zhA","name":"termscp-v1.2.3-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":25733177,"digest":"sha256:aa8c2c4d2027d35df61ec48dccb7f786475c798890226c2e62700769c8d6586c","download_count":202,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:46Z"},{"id":804993105,"node_id":"RA_kwDOEoerD84v-zhR","name":"termscp.1.2.3.nupkg","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":4135,"digest":"sha256:00ff0b86ff93e55b4b96de01cf9dcc5ced34c2435c843d5c0aa9f878cc2b9921","download_count":6,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:45Z"},{"id":804993104,"node_id":"RA_kwDOEoerD84v-zhQ","name":"termscp_1.2.3-1_amd64.deb","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":16886788,"digest":"sha256:ea2657a65bf05a0298da25b6b1cf2f2bdae09675b687eec26daed193b6f91e0e","download_count":75,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:46Z"},{"id":804993128,"node_id":"RA_kwDOEoerD84v-zho","name":"termscp_1.2.3-1_arm64.deb","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":15600164,"digest":"sha256:44b5cf956b8d8760f8d2ab7b6c78662126a939062312ad7f431ee9fd06d054cc","download_count":19,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:46Z"}],"body":"## 1.2.3\n\nReleased on 2026-11-28\n\n### CI\n\n- **release:** install just `libsmbclient` to release on crates.io\n\n### Fixed\n\n- **filetransfer:** avoid panic when sync browsing to root directory (#470)\n  > Going up a directory with sync browsing enabled could move the opposite\n  > pane to `/`, which has no file name, so unwrapping it panicked. Fall back\n  > to the whole path for the directory name shown to the user.\n- **filetransfer:** use forward slash for remote paths on Windows (#472)\n  > Remote destination paths were built with the host path separator, so on\n  > Windows a Unix server received names like tmp\\file.txt as a single file\n  > name. Join and absolutize remote paths with / regardless of the host OS.\n\n### Build\n\n- **deps:** migrate from chrono to jiff (#469)\n  > * build(deps): migrate from chrono to jiff\n  > \n  > chrono is deprecated, so dates and times are now handled with jiff 1.x. File times in the explorer and the file info popup, and log timestamps, render exactly as before, including in user supplied time formats. An invalid user supplied time format no longer crashes termscp; the time is left empty and a warning is logged. Also bumps the toolchain and MSRV to 1.100.0 and updates dependencies. Local file times are now set with the standard library, replacing the filetime crate whose functions became deprecated.\n  > \n  > The cargo deny configuration now ignores the chrono advisory, since chrono only comes in through russh-util for WebAssembly targets, drops two exceptions that no longer match, and allows the license of ar_archive_writer.\n","reactions":{"total_count":3,"+1":2,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":0}}
+{"id":461647746,"author":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOEoerD84bhC-C","tag_name":"v1.2.3","target_commitish":"main","name":"v1.2.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-28T14:39:52Z","updated_at":"2026-11-28T15:16:47Z","published_at":"2026-11-28T15:16:47Z","assets":[{"id":804993016,"node_id":"RA_kwDOEoerD84v-zf4","name":"termscp-v1.2.3-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":18341417,"digest":"sha256:089ccd75d82a68f981316f66b62c0f241488e025b01737114b2e3d251193206c","download_count":196,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993017,"node_id":"RA_kwDOEoerD84v-zf5","name":"termscp-v1.2.3-aarch64-pc-windows-msvc.zip","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":18907534,"digest":"sha256:8f74a77862b5bd4aa95b986ba0056be42c3b9b0e9aed64280920b2bfc1bc990b","download_count":69,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993019,"node_id":"RA_kwDOEoerD84v-zf7","name":"termscp-v1.2.3-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":24517205,"digest":"sha256:7863bf6213c3e3f38b379012c98179a220c94a929dfcae684885b21788905f1c","download_count":36,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993015,"node_id":"RA_kwDOEoerD84v-zf3","name":"termscp-v1.2.3-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":17287013,"digest":"sha256:51b2681c0dbba0735cd4f409fbed5a9f419803652aa2957cf169c18449b2bde0","download_count":42,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993018,"node_id":"RA_kwDOEoerD84v-zf6","name":"termscp-v1.2.3-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":20098939,"digest":"sha256:1e9b22ab4f64c7c7e8871a8b0843020ef25c3f7f564f7afd50c1d352000cf763","download_count":428,"created_at":"2026-11-28T15:16:43Z","updated_at":"2026-11-28T15:16:44Z"},{"id":804993088,"node_id":"RA_kwDOEoerD84v-zhA","name":"termscp-v1.2.3-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":25733177,"digest":"sha256:aa8c2c4d2027d35df61ec48dccb7f786475c798890226c2e62700769c8d6586c","download_count":229,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:46Z"},{"id":804993105,"node_id":"RA_kwDOEoerD84v-zhR","name":"termscp.1.2.3.nupkg","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":4135,"digest":"sha256:00ff0b86ff93e55b4b96de01cf9dcc5ced34c2435c843d5c0aa9f878cc2b9921","download_count":7,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:45Z"},{"id":804993104,"node_id":"RA_kwDOEoerD84v-zhQ","name":"termscp_1.2.3-1_amd64.deb","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":16886788,"digest":"sha256:ea2657a65bf05a0298da25b6b1cf2f2bdae09675b687eec26daed193b6f91e0e","download_count":99,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:46Z"},{"id":804993128,"node_id":"RA_kwDOEoerD84v-zho","name":"termscp_1.2.3-1_arm64.deb","label":"","uploader":{"login":"veeso","id":27995909,"node_id":"MDQ6VXNlcjI3OTk1OTA5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":15600164,"digest":"sha256:44b5cf956b8d8760f8d2ab7b6c78662126a939062312ad7f431ee9fd06d054cc","download_count":23,"created_at":"2026-11-28T15:16:45Z","updated_at":"2026-11-28T15:16:46Z"}],"body":"## 1.2.3\n\nReleased on 2026-11-28\n\n### CI\n\n- **release:** install just `libsmbclient` to release on crates.io\n\n### Fixed\n\n- **filetransfer:** avoid panic when sync browsing to root directory (#470)\n  > Going up a directory with sync browsing enabled could move the opposite\n  > pane to `/`, which has no file name, so unwrapping it panicked. Fall back\n  > to the whole path for the directory name shown to the user.\n- **filetransfer:** use forward slash for remote paths on Windows (#472)\n  > Remote destination paths were built with the host path separator, so on\n  > Windows a Unix server received names like tmp\\file.txt as a single file\n  > name. Join and absolutize remote paths with / regardless of the host OS.\n\n### Build\n\n- **deps:** migrate from chrono to jiff (#469)\n  > * build(deps): migrate from chrono to jiff\n  > \n  > chrono is deprecated, so dates and times are now handled with jiff 1.x. File times in the explorer and the file info popup, and log timestamps, render exactly as before, including in user supplied time formats. An invalid user supplied time format no longer crashes termscp; the time is left empty and a warning is logged. Also bumps the toolchain and MSRV to 1.100.0 and updates dependencies. Local file times are now set with the standard library, replacing the filetime crate whose functions became deprecated.\n  > \n  > The cargo deny configuration now ignores the chrono advisory, since chrono only comes in through russh-util for WebAssembly targets, drops two exceptions that no longer match, and allows the license of ar_archive_writer.\n","reactions":{"total_count":3,"+1":2,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":0}}
