@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.13.1"
   latestRelease: "v0.13.1"
   latestPrerelease: "v0.9.0"
-  collectedAt: 2026-12-06T07:59:34Z
+  collectedAt: 2026-12-08T13:26:06Z
 timeline:
   created: 2018-05-13
   lastCommit: 2026-11-30
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2025-03-29
   lastPrerelease: 2019-11-05
 popularity:
-  star: 54797
+  star: 54799
   watcher: 364
-  fork: 2015
+  fork: 2016
   release: 28
   contributor: 82
-  pullRequest: 352
+  pullRequest: 355
   issue: 378
 language:
   Go: 590667
@@ -29,63 +29,63 @@ language:
 totalBytes: 592549
 recent:
   last30d:
-    since: 2026-11-06
+    since: 2026-11-08
     release: 0
     mergedPR: 3
-    openPR: 12
+    openPR: 13
     closedIssue: 0
     openIssue: 0
     commit: 3
   last60d:
-    since: 2026-10-07
+    since: 2026-10-09
     release: 0
     mergedPR: 4
-    openPR: 19
+    openPR: 21
     closedIssue: 1
     openIssue: 0
     commit: 4
   last90d:
-    since: 2026-09-07
+    since: 2026-09-09
     release: 0
     mergedPR: 4
-    openPR: 20
+    openPR: 22
     closedIssue: 2
     openIssue: 0
     commit: 4
   last180d:
-    since: 2026-06-09
+    since: 2026-06-11
     release: 0
     mergedPR: 4
-    openPR: 26
+    openPR: 28
     closedIssue: 3
     openIssue: 0
     commit: 4
   last360d:
-    since: 2025-12-11
+    since: 2025-12-13
     release: 0
     mergedPR: 4
-    openPR: 36
+    openPR: 39
     closedIssue: 7
     openIssue: 4
     commit: 4
   last720d:
-    since: 2024-12-16
+    since: 2024-12-18
     release: 2
     mergedPR: 25
-    openPR: 43
+    openPR: 46
     closedIssue: 29
     openIssue: 14
     commit: 29
 total:
   release: 28
   mergedPR: 168
-  openPR: 44
+  openPR: 47
   closedIssue: 260
   openIssue: 118
   commit: 512
 ---
 path: /home/runner/.x-repo/github.com/wagoodman/dive
-collectedAt: 2026-12-06T07:59:36Z
+collectedAt: 2026-12-08T13:26:18Z
 loc:
   Go:
     code: 15804
@@ -128,36 +128,32 @@ total:
   blanks: 2775
   files: 213
 ---
-date: "2026-11-23"
+date: "2026-12-07"
 repo:
   name: github.com/wagoodman/dive
-  commit: 75dea9077a4f0c0328cf0084d9b1e32f2f22df87
+  commit: a998451ea66676a37ec7fe690e0256db0f839004
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.6
 checks:
   - name: Code-Review
-    score: 5
-    reason: Found 10/20 approved changesets -- score normalized to 5
+    score: 4
+    reason: Found 9/20 approved changesets -- score normalized to 4
     details: null
   - name: Maintained
-    score: 2
-    reason: 3 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 2
+    score: 3
+    reason: 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -166,6 +162,10 @@ checks:
       - 'Warn: jobLevel ''packages'' permission set to ''write'': .github/workflows/release.yaml:85'
       - 'Warn: no topLevel permission defined: .github/workflows/release.yaml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/validations.yaml:1'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -178,17 +178,17 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -221,20 +221,15 @@ checks:
     score: 1
     reason: dependency not pinned by hash detected -- score normalized to 1
     details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yaml:87: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:109: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:112: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yaml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:59: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yaml:87: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:109: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yaml:112: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/release.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/validations.yaml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/validations.yaml:56: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:76: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:86: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:89: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:108: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
@@ -243,6 +238,11 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:126: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/validations.yaml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/validations.yaml:56: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:70: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/validations.yaml:76: update your workflow using https://app.stepsecurity.io/secureworkflow/wagoodman/dive/validations.yaml/main?enable=pin'
       - 'Warn: containerImage not pinned by hash: .data/Dockerfile.example:1: pin your Docker image by updating busybox:latest to busybox:latest@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4'
       - 'Warn: containerImage not pinned by hash: .data/Dockerfile.test-image:1: pin your Docker image by updating busybox:latest to busybox:latest@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4'
       - 'Warn: containerImage not pinned by hash: Dockerfile:1: pin your Docker image by updating alpine:3.24 to alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf'
