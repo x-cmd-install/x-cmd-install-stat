@@ -2,12 +2,12 @@ about:
   description: "Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included."
   license: Apache-2.0
   homepage: https://kopia.io
-  head: 2d60ccb
+  head: 9cd260b
   archived: false
   latestVersion: "v0.23.1"
   latestRelease: "v0.23.1"
   latestPrerelease: "v0.6.0-rc4"
-  collectedAt: 2026-12-08T13:02:18Z
+  collectedAt: 2026-12-09T11:55:54Z
 timeline:
   created: 2015-12-19
   lastCommit: 2026-12-08
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-06-16
   lastPrerelease: 2020-08-07
 popularity:
-  star: 15090
-  watcher: 58
-  fork: 843
+  star: 15107
+  watcher: 59
+  fork: 845
   release: 86
   contributor: 169
-  pullRequest: 4005
+  pullRequest: 4007
   issue: 1904
 language:
   Go: 4399667
@@ -33,63 +33,63 @@ language:
 totalBytes: 4522854
 recent:
   last30d:
-    since: 2026-11-08
+    since: 2026-11-09
     release: 0
-    mergedPR: 75
+    mergedPR: 76
     openPR: 26
     closedIssue: 0
     openIssue: 22
-    commit: 80
+    commit: 81
   last60d:
-    since: 2026-10-09
+    since: 2026-10-10
     release: 0
-    mergedPR: 116
-    openPR: 43
+    mergedPR: 117
+    openPR: 44
     closedIssue: 1
-    openIssue: 40
-    commit: 114
+    openIssue: 39
+    commit: 115
   last90d:
-    since: 2026-09-09
+    since: 2026-09-10
     release: 0
-    mergedPR: 150
-    openPR: 57
+    mergedPR: 147
+    openPR: 56
     closedIssue: 4
-    openIssue: 53
-    commit: 147
+    openIssue: 52
+    commit: 148
   last180d:
-    since: 2026-06-11
+    since: 2026-06-12
     release: 1
-    mergedPR: 275
-    openPR: 93
+    mergedPR: 276
+    openPR: 94
     closedIssue: 13
-    openIssue: 86
-    commit: 276
+    openIssue: 85
+    commit: 277
   last360d:
-    since: 2025-12-13
+    since: 2025-12-14
     release: 2
-    mergedPR: 448
-    openPR: 115
+    mergedPR: 449
+    openPR: 116
     closedIssue: 27
     openIssue: 174
-    commit: 447
+    commit: 448
   last720d:
-    since: 2024-12-18
+    since: 2024-12-19
     release: 11
-    mergedPR: 868
-    openPR: 137
+    mergedPR: 869
+    openPR: 138
     closedIssue: 104
     openIssue: 363
-    commit: 872
+    commit: 873
 total:
   release: 86
-  mergedPR: 3330
-  openPR: 160
+  mergedPR: 3331
+  openPR: 161
   closedIssue: 1100
   openIssue: 804
-  commit: 4407
+  commit: 4408
 ---
 path: /home/runner/.x-repo/github.com/kopia/kopia
-collectedAt: 2026-12-08T13:02:25Z
+collectedAt: 2026-12-09T11:55:58Z
 loc:
   Go:
     code: 118943
@@ -172,28 +172,24 @@ total:
   blanks: 35754
   files: 1174
 ---
-date: "2026-12-08T06:12:19Z"
+date: "2026-12-08T20:51:00Z"
 repo:
   name: github.com/kopia/kopia
-  commit: 2d60ccb5fb9b849b4d53efe6a8610f3bb1eed1a0
+  commit: 9cd260b51da707b59e8920e375652c0b78160b34
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 6.8
 checks:
+  - name: Code-Review
+    score: 4
+    reason: Found 6/13 approved changesets -- score normalized to 4
+    details: null
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Code-Review
-    score: 4
-    reason: Found 5/12 approved changesets -- score normalized to 4
-    details: null
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
@@ -202,6 +198,14 @@ checks:
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
     details: null
   - name: Token-Permissions
     score: 10
@@ -227,10 +231,6 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/tests.yml:28'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/volume-shadow-copy-test.yml:10'
       - 'Info: no jobLevel write permissions found'
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
   - name: Pinned-Dependencies
     score: 8
     reason: dependency not pinned by hash detected -- score normalized to 8
@@ -255,11 +255,33 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
     details:
-      - 'Warn: no fuzzer integrations found'
+      - 'Info: all commits (30) are checked with a SAST tool'
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Signed-Releases
+    score: 8
+    reason: 5 out of the last 5 releases have a total of 5 signed artifacts.
+    details:
+      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.23.1'
+      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.23.0'
+      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.22.3'
+      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.22.2'
+      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.22.1'
+      - 'Warn: release artifact v0.23.1 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/339865519'
+      - 'Warn: release artifact v0.23.0 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/320847861'
+      - 'Warn: release artifact v0.22.3 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/266612804'
+      - 'Warn: release artifact v0.22.2 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/265359319'
+      - 'Warn: release artifact v0.22.1 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/265001517'
   - name: Vulnerabilities
     score: 0
     reason: 25 existing vulnerabilities detected
@@ -289,19 +311,6 @@ checks:
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-rgjp-p5j7-w36x'
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-wpwg-r92p-fjjh'
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-xm6h-2993-3ch9'
-  - name: Security-Policy
-    score: 0
-    reason: security policy file not detected
-    details:
-      - 'Warn: no security policy file detected'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Branch-Protection
     score: 4
     reason: branch protection is not maximal on development and all release branches
@@ -316,20 +325,11 @@ checks:
       - 'Warn: ''up-to-date branches'' is disabled on branch ''master'''
       - 'Info: status check found to merge onto on branch ''master'''
       - 'Info: PRs are required in order to make changes on branch ''master'''
-  - name: Signed-Releases
-    score: 8
-    reason: 5 out of the last 5 releases have a total of 5 signed artifacts.
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
     details:
-      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.23.1'
-      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.23.0'
-      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.22.3'
-      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.22.2'
-      - 'Info: signed release artifact: checksums.txt.sig: https://github.com/kopia/kopia/releases/tag/v0.22.1'
-      - 'Warn: release artifact v0.23.1 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/339865519'
-      - 'Warn: release artifact v0.23.0 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/320847861'
-      - 'Warn: release artifact v0.22.3 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/266612804'
-      - 'Warn: release artifact v0.22.2 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/265359319'
-      - 'Warn: release artifact v0.22.1 does not have provenance: https://api.github.com/repos/kopia/kopia/releases/265001517'
+      - 'Warn: no fuzzer integrations found'
   - name: CI-Tests
     score: 10
     reason: 30 out of 30 merged PRs checked by a CI test -- score normalized to 10

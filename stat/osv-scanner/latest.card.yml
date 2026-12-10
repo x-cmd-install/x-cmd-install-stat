@@ -2,12 +2,12 @@ about:
   description: "Vulnerability scanner written in Go which uses the data provided by https://osv.dev"
   license: Apache-2.0
   homepage: https://google.github.io/osv-scanner/
-  head: 287ee96
+  head: 58594be
   archived: false
   latestVersion: "v2.7.1"
   latestRelease: "v2.7.1"
   latestPrerelease: "v2.0.0-rc1"
-  collectedAt: 2026-12-08T10:36:02Z
+  collectedAt: 2026-12-09T10:47:17Z
 timeline:
   created: 2022-11-14
   lastCommit: 2026-12-08
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-09
   lastPrerelease: 2025-03-10
 popularity:
-  star: 11735
-  watcher: 77
-  fork: 893
+  star: 11744
+  watcher: 78
+  fork: 895
   release: 57
   contributor: 139
-  pullRequest: 2660
+  pullRequest: 2662
   issue: 625
 language:
   Go: 940114
@@ -38,63 +38,63 @@ language:
 totalBytes: 1059467
 recent:
   last30d:
-    since: 2026-11-08
+    since: 2026-11-09
     release: 1
-    mergedPR: 49
+    mergedPR: 50
     openPR: 5
-    closedIssue: 10
-    openIssue: 10
-    commit: 50
+    closedIssue: 9
+    openIssue: 7
+    commit: 51
   last60d:
-    since: 2026-10-09
+    since: 2026-10-10
     release: 2
-    mergedPR: 107
-    openPR: 9
+    mergedPR: 108
+    openPR: 10
     closedIssue: 36
     openIssue: 25
-    commit: 104
+    commit: 105
   last90d:
-    since: 2026-09-09
+    since: 2026-09-10
     release: 3
-    mergedPR: 151
-    openPR: 11
-    closedIssue: 48
-    openIssue: 27
-    commit: 149
-  last180d:
-    since: 2026-06-11
-    release: 6
-    mergedPR: 241
+    mergedPR: 145
     openPR: 12
+    closedIssue: 46
+    openIssue: 27
+    commit: 150
+  last180d:
+    since: 2026-06-12
+    release: 6
+    mergedPR: 240
+    openPR: 13
     closedIssue: 77
     openIssue: 33
-    commit: 243
+    commit: 244
   last360d:
-    since: 2025-12-13
+    since: 2025-12-14
     release: 11
-    mergedPR: 546
-    openPR: 14
+    mergedPR: 544
+    openPR: 15
     closedIssue: 119
     openIssue: 38
-    commit: 540
+    commit: 541
   last720d:
-    since: 2024-12-18
+    since: 2024-12-19
     release: 27
-    mergedPR: 1233
-    openPR: 14
+    mergedPR: 1231
+    openPR: 15
     closedIssue: 255
     openIssue: 54
     commit: 1242
 total:
   release: 57
-  mergedPR: 2210
-  openPR: 14
+  mergedPR: 2211
+  openPR: 15
   closedIssue: 529
   openIssue: 96
-  commit: 2186
+  commit: 2187
 ---
 path: /home/runner/.x-repo/github.com/google/osv-scanner
-collectedAt: 2026-12-08T10:36:10Z
+collectedAt: 2026-12-09T10:47:25Z
 loc:
   Yaml:
     code: 387423
@@ -257,10 +257,10 @@ total:
   blanks: 9754
   files: 817
 ---
-date: "2026-12-08T04:31:58Z"
+date: "2026-12-08T19:31:07Z"
 repo:
   name: github.com/google/osv-scanner
-  commit: 287ee96f01a6d7c13ae69960495e200257541a9a
+  commit: 58594be069a2bf3eba57b595d04495917967bb1a
 scorecard:
   version: v5.5.0
   commit: c395761df6afe1a69e476bc60a013a94bcbc153f
@@ -271,13 +271,17 @@ checks:
     reason: update tool detected
     details:
       - 'Info: detected update tool: RenovateBot: renovate.json:1'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
     details: null
-  - name: Binary-Artifacts
+  - name: Dangerous-Workflow
     score: 10
-    reason: no binaries found in the repo
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Maintained
     score: 10
@@ -289,10 +293,10 @@ checks:
     details:
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/cassettes.yml:19'
       - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/cassettes.yml:20'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/checks.yml:85'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/checks.yml:37'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/checks.yml:57'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/checks.yml:69'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/checks.yml:85'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql-analysis.yml:30'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:31'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/dependencies.yml:19'
@@ -304,21 +308,21 @@ checks:
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/osv-scanner-unified-action.yml:32'
       - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/osv-scanner-unified-action.yml:33'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/osv-scanner-unified-action.yml:34'
-      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/osv-scanner-unified-action.yml:42'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/osv-scanner-unified-action.yml:40'
       - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/osv-scanner-unified-action.yml:41'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:74'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:92'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:167'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/osv-scanner-unified-action.yml:42'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:115'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:145'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:22'
       - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/prerelease-check.yml:23'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/prerelease-check.yml:24'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:46'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:58'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:115'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:145'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:189'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:34'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:46'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:167'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:189'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:58'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:74'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/prerelease-check.yml:92'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/renovate-validator.yml:21'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/snapshots.yml:19'
       - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/snapshots.yml:20'
@@ -350,31 +354,46 @@ checks:
       - 'Info: found token with ''none'' permissions: .github/workflows/tests.yml:1'
       - 'Info: topLevel ''pull-requests'' permission set to ''read'': .github/workflows/title.yml:26'
       - 'Info: found token with ''none'' permissions: .github/workflows/zizmor.yml:1'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Pinned-Dependencies
     score: 9
     reason: dependency not pinned by hash detected -- score normalized to 9
     details:
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/goreleaser.yml:79: update your workflow using https://app.stepsecurity.io/secureworkflow/google/osv-scanner/goreleaser.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/osv-scanner-unified-action.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/google/osv-scanner/osv-scanner-unified-action.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/osv-scanner-unified-action.yml:45: update your workflow using https://app.stepsecurity.io/secureworkflow/google/osv-scanner/osv-scanner-unified-action.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/osv-scanner-unified-action.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/google/osv-scanner/osv-scanner-unified-action.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/prerelease-check.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/google/osv-scanner/prerelease-check.yml/main?enable=pin'
       - 'Info:  58 out of  58 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:  21 out of  25 third-party GitHubAction dependencies pinned'
       - 'Info:   7 out of   7 containerImage dependencies pinned'
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: CII-Best-Practices
-    score: 0
-    reason: no effort to earn an OpenSSF best practices badge detected
-    details: null
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/goreleaser-nightly.yml:15'
+  - name: Branch-Protection
+    score: 4
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
   - name: Signed-Releases
     score: 10
     reason: 5 out of the last 5 releases have a total of 5 signed artifacts.
@@ -395,11 +414,6 @@ checks:
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/goreleaser-nightly.yml:15'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -408,20 +422,6 @@ checks:
       - 'Info: Found linked content: github.com/google/.github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/google/.github/SECURITY.md:1'
       - 'Info: Found text in security policy: github.com/google/.github/SECURITY.md:1'
-  - name: Branch-Protection
-    score: 4
-    reason: branch protection is not maximal on development and all release branches
-    details:
-      - 'Info: ''allow deletion'' disabled on branch ''main'''
-      - 'Info: ''force pushes'' disabled on branch ''main'''
-      - 'Warn: ''branch protection settings apply to administrators'' is disabled on branch ''main'''
-      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
-      - 'Warn: required approving review count is 1 on branch ''main'''
-      - 'Warn: codeowners review is not required on branch ''main'''
-      - 'Warn: ''last push approval'' is disabled on branch ''main'''
-      - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
-      - 'Info: status check found to merge onto on branch ''main'''
-      - 'Info: PRs are required in order to make changes on branch ''main'''
   - name: CI-Tests
     score: 10
     reason: 29 out of 29 merged PRs checked by a CI test -- score normalized to 10
