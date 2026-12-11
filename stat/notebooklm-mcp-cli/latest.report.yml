@@ -2,12 +2,12 @@ about:
   description: "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills."
   license: MIT
   homepage: 
-  head: c1b5834
+  head: 1c5708a
   archived: false
-  latestVersion: "v0.17.0"
-  latestRelease: "v0.17.0"
+  latestVersion: "v0.18.0"
+  latestRelease: "v0.18.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-09T11:44:59Z
+  collectedAt: 2026-12-10T15:10:25Z
 timeline:
   created: 2025-12-23
   lastCommit: 2026-12-09
@@ -15,51 +15,51 @@ timeline:
   lastRelease: 2026-12-09
   lastPrerelease: 
 popularity:
-  star: 6696
+  star: 6707
   watcher: 45
-  fork: 1001
-  release: 172
+  fork: 1002
+  release: 173
   contributor: 68
-  pullRequest: 243
+  pullRequest: 244
   issue: 192
 language:
-  Python: 3618254
-totalBytes: 3618254
+  Python: 3676250
+totalBytes: 3676250
 recent:
   last30d:
-    since: 2026-11-09
-    release: 6
+    since: 2026-11-10
+    release: 7
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-10
-    release: 14
+    since: 2026-10-11
+    release: 15
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-10
-    release: 27
+    since: 2026-09-11
+    release: 28
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-12
-    release: 61
+    since: 2026-06-13
+    release: 62
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-14
+    since: 2025-12-15
     release: 100
     mergedPR: 0
     openPR: 0
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-19
+    since: 2024-12-20
     release: 100
     mergedPR: 0
     openPR: 0
@@ -75,20 +75,20 @@ recent:
     openIssue: 0
     commit: 0
 total:
-  release: 172
+  release: 173
   mergedPR: 191
-  openPR: 5
+  openPR: 1
   closedIssue: 192
   openIssue: 0
-  commit: 1045
+  commit: 1046
 ---
 path: /home/runner/.x-repo/github.com/jacob-bd/notebooklm-mcp-cli
-collectedAt: 2026-12-09T11:45:01Z
+collectedAt: 2026-12-10T15:10:27Z
 loc:
   Python:
-    code: 78341
-    comments: 2985
-    blanks: 15604
+    code: 79611
+    comments: 3000
+    blanks: 15781
     files: 343
   Json:
     code: 84
@@ -102,15 +102,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 9933
-    blanks: 4307
-    files: 43
+    comments: 10144
+    blanks: 4379
+    files: 44
 total:
-  code: 80878
-  comments: 13507
-  blanks: 20288
-  files: 389
+  code: 82162
+  comments: 13773
+  blanks: 20550
+  files: 390
 ---
 
 ---
-{"id":474563266,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4cSULC","tag_name":"v0.17.0","target_commitish":"main","name":"v0.17.0: Studio comics","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-09T01:39:41Z","updated_at":"2026-12-09T01:41:44Z","published_at":"2026-12-09T01:39:44Z","assets":[{"id":853190496,"node_id":"RA_kwDOQtfMFM4y2qdg","name":"notebooklm-mcp-0.17.0.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2607,"digest":"sha256:a4e48d596b241e5749bca2afa9db9e1d58497a39d406a5925949034e12155e7b","download_count":2,"created_at":"2026-12-09T01:41:44Z","updated_at":"2026-12-09T01:41:44Z"}],"body":"\n### Added\n\n- Studio **Comic** support: create, monitor and download comics as PDF. MCP: `studio_create(artifact_type=\"comic\")` with `comic_style` (default, watercolor, kawaii, fantasy), `comic_length` (one_page, medium, long), `orientation` (landscape, portrait), `language`, `focus_prompt` (max 5000 characters) and `source_ids`. CLI: `nlm comic create`, `nlm create comic`, `nlm download comic`. Status reports `comic_url`, `comic_page_count`, the steering prompt and the creation time. Google rolls Comic out per account.\n- Comic **revise**: change, add, delete or reorder individual pages, as the web app does. MCP: `studio_revise` with `slide_instructions` (page changes), `add_pages`, `delete_pages` and `page_order`. CLI: `nlm comic revise <notebook-id> <comic-id>` with `--page`, `--add`, `--delete` and `--order`. A revision creates a new comic and leaves the original unchanged.\n- The bundled skill documents the comic options, the create/poll/download/revise workflow, the limits and advice on writing comic and page-revision prompts.\n\n### Fixed\n\n- Chat transcripts, exports and turn counts follow the server's continuation token, so long conversations are no longer cut off at the first page, and repeated pages cannot produce duplicate turns. Thanks to **@nomadic-frame** ([#434](https://github.com/jacob-bd/gemini-notebook-mcp-cli/issues/434)).\n- `nlm chats export` prints to stdout verbatim: brackets and emoji codes are kept, lines are not wrapped and JSON output stays valid. Thanks to **@nomadic-frame** ([#436](https://github.com/jacob-bd/gemini-notebook-mcp-cli/issues/436)).\n- Documentation points to the correct profile cookie files. Thanks to **@icestone0128** ([#433](https://github.com/jacob-bd/gemini-notebook-mcp-cli/issues/433)).\n- One artifact with an unexpected payload no longer breaks studio status or `download all` for the rest of the notebook.\n- `download_artifact(wait=True)` now waits for slide decks, infographics and videos that are still generating, instead of failing at once. A failed comic generation stops immediately with a clear message.\n- Flashcard sets generated with Google's new card format download as readable text again (JSON and Markdown), including flashcards inside interactive reports, instead of printing the raw data structure.\n- Deleting a studio artifact no longer reports success when the delete failed.\n- The status table styles `queued` artifacts.\n\n### Changed\n\n- `nlm download all` and `download_all_artifacts` include comics, which can be tens of megabytes each.\n- `batch` and `pipeline` refuse comic creation; use `studio_create` with confirmation.\n- The MCP `studio_revise` tool now checks the artifact type and rejects anything other than a slide deck or comic.\n- GitHub Actions now uses `astral-sh/setup-uv` 10.4.2 and `softprops/action-gh-release` 3.0.5. ([#437](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/437), [#438](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/438))\n\n","mentions_count":2}
+{"id":475851547,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4cXOsb","tag_name":"v0.18.0","target_commitish":"main","name":"v0.18.0: Interactive Sites & research fixes","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-09T21:27:30Z","updated_at":"2026-12-09T21:34:20Z","published_at":"2026-12-09T21:32:20Z","assets":[{"id":857356212,"node_id":"RA_kwDOQtfMFM4zGje0","name":"notebooklm-mcp-0.18.0.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2618,"digest":"sha256:a1554744b163fe177ca507f47412bff345de43d9a6197a363564c55b6689f85b","download_count":7,"created_at":"2026-12-09T21:34:20Z","updated_at":"2026-12-09T21:34:20Z"}],"body":"### Added\n\n- Studio **Interactive Sites** (`site`) support: create, monitor, and download standalone single-file HTML web applications generated by Gemini Notebook's Web Craft pipeline (`content_studio_web_craft`). MCP: `studio_create(artifact_type=\"site\", focus_prompt=...)` and `download_artifact(artifact_type=\"site\")`. CLI: `nlm site create`, `nlm create site`, `nlm download site`, and `nlm download all` (HTML sites included). Studio status reports `type: \"site\"`, `queued` status, unescaped HTML titles, and the saved steering prompt (`custom_instructions`). Google rolls Interactive Sites out per account.\n- Bundled **`references/interactive-sites-guide.md`** skill reference for agents building Interactive Sites: guided-by-default workflow (analyze sources, propose tailored concepts, ask clarifying questions before generating), 7-section structured prompt architecture, bold frontend art-direction principles (distilled from Google's Apache-2.0 `gemini-frontend-design` skill), 8 archetype blueprints (including Connections study games with Web Audio SFX and distractor engineering, Kids Learning Adventures, Educraft Study Guides, and Dark Tech Showcases), revision playbook, and post-download QA & privacy checks.\n\n### Fixed\n\n- `nlm research status` and `nlm status research` now enforce a monotonic wall-clock polling deadline (`max_wait`), validate `--poll-interval >= 1` and `--max-wait >= 0` on both command surfaces, exit immediately when status is no longer `in_progress` (such as `no_research` or `completed`), and pass explicit `--task-id` values verbatim without alias resolution. Thanks to **@insane66613** for spotting the CLI polling deadline issue ([#442](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/442)).\n- Deep Research (`start_research(..., mode=\"deep\")`) now returns the provider's polling and import UUID (`result[1]`) as `task_id` (and preserves the report token as `report_id`), restoring `--auto-import` / `auto_import=True` on deep research runs.\n- Research `--cited-only` / `cited_only=True` now recognizes Google's `[cite: ...]` inline citation markers and fails closed with an actionable error when no importable cited sources are found, instead of silently falling back to importing all sources.\n- `NOTEBOOKLM_COOKIES` environment-authenticated clients now support `auto_import=True` using a stable cookie-fingerprint claim partition while keeping cookie-less test stubs fail-closed.\n- Download error logging no longer prints raw HTML previews at `ERROR` level when interactive artifact parsing fails, logging only the byte count.\n- HTML download redirect detection (`_is_html_login_redirect`) no longer misclassifies standalone downloaded HTML sites as Google sign-in pages.\n\n### Changed\n\n- `batch` and `pipeline` refuse `site` creation; use `studio_create` with confirmation.\n","mentions_count":1}
