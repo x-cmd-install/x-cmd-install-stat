@@ -7,7 +7,7 @@ about:
   latestVersion: "v7.0.0"
   latestRelease: "v7.0.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-10T16:54:17Z
+  collectedAt: 2026-12-11T16:41:41Z
 timeline:
   created: 2015-08-02
   lastCommit: 2026-08-25
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-05-04
   lastPrerelease: 
 popularity:
-  star: 12447
+  star: 12448
   watcher: 97
   fork: 300
   release: 55
@@ -31,7 +31,7 @@ language:
 totalBytes: 256639
 recent:
   last30d:
-    since: 2026-11-10
+    since: 2026-11-11
     release: 0
     mergedPR: 0
     openPR: 5
@@ -39,7 +39,7 @@ recent:
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-11
+    since: 2026-10-12
     release: 0
     mergedPR: 0
     openPR: 5
@@ -47,7 +47,7 @@ recent:
     openIssue: 2
     commit: 0
   last90d:
-    since: 2026-09-11
+    since: 2026-09-12
     release: 0
     mergedPR: 0
     openPR: 6
@@ -55,7 +55,7 @@ recent:
     openIssue: 3
     commit: 0
   last180d:
-    since: 2026-06-13
+    since: 2026-06-14
     release: 0
     mergedPR: 11
     openPR: 7
@@ -63,21 +63,21 @@ recent:
     openIssue: 8
     commit: 56
   last360d:
-    since: 2025-12-15
+    since: 2025-12-16
     release: 10
-    mergedPR: 69
+    mergedPR: 68
     openPR: 7
-    closedIssue: 65
+    closedIssue: 64
     openIssue: 15
     commit: 315
   last720d:
-    since: 2024-12-20
+    since: 2024-12-21
     release: 23
     mergedPR: 259
     openPR: 7
     closedIssue: 293
     openIssue: 35
-    commit: 1358
+    commit: 1255
 total:
   release: 55
   mergedPR: 493
@@ -87,7 +87,7 @@ total:
   commit: 2987
 ---
 path: /home/runner/.x-repo/github.com/mas-cli/mas
-collectedAt: 2026-12-10T16:54:19Z
+collectedAt: 2026-12-11T16:41:43Z
 loc:
   Swift:
     code: 4310
@@ -135,23 +135,24 @@ total:
   blanks: 851
   files: 124
 ---
-date: "2026-12-03T21:32:14Z"
+date: "2026-12-10T21:30:22Z"
 repo:
   name: github.com/mas-cli/mas
   commit: 6c5032dc8da74668c407b76d02463eea20b732a5
 scorecard:
   version: v5.5.0
   commit: c395761df6afe1a69e476bc60a013a94bcbc153f
-score: 7.6
+score: 7.4
 checks:
-  - name: Code-Review
-    score: 2
-    reason: Found 1/5 approved changesets -- score normalized to 2
-    details: null
   - name: Maintained
-    score: 6
-    reason: 0 commit(s) and 8 issue activity found in the last 90 days -- score normalized to 6
+    score: 4
+    reason: 0 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 4
     details: null
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yaml:1'
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -161,11 +162,10 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yaml:1'
+  - name: Code-Review
+    score: 2
+    reason: Found 1/5 approved changesets -- score normalized to 2
+    details: null
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -178,16 +178,6 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Pinned-Dependencies
-    score: 10
-    reason: all dependencies are pinned
-    details:
-      - 'Info: Possibly incomplete results: error parsing shell code: a command can only contain words and redirects; encountered (: .github/workflows/codeql.yaml:55'
-      - 'Info: Possibly incomplete results: error parsing shell code: a command can only contain words and redirects; encountered (: .github/workflows/tag-pushed.yaml:66'
-      - 'Info: Possibly incomplete results: error parsing shell code: parameter expansion requires a literal: .github/workflows/tag-pushed.yaml:82'
-      - 'Info: Possibly incomplete results: error parsing shell code: parameter expansion requires a literal: .github/workflows/tag-pushed.yaml:110'
-      - 'Info:   9 out of   9 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   1 out of   1 third-party GitHubAction dependencies pinned'
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
@@ -201,19 +191,23 @@ checks:
       - 'Info: found token with ''none'' permissions: .github/workflows/release-published.yaml:1'
       - 'Info: found token with ''none'' permissions: .github/workflows/scorecard.yaml:1'
       - 'Info: found token with ''none'' permissions: .github/workflows/tag-pushed.yaml:1'
-  - name: License
+  - name: Pinned-Dependencies
     score: 10
-    reason: license file detected
+    reason: all dependencies are pinned
     details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: CII-Best-Practices
-    score: 2
-    reason: 'badge detected: InProgress'
-    details: null
+      - 'Info: Possibly incomplete results: error parsing shell code: a command can only contain words and redirects; encountered (: .github/workflows/codeql.yaml:55'
+      - 'Info: Possibly incomplete results: error parsing shell code: a command can only contain words and redirects; encountered (: .github/workflows/tag-pushed.yaml:66'
+      - 'Info: Possibly incomplete results: error parsing shell code: parameter expansion requires a literal: .github/workflows/tag-pushed.yaml:82'
+      - 'Info: Possibly incomplete results: error parsing shell code: parameter expansion requires a literal: .github/workflows/tag-pushed.yaml:110'
+      - 'Info:   9 out of   9 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   1 out of   1 third-party GitHubAction dependencies pinned'
   - name: Vulnerabilities
     score: 10
     reason: 0 existing vulnerabilities detected
+    details: null
+  - name: CII-Best-Practices
+    score: 2
+    reason: 'badge detected: InProgress'
     details: null
   - name: SAST
     score: 10
@@ -221,6 +215,17 @@ checks:
     details:
       - 'Info: SAST configuration detected: CodeQL'
       - 'Info: all commits (30) are checked with a SAST tool'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -235,11 +240,6 @@ checks:
       - 'Warn: release artifact v6.0.0 does not have provenance: https://api.github.com/repos/mas-cli/mas/releases/294672668'
       - 'Warn: release artifact v5.2.0 does not have provenance: https://api.github.com/repos/mas-cli/mas/releases/287489868'
       - 'Warn: release artifact v5.1.0 does not have provenance: https://api.github.com/repos/mas-cli/mas/releases/281349122'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Branch-Protection
     score: 9
     reason: branch protection is not maximal on development and all release branches

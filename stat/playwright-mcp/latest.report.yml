@@ -2,91 +2,91 @@ about:
   description: "Playwright MCP server"
   license: Apache-2.0
   homepage: https://www.npmjs.com/package/@playwright/mcp
-  head: 954f81a
+  head: a01a6ab
   archived: false
-  latestVersion: "v0.0.86"
-  latestRelease: "v0.0.86"
+  latestVersion: "v0.0.87"
+  latestRelease: "v0.0.87"
   latestPrerelease: ""
-  collectedAt: 2026-12-10T16:18:50Z
+  collectedAt: 2026-12-11T15:43:51Z
 timeline:
   created: 2025-03-21
-  lastCommit: 2026-12-09
-  lastVersion: 2026-11-18
-  lastRelease: 2026-11-18
+  lastCommit: 2026-12-10
+  lastVersion: 2026-12-10
+  lastRelease: 2026-12-10
   lastPrerelease: 
 popularity:
-  star: 40873
-  watcher: 151
-  fork: 3576
-  release: 76
+  star: 40906
+  watcher: 150
+  fork: 3580
+  release: 77
   contributor: 67
-  pullRequest: 901
-  issue: 952
+  pullRequest: 903
+  issue: 953
 language:
-  TypeScript: 24835
+  TypeScript: 24886
   JavaScript: 14320
   Shell: 6050
   Dockerfile: 5016
-totalBytes: 50221
+totalBytes: 50272
 recent:
   last30d:
-    since: 2026-11-10
-    release: 1
-    mergedPR: 22
+    since: 2026-11-11
+    release: 2
+    mergedPR: 21
     openPR: 0
-    closedIssue: 13
+    closedIssue: 14
     openIssue: 1
-    commit: 19
+    commit: 21
   last60d:
-    since: 2026-10-11
-    release: 3
-    mergedPR: 47
+    since: 2026-10-12
+    release: 4
+    mergedPR: 49
     openPR: 0
-    closedIssue: 47
+    closedIssue: 48
     openIssue: 1
-    commit: 47
+    commit: 49
   last90d:
-    since: 2026-09-11
-    release: 6
-    mergedPR: 65
+    since: 2026-09-12
+    release: 7
+    mergedPR: 67
     openPR: 0
-    closedIssue: 70
+    closedIssue: 71
     openIssue: 1
-    commit: 66
+    commit: 68
   last180d:
-    since: 2026-06-13
-    release: 10
-    mergedPR: 90
+    since: 2026-06-14
+    release: 11
+    mergedPR: 92
     openPR: 0
     closedIssue: 97
     openIssue: 1
-    commit: 90
+    commit: 92
   last360d:
-    since: 2025-12-15
-    release: 32
-    mergedPR: 212
+    since: 2025-12-16
+    release: 33
+    mergedPR: 214
     openPR: 0
-    closedIssue: 286
+    closedIssue: 287
     openIssue: 1
-    commit: 223
+    commit: 225
   last720d:
-    since: 2024-12-20
-    release: 76
-    mergedPR: 612
+    since: 2024-12-21
+    release: 77
+    mergedPR: 614
     openPR: 0
-    closedIssue: 951
+    closedIssue: 952
     openIssue: 1
-    commit: 645
+    commit: 647
 total:
-  release: 76
-  mergedPR: 613
+  release: 77
+  mergedPR: 615
   openPR: 0
-  closedIssue: 951
+  closedIssue: 952
   openIssue: 1
-  commit: 645
+  commit: 647
 ---
 path: /home/runner/.x-repo/github.com/microsoft/playwright-mcp
-collectedAt: 2026-12-10T16:18:51Z
+collectedAt: 2026-12-11T15:43:53Z
 loc:
   Json:
     code: 1377
@@ -126,4 +126,4 @@ total:
 ---
 
 ---
-{"id":450385307,"author":{"login":"microsoft-playwright-automation[bot]","id":203992400,"node_id":"BOT_kgDODCitUA","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOMjd8M4a2FWb","tag_name":"v0.0.86","target_commitish":"main","name":"v0.0.86","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-18T18:49:18Z","updated_at":"2026-11-18T18:50:38Z","published_at":"2026-11-18T18:50:38Z","assets":[],"body":"## ✨ Highlights\r\n\r\n- **🗂️ Resume extension tab groups** — the connection page now lets you select a whole tab group or several individual tabs, rather than one tab at a time. When a client disconnects, its group stays open and turns gray; select that group on the next connection to continue with the same tabs. The new **Manage clients** page replaces the status page and lists connected clients and their tabs, with controls to disconnect clients and rotate the token. Each tab has one owner, and dragging it between client groups transfers control. Browser-wide changes such as setting or clearing cookies and granting permissions are now refused, although clients can still read browser-wide data such as cookies. Requires the updated Playwright browser extension. ([microsoft/playwright#44047](https://github.com/microsoft/playwright/pull/44047))\r\n- **🎨 Name and color extension sessions** — distinguish clients working in the same browser with `--session-name <name>` (config `sessionName`, env `PLAYWRIGHT_MCP_SESSION_NAME`) and `--session-color <color>` (config `sessionColor`, env `PLAYWRIGHT_MCP_SESSION_COLOR`) alongside `--extension`. Supported colors are blue, red, yellow, green, pink, purple, cyan and orange. Without overrides, new groups use `Playwright · <client name>` and the first unused color. Requires the updated Playwright browser extension. ([microsoft/playwright#44047](https://github.com/microsoft/playwright/pull/44047))\r\n- **🐧 Install stable Chrome on Linux ARM64** — Playwright's Chrome installer now supports Linux ARM64 instead of rejecting that architecture. Install Chrome with `npx @playwright/mcp@0.0.86 install-browser chrome` to use it with the server. ([microsoft/playwright#44020](https://github.com/microsoft/playwright/pull/44020))\r\n\r\n## 🐛 Fixes\r\n\r\n- `fix(mcp): keep downloads with the same filename` — downloads triggered by browser tools no longer overwrite earlier files with the same suggested name. Collisions receive numeric suffixes, such as `report-1.pdf`, including when the original file already exists. ([microsoft/playwright#44011](https://github.com/microsoft/playwright/pull/44011))\r\n- `fix(mcp): do not wait for busy pages longer than 10s when connecting over CDP` — a tab with an unresponsive renderer no longer blocks `--cdp-endpoint` connections indefinitely; attachment to that page is limited to 10 seconds so responsive tabs remain usable ([microsoft/playwright#44052](https://github.com/microsoft/playwright/issues/44052)). ([microsoft/playwright#44105](https://github.com/microsoft/playwright/pull/44105))\r\n- `fix(locator): select among visible elements in first/last/nth with locateOnlyVisible` — with `browser.contextOptions.locateOnlyVisible: true`, targets and locators in `browser_run_code_unsafe` apply `.first()`, `.last()` and `.nth()` to the visible matches instead of selecting a hidden match and then filtering it out. Explicit visibility filters still take priority. ([microsoft/playwright#44083](https://github.com/microsoft/playwright/pull/44083))\r\n- `fix(mcp): validate run-code input` — `browser_run_code_unsafe` returns an explicit error when neither `code` nor `filename` is supplied ([microsoft/playwright#44080](https://github.com/microsoft/playwright/issues/44080)). ([microsoft/playwright#44087](https://github.com/microsoft/playwright/pull/44087))\r\n- `fix(mcp): do not generate setFiles(undefined) when file chooser is cancelled` — calling `browser_file_upload` without `paths` cancels the chooser without emitting invalid upload code or clearing the previously selected files ([microsoft/playwright#44091](https://github.com/microsoft/playwright/issues/44091)). ([microsoft/playwright#44104](https://github.com/microsoft/playwright/pull/44104))\r\n- `fix(mcp): clarify browser_close closes all tabs` — the `browser_close` description now states that it closes the browser and all open tabs, and its reported code is `await browser.close();` rather than `page.close()`. This corrects the description and output, not the existing browser-wide behavior; use `browser_tabs` with `action: \"close\"` to close one tab ([#1864](https://github.com/microsoft/playwright-mcp/issues/1864)). ([microsoft/playwright#44157](https://github.com/microsoft/playwright/pull/44157))\r\n- `fix(mcp): suggest the matching FFmpeg installer for video recording` — when `browser_start_video` (opt-in via `--caps=devtools`) cannot find FFmpeg, its error retains the expected executable path and points to `npx @playwright/mcp install-browser ffmpeg`. ([microsoft/playwright#44088](https://github.com/microsoft/playwright/pull/44088))\r\n- `fix(chromium): apply timezone to service workers` — Chromium service workers now honor `browser.contextOptions.timezoneId`, keeping their dates and times consistent with the pages controlled by the server. ([microsoft/playwright#44021](https://github.com/microsoft/playwright/pull/44021))\r\n- `fix(docker): refresh the runtime image` — the image now uses Ubuntu Noble with a pinned Node.js 26 runtime, installs `libatomic1` required by Node.js, and upgrades base packages during the build to pick up available security fixes. ([#1852](https://github.com/microsoft/playwright-mcp/pull/1852), [#1857](https://github.com/microsoft/playwright-mcp/pull/1857), [#1866](https://github.com/microsoft/playwright-mcp/pull/1866), [#1867](https://github.com/microsoft/playwright-mcp/pull/1867))\r\n\r\n## 📦 Upgrading\r\n\r\n**Node.js 20 or later is required.** The package now declares the same minimum Node.js version as its Playwright dependencies, rather than advertising Node.js 18 support. ([#1869](https://github.com/microsoft/playwright-mcp/pull/1869))\r\n\r\nConfigs that use `@playwright/mcp@latest` pick this release up on the next client restart. To pin it:\r\n\r\n```bash\r\nnpx @playwright/mcp@0.0.86\r\n```"}
+{"id":477349880,"author":{"login":"microsoft-playwright-automation[bot]","id":203992400,"node_id":"BOT_kgDODCitUA","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOMjd8M4cc8f4","tag_name":"v0.0.87","target_commitish":"main","name":"v0.0.87","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T22:23:19Z","updated_at":"2026-12-10T22:52:22Z","published_at":"2026-12-10T22:52:22Z","assets":[],"body":"## ✨ Highlights\r\n\r\n- **🔎 See what changed after an action** — whole-page snapshots in text replies now have revision names such as `Snapshot r1`. Action responses also report small changes since the previous revision, or `None` when nothing changed, alongside the full snapshot. Explicit `browser_snapshot` calls still return the requested snapshot without the change summary. ([microsoft/playwright#44623](https://github.com/microsoft/playwright/pull/44623))\r\n- **🌐 Mock, block and redirect network requests** — `browser_route` adds `resourceType` filtering, `abort` error codes, `bodyFile` responses read afresh for each request, `allowOrigin` for CORS headers, and `upstream` to fetch from another HTTP(S) URL. `browser_route_list` now reports hit counts and the last routing error. Enable these tools with `--caps=network`. ([microsoft/playwright#44619](https://github.com/microsoft/playwright/pull/44619))\r\n- **♻️ Resume a named extension session automatically** — with `--extension`, a token and an explicit `--session-name`, enable `--resume-session` (config `resumeSession`, env `PLAYWRIGHT_MCP_RESUME_SESSION`) to reconnect to the single free gray tab group with that exact title. If there is no unique match, the session starts with a blank tab. This adds automatic resumption to the manual group selection introduced in v0.0.86; it is off by default. ([microsoft/playwright#44535](https://github.com/microsoft/playwright/pull/44535))\r\n- **🧹 Close extension tabs when a session ends** — `--close-tabs-on-disconnect` (config `closeTabsOnDisconnect`, env `PLAYWRIGHT_MCP_CLOSE_TABS_ON_DISCONNECT`) closes the session's tabs on disconnect, including tabs the user selected for it. It applies only with `--extension` and is off by default; otherwise the tabs remain open. ([microsoft/playwright#44478](https://github.com/microsoft/playwright/pull/44478))\r\n- **🔗 Choose whether to share the browser** — MCP browsers are no longer automatically exposed to the Playwright dashboard or other Playwright clients. Enable `--bind [name]` (config `browser.bind`, env `PLAYWRIGHT_MCP_BIND`) to let the dashboard or `playwright-cli attach` connect. Without an explicit name, the binding uses the MCP client's name. ([microsoft/playwright#44594](https://github.com/microsoft/playwright/pull/44594))\r\n- **🛠️ Inspect service worker activity** — `browser_console_messages` and `browser_network_requests` now include the page's service worker logs and requests. Worker requests are marked `(service worker)` and can be inspected with `browser_network_request`. ([microsoft/playwright#44622](https://github.com/microsoft/playwright/pull/44622))\r\n- **🎬 Record Chromium video as AV1 MP4** — `browser_start_video`, enabled with `--caps=devtools`, now defaults to `.mp4` in Chromium. Pass a `.webm` filename to use VP9 instead. Firefox, WebKit and extension sessions keep the WebM default; MP4 recording is not supported there. ([microsoft/playwright#44496](https://github.com/microsoft/playwright/pull/44496))\r\n- **🪟 Attach by browser or profile URL** — `--cdp-endpoint` (config `browser.cdpEndpoint`, env `PLAYWRIGHT_MCP_CDP_ENDPOINT`) accepts `remote-debugging://chrome` to discover a running browser's debugging endpoint, or `extension://chrome/Default` to select a profile through the Playwright Extension. An `extension://` URL enables extension mode automatically. ([microsoft/playwright#44247](https://github.com/microsoft/playwright/pull/44247))\r\n- **🌙 Open extension tabs without taking focus** — code run through `browser_run_code_unsafe` can use `page.context().newPage({ background: true })` to open a background tab, including in extension sessions. The default remains to select the new tab. ([microsoft/playwright#44146](https://github.com/microsoft/playwright/pull/44146), [microsoft/playwright#44270](https://github.com/microsoft/playwright/pull/44270))\r\n- **🖼️ Capture transparent screenshots** — `browser_take_screenshot` accepts `omitBackground: true` to hide the default white background for PNG and WebP output. It does not remove CSS backgrounds, does not apply to JPEG, and is not supported in Firefox. ([microsoft/playwright#44620](https://github.com/microsoft/playwright/pull/44620))\r\n- **📝 Choose evaluation output formatting** ([microsoft/playwright#44295](https://github.com/microsoft/playwright/issues/44295)) — `browser_evaluate` accepts `format: \"string\"` for plain text without JSON quotes or escaping, and `format: \"json\"` for explicit JSON serialization. This applies to both inline results and files named with `filename`; the default still uses JSON for JSON-compatible values and JavaScript inspection otherwise. ([microsoft/playwright#44318](https://github.com/microsoft/playwright/pull/44318))\r\n- **📋 Identify required form fields** ([microsoft/playwright#44204](https://github.com/microsoft/playwright/issues/44204)) — snapshots now include `[required]` for supported roles, reflecting native `required` and `aria-required` state. ([microsoft/playwright#44210](https://github.com/microsoft/playwright/pull/44210))\r\n- **📎 Read shorter snapshot links** ([microsoft/playwright#44563](https://github.com/microsoft/playwright/issues/44563)) — AI snapshots shorten link URLs relative to the document base when that preserves their target, retaining absolute URLs when necessary. Embedded frame snapshots include `/baseURI` so their relative links can be resolved correctly. ([microsoft/playwright#44564](https://github.com/microsoft/playwright/pull/44564))\r\n\r\n## 🐛 Fixes\r\n\r\n- `fix(mcp): navigate when a dialog or a file chooser is open` — `browser_navigate` can leave a page with an open dialog or file chooser, and navigation clears stale modal state ([microsoft/playwright#44653](https://github.com/microsoft/playwright/issues/44653)). ([microsoft/playwright#44655](https://github.com/microsoft/playwright/pull/44655))\r\n- `fix(mcp): report dialogs opened by any tab tool` — tools such as `browser_select_option`, `browser_drag`, `browser_fill_form` and `browser_type` return control when their action opens a dialog instead of waiting for the action to time out ([microsoft/playwright#44585](https://github.com/microsoft/playwright/issues/44585)). ([microsoft/playwright#44593](https://github.com/microsoft/playwright/pull/44593))\r\n- `fix(mcp): handle a dialog and a file chooser that are open together` — `browser_handle_dialog` can dismiss the dialog first, after which `browser_file_upload` can handle the remaining chooser. ([microsoft/playwright#44595](https://github.com/microsoft/playwright/pull/44595))\r\n- `fix(mcp): do not block response-body on an open event stream` — `browser_network_request` returns an explicit error for `part: \"response-body\"` while a `text/event-stream` response remains open, rather than hanging, and no longer suggests reading that body until the stream ends ([microsoft/playwright#44636](https://github.com/microsoft/playwright/issues/44636)). ([microsoft/playwright#44644](https://github.com/microsoft/playwright/pull/44644))\r\n- `fix(mcp): tell the client that its current tab closed` — the next tool response identifies a current tab closed by the page, the user or debugger detachment, so a client does not silently continue in a different tab. Extension responses also include troubleshooting advice for debugger detachment. ([microsoft/playwright#44568](https://github.com/microsoft/playwright/pull/44568))\r\n- `fix(mcp): initialize tabs for fresh HTTP sessions` — a newly connected HTTP client can immediately select existing tabs in a shared browser context with `browser_tabs` ([microsoft/playwright#44279](https://github.com/microsoft/playwright/issues/44279)). ([microsoft/playwright#44332](https://github.com/microsoft/playwright/pull/44332))\r\n- `fix(mcp): fall back for filenames in unsuitable workspaces` — tools saving files with relative names now use the output-directory fallback when the workspace is a system directory or is not writable, including Windows ACL restrictions. Explicit absolute paths and input-file resolution are unchanged ([microsoft/playwright#44138](https://github.com/microsoft/playwright/issues/44138)). ([microsoft/playwright#44155](https://github.com/microsoft/playwright/pull/44155))\r\n- `fix(mcp): ignore default output artifacts in git` — the default `.playwright-mcp` output directory now gets its own `.gitignore`, keeping automatically saved screenshots, snapshots and other artifacts out of untracked-file listings. Custom output directories are unchanged ([microsoft/playwright#44289](https://github.com/microsoft/playwright/issues/44289)). ([microsoft/playwright#44316](https://github.com/microsoft/playwright/pull/44316))\r\n- `fix(mcp): don't echo run-code file contents` — `browser_run_code_unsafe` with `filename` reports the file being run instead of repeating its entire source in the generated-code section. ([microsoft/playwright#44296](https://github.com/microsoft/playwright/pull/44296))\r\n- `fix(mcp): coerce INI URL redaction parameters to an array` — `redactUrlParams` in an INI configuration is parsed as a list, including a single parameter name, rather than causing startup to fail ([microsoft/playwright#44173](https://github.com/microsoft/playwright/issues/44173)). ([microsoft/playwright#44182](https://github.com/microsoft/playwright/pull/44182))\r\n- `fix(extension): fail the client when the user closes the connect page` — pending extension connections fail when the approval tab is closed instead of continuing to wait. Unapproved connections now also have a timeout; the final default is 30 seconds, configurable with `--cdp-timeout`. ([microsoft/playwright#44406](https://github.com/microsoft/playwright/pull/44406), [microsoft/playwright#44540](https://github.com/microsoft/playwright/pull/44540))\r\n- `fix(extension): create client tab groups in the first tab window` — the extension creates a new client group in the selected tab's window rather than moving that tab to another window. ([microsoft/playwright#44330](https://github.com/microsoft/playwright/pull/44330))\r\n- `fix(extension): give the blank tab to the client after navigation to about:blank` — a new blank-tab session waits for navigation to finish before handing the tab to the client, avoiding snapshots of the connection page. ([microsoft/playwright#44560](https://github.com/microsoft/playwright/pull/44560))\r\n- `fix(dashboard): type characters produced with AltGr` — interactive dashboard input correctly types characters such as `@` produced with AltGr on Windows, without changing Control+Alt shortcuts ([microsoft/playwright#44547](https://github.com/microsoft/playwright/issues/44547)). Held keys are also released when interaction ends or the dashboard disconnects, avoiding stuck modifiers. ([microsoft/playwright#44548](https://github.com/microsoft/playwright/pull/44548), [microsoft/playwright#44555](https://github.com/microsoft/playwright/pull/44555))\r\n- `fix(aria): snapshot standalone SVG documents` — `browser_snapshot` and snapshots returned after navigation no longer wait for a nonexistent HTML body on a standalone SVG page or frame ([microsoft/playwright#44124](https://github.com/microsoft/playwright/issues/44124)). ([microsoft/playwright#44147](https://github.com/microsoft/playwright/pull/44147))\r\n- `fix(aria): use label attribute for option and optgroup names` — snapshots and role-based targets use the displayed `label` of `<option>` and `<optgroup>` elements instead of their hidden text content. ([microsoft/playwright#44538](https://github.com/microsoft/playwright/pull/44538))\r\n\r\n## 📦 Upgrading\r\n\r\n**Extension users: update the Playwright Extension to 0.7.0.** This release uses the new CDP-based extension protocol; older extensions that do not support it must be updated. ([microsoft/playwright#44270](https://github.com/microsoft/playwright/pull/44270), [microsoft/playwright#44614](https://github.com/microsoft/playwright/pull/44614))\r\n\r\n**Dashboard users: add `--bind`** to keep MCP browsers discoverable by the dashboard and other Playwright clients. Browser sharing is now opt-in. ([microsoft/playwright#44594](https://github.com/microsoft/playwright/pull/44594))\r\n\r\nFor Docker builds from source, pass `--build-arg NODE_VERSION=\"$(cat NODE_VERSION)\"` to `docker build`, or use `utils/docker/build.sh`. The version is now read from `NODE_VERSION` rather than defaulted in the Dockerfile; the unused `npm run docker-build` script was removed. ([#1895](https://github.com/microsoft/playwright-mcp/pull/1895))\r\n\r\nConfigs that use `@playwright/mcp@latest` pick this release up on the next client restart. To pin it:\r\n\r\n```bash\r\nnpx @playwright/mcp@0.0.87\r\n```"}
