@@ -2,94 +2,94 @@ about:
   description: "A pure Unix shell script ACME client for SSL / TLS certificate automation"
   license: GPL-3.0
   homepage: https://acme.sh
-  head: b97f768
+  head: b7fc1d7
   archived: false
   latestVersion: "3.1.8"
   latestRelease: "3.1.8"
   latestPrerelease: ""
-  collectedAt: 2026-12-11T16:23:30Z
+  collectedAt: 2026-12-12T15:51:00Z
 timeline:
   created: 2015-12-26
-  lastCommit: 2026-12-10
+  lastCommit: 2026-12-12
   lastVersion: 2026-12-10
   lastRelease: 2026-12-10
   lastPrerelease: 
 popularity:
-  star: 48041
+  star: 48046
   watcher: 469
-  fork: 5721
+  fork: 5724
   release: 52
   contributor: 703
-  pullRequest: 2645
-  issue: 3863
+  pullRequest: 2648
+  issue: 3865
 language:
-  Shell: 2228799
+  Shell: 2238048
   Dockerfile: 2548
-totalBytes: 2231347
+totalBytes: 2240596
 recent:
   last30d:
-    since: 2026-11-11
+    since: 2026-11-12
     release: 2
-    mergedPR: 21
-    openPR: 7
-    closedIssue: 45
-    openIssue: 4
-    commit: 54
+    mergedPR: 22
+    openPR: 6
+    closedIssue: 42
+    openIssue: 3
+    commit: 62
   last60d:
-    since: 2026-10-12
+    since: 2026-10-13
     release: 2
-    mergedPR: 47
-    openPR: 10
-    closedIssue: 86
-    openIssue: 6
-    commit: 84
+    mergedPR: 48
+    openPR: 11
+    closedIssue: 84
+    openIssue: 5
+    commit: 92
   last90d:
-    since: 2026-09-12
+    since: 2026-09-13
     release: 4
-    mergedPR: 64
-    openPR: 17
-    closedIssue: 124
-    openIssue: 8
-    commit: 114
+    mergedPR: 66
+    openPR: 18
+    closedIssue: 126
+    openIssue: 7
+    commit: 122
   last180d:
-    since: 2026-06-14
+    since: 2026-06-15
     release: 5
-    mergedPR: 130
+    mergedPR: 132
     openPR: 27
-    closedIssue: 239
-    openIssue: 13
-    commit: 340
+    closedIssue: 241
+    openIssue: 12
+    commit: 348
   last360d:
-    since: 2025-12-16
+    since: 2025-12-17
     release: 6
-    mergedPR: 216
-    openPR: 41
-    closedIssue: 403
-    openIssue: 22
-    commit: 534
+    mergedPR: 218
+    openPR: 42
+    closedIssue: 405
+    openIssue: 21
+    commit: 542
   last720d:
-    since: 2024-12-21
+    since: 2024-12-22
     release: 8
-    mergedPR: 340
-    openPR: 50
-    closedIssue: 680
-    openIssue: 33
-    commit: 1165
+    mergedPR: 342
+    openPR: 51
+    closedIssue: 683
+    openIssue: 32
+    commit: 1174
 total:
   release: 52
-  mergedPR: 1715
-  openPR: 61
-  closedIssue: 3818
-  openIssue: 45
-  commit: 7004
+  mergedPR: 1717
+  openPR: 62
+  closedIssue: 3821
+  openIssue: 44
+  commit: 7013
 ---
 path: /home/runner/.x-repo/github.com/acmesh-official/acme.sh
-collectedAt: 2026-12-11T16:23:33Z
+collectedAt: 2026-12-12T15:51:03Z
 loc:
   Sh:
-    code: 54463
-    comments: 7610
-    blanks: 9728
+    code: 54690
+    comments: 7623
+    blanks: 9732
     files: 309
   Dockerfile:
     code: 83
@@ -98,13 +98,13 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1032
-    blanks: 361
+    comments: 1049
+    blanks: 371
     files: 5
 total:
-  code: 54576
-  comments: 8643
-  blanks: 10104
+  code: 54808
+  comments: 8673
+  blanks: 10118
   files: 315
 ---
 date: "2026-11-30"
@@ -330,4 +330,4 @@ checks:
       - 'Info:   0 out of   1 containerImage dependencies pinned'
       - 'Info:   0 out of   1 downloadThenRun dependencies pinned'
 ---
-{"id":476084796,"author":{"login":"neilpang","id":8305679,"node_id":"MDQ6VXNlcjgzMDU2Nzk=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAuW9Zs4cYHo8","tag_name":"3.1.8","target_commitish":"master","name":"3.1.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T02:22:58Z","updated_at":"2026-12-10T02:23:13Z","published_at":"2026-12-10T02:23:13Z","assets":[],"body":"1. The default domain and account key length is now `ec-384`, as Let's Encrypt recommends ([#7469](https://github.com/acmesh-official/acme.sh/pull/7469), [#7473](https://github.com/acmesh-official/acme.sh/pull/7473)).\n   New `ec-256` keys are refused unless `--force` is given. A renewal moves an `ec-256` cert to a new `ec-384` key by itself; a cert issued with `--keylength ec-256 --force` keeps `ec-256`. Certs from your own CSR and existing account keys are not changed.\n   See: https://github.com/acmesh-official/acme.sh/wiki/Change-the-key-length-or-other-settings\n2. Security hardening: only complete certificate blocks of the CA response are stored; the haproxy, lighttpd and openmediavault deploy hooks no longer pass certificate data through `eval`, and openmediavault no longer logs the private key.\n3. `--deactivate` now really deactivates the pending authorizations.\n4. `--to-pkcs12` and `--to-pkcs8` now return an error when openssl fails.\n5. Standalone mode: a server that ignores SIGTERM is now killed.\n6. Windows: the bash path in the scheduled task is quoted ([#7424](https://github.com/acmesh-official/acme.sh/pull/7424)).\n7. New DNS APIs: Alibaba Cloud ESA ([#7358](https://github.com/acmesh-official/acme.sh/pull/7358)), MatchDNS ([#7376](https://github.com/acmesh-official/acme.sh/pull/7376)), N24DNS ([#7433](https://github.com/acmesh-official/acme.sh/pull/7433)), acme-dns with one account per domain `dns_acmedns_multi` ([#7445](https://github.com/acmesh-official/acme.sh/pull/7445)), NodeRings ([#7450](https://github.com/acmesh-official/acme.sh/pull/7450)).\n8. DNS API updates: DreamHost API v1 ([#7459](https://github.com/acmesh-official/acme.sh/pull/7459)), acme-dns JSON storage ([#6622](https://github.com/acmesh-official/acme.sh/pull/6622)), nsupdate `NSUPDATE_FOLLOW_CNAME` ([#7390](https://github.com/acmesh-official/acme.sh/pull/7390)), OVH ([#7396](https://github.com/acmesh-official/acme.sh/pull/7396)), easyDNS ([#7468](https://github.com/acmesh-official/acme.sh/pull/7468)), Azure ([#7454](https://github.com/acmesh-official/acme.sh/pull/7454)), WebSupport ([#7483](https://github.com/acmesh-official/acme.sh/pull/7483)), AlwaysData on busybox/Docker ([#7449](https://github.com/acmesh-official/acme.sh/issues/7449)).\n9. Deploy hooks: TrueNAS (`truenas_ws`, [#7455](https://github.com/acmesh-official/acme.sh/pull/7455)), Peplink newer firmware ([#7466](https://github.com/acmesh-official/acme.sh/pull/7466)).\n10. A lot of bug fixes.\n","reactions":{"total_count":15,"+1":10,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":0,"rocket":2,"eyes":0}}
+{"id":476084796,"author":{"login":"neilpang","id":8305679,"node_id":"MDQ6VXNlcjgzMDU2Nzk=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAuW9Zs4cYHo8","tag_name":"3.1.8","target_commitish":"master","name":"3.1.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T02:22:58Z","updated_at":"2026-12-10T02:23:13Z","published_at":"2026-12-10T02:23:13Z","assets":[],"body":"1. The default domain and account key length is now `ec-384`, as Let's Encrypt recommends ([#7469](https://github.com/acmesh-official/acme.sh/pull/7469), [#7473](https://github.com/acmesh-official/acme.sh/pull/7473)).\n   New `ec-256` keys are refused unless `--force` is given. A renewal moves an `ec-256` cert to a new `ec-384` key by itself; a cert issued with `--keylength ec-256 --force` keeps `ec-256`. Certs from your own CSR and existing account keys are not changed.\n   See: https://github.com/acmesh-official/acme.sh/wiki/Change-the-key-length-or-other-settings\n2. Security hardening: only complete certificate blocks of the CA response are stored; the haproxy, lighttpd and openmediavault deploy hooks no longer pass certificate data through `eval`, and openmediavault no longer logs the private key.\n3. `--deactivate` now really deactivates the pending authorizations.\n4. `--to-pkcs12` and `--to-pkcs8` now return an error when openssl fails.\n5. Standalone mode: a server that ignores SIGTERM is now killed.\n6. Windows: the bash path in the scheduled task is quoted ([#7424](https://github.com/acmesh-official/acme.sh/pull/7424)).\n7. New DNS APIs: Alibaba Cloud ESA ([#7358](https://github.com/acmesh-official/acme.sh/pull/7358)), MatchDNS ([#7376](https://github.com/acmesh-official/acme.sh/pull/7376)), N24DNS ([#7433](https://github.com/acmesh-official/acme.sh/pull/7433)), acme-dns with one account per domain `dns_acmedns_multi` ([#7445](https://github.com/acmesh-official/acme.sh/pull/7445)), NodeRings ([#7450](https://github.com/acmesh-official/acme.sh/pull/7450)).\n8. DNS API updates: DreamHost API v1 ([#7459](https://github.com/acmesh-official/acme.sh/pull/7459)), acme-dns JSON storage ([#6622](https://github.com/acmesh-official/acme.sh/pull/6622)), nsupdate `NSUPDATE_FOLLOW_CNAME` ([#7390](https://github.com/acmesh-official/acme.sh/pull/7390)), OVH ([#7396](https://github.com/acmesh-official/acme.sh/pull/7396)), easyDNS ([#7468](https://github.com/acmesh-official/acme.sh/pull/7468)), Azure ([#7454](https://github.com/acmesh-official/acme.sh/pull/7454)), WebSupport ([#7483](https://github.com/acmesh-official/acme.sh/pull/7483)), AlwaysData on busybox/Docker ([#7449](https://github.com/acmesh-official/acme.sh/issues/7449)).\n9. Deploy hooks: TrueNAS (`truenas_ws`, [#7455](https://github.com/acmesh-official/acme.sh/pull/7455)), Peplink newer firmware ([#7466](https://github.com/acmesh-official/acme.sh/pull/7466)).\n10. A lot of bug fixes.\n","reactions":{"total_count":16,"+1":11,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":0,"rocket":2,"eyes":0}}

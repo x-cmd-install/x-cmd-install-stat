@@ -7,7 +7,7 @@ about:
   latestVersion: "2.19.0"
   latestRelease: "2.19.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-11T16:08:04Z
+  collectedAt: 2026-12-12T15:12:52Z
 timeline:
   created: 2016-02-09
   lastCommit: 2026-12-05
@@ -35,15 +35,15 @@ language:
 totalBytes: 1611854
 recent:
   last30d:
-    since: 2026-11-11
+    since: 2026-11-12
     release: 1
-    mergedPR: 14
-    openPR: 13
+    mergedPR: 13
+    openPR: 12
     closedIssue: 0
     openIssue: 1
     commit: 26
   last60d:
-    since: 2026-10-12
+    since: 2026-10-13
     release: 1
     mergedPR: 27
     openPR: 19
@@ -51,15 +51,15 @@ recent:
     openIssue: 1
     commit: 37
   last90d:
-    since: 2026-09-12
+    since: 2026-09-13
     release: 1
     mergedPR: 34
-    openPR: 23
+    openPR: 22
     closedIssue: 1
     openIssue: 2
     commit: 46
   last180d:
-    since: 2026-06-14
+    since: 2026-06-15
     release: 2
     mergedPR: 112
     openPR: 23
@@ -67,7 +67,7 @@ recent:
     openIssue: 7
     commit: 163
   last360d:
-    since: 2025-12-16
+    since: 2025-12-17
     release: 2
     mergedPR: 202
     openPR: 28
@@ -75,7 +75,7 @@ recent:
     openIssue: 12
     commit: 311
   last720d:
-    since: 2024-12-21
+    since: 2024-12-22
     release: 4
     mergedPR: 364
     openPR: 35
@@ -91,7 +91,7 @@ total:
   commit: 7582
 ---
 path: /home/runner/.x-repo/github.com/scop/bash-completion
-collectedAt: 2026-12-11T16:08:08Z
+collectedAt: 2026-12-12T15:12:56Z
 loc:
   Bash:
     code: 25901
@@ -209,7 +209,7 @@ total:
   blanks: 7109
   files: 1414
 ---
-date: "2026-12-05T20:35:15Z"
+date: "2026-12-12T04:47:03Z"
 repo:
   name: github.com/scop/bash-completion
   commit: 11a2d8beb411b65f2137b5ee204ede8a756292c7
@@ -218,6 +218,11 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 7.4
 checks:
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: RenovateBot: .github/renovate.json:1'
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10
@@ -226,11 +231,6 @@ checks:
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: RenovateBot: .github/renovate.json:1'
   - name: Code-Review
     score: 7
     reason: Found 12/16 approved changesets -- score normalized to 7
@@ -261,31 +261,25 @@ checks:
     reason: 1 existing vulnerabilities detected
     details:
       - 'Warn: Project is vulnerable to: https://osv.dev/PYSEC-2026-1845'
-  - name: SAST
-    score: 5
-    reason: SAST tool is not run on all commits -- score normalized to 5
-    details:
-      - 'Warn: 17 commits out of 30 are checked with a SAST tool'
-  - name: Signed-Releases
-    score: 10
-    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
-    details:
-      - 'Info: immutable release: 2.18.0: https://api.github.com/repos/scop/bash-completion/releases/349117656'
-      - 'Info: immutable release: 2.17.0: https://api.github.com/repos/scop/bash-completion/releases/258816725'
-      - 'Info: immutable release: 2.16.0: https://api.github.com/repos/scop/bash-completion/releases/192296285'
-      - 'Info: immutable release: 2.15.0: https://api.github.com/repos/scop/bash-completion/releases/187181220'
-      - 'Info: immutable release: 2.14.0: https://api.github.com/repos/scop/bash-completion/releases/154902226'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/update-docker-images.yml:21'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: COPYING:0'
       - 'Info: FSF or OSI recognized license: GNU General Public License v2.0: COPYING:0'
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/update-docker-images.yml:21'
   - name: Pinned-Dependencies
     score: 4
     reason: dependency not pinned by hash detected -- score normalized to 4
@@ -294,21 +288,25 @@ checks:
       - 'Warn: containerImage not pinned by hash: test/docker/alpine/Dockerfile:1: pin your Docker image by updating alpine to alpine@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc'
       - 'Warn: containerImage not pinned by hash: test/docker/centos7/Dockerfile:1: pin your Docker image by updating centos:7 to centos:7@sha256:be65f488b7764ad3638f236b7b515b3678369a5124c47b8d32916d6487418ea4'
       - 'Warn: containerImage not pinned by hash: test/docker/debian10/Dockerfile:1: pin your Docker image by updating debian:10 to debian:10@sha256:58ce6f1271ae1c8a2006ff7d3e54e9874d839f573d8009c20154ad0f2fb0a225'
-      - 'Warn: containerImage not pinned by hash: test/docker/fedoradev/Dockerfile:1: pin your Docker image by updating registry.fedoraproject.org/fedora:rawhide to registry.fedoraproject.org/fedora:rawhide@sha256:950a7810b2867da41dec294aa7b48705adcfe8852212054070abb964f083ecc8'
+      - 'Warn: containerImage not pinned by hash: test/docker/fedoradev/Dockerfile:1: pin your Docker image by updating registry.fedoraproject.org/fedora:rawhide to registry.fedoraproject.org/fedora:rawhide@sha256:87603fbfc856974d9ba5a6670e9eb9232c8f6b92513f2fd8b2b74acf937f4d8a'
       - 'Warn: containerImage not pinned by hash: test/docker/ubuntu14/Dockerfile:1: pin your Docker image by updating ubuntu:14.04 to ubuntu:14.04@sha256:64483f3496c1373bfd55348e88694d1c4d0c9b660dee6bfef5e12f43b9933b30'
       - 'Warn: pipCommand not pinned by hash: test/docker/centos7/Dockerfile:28-29'
       - 'Warn: npmCommand not pinned by hash: test/docker/debian10/install-packages.sh:22'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/ci.yaml:37'
       - 'Info:  12 out of  12 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   5 out of   5 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   6 containerImage dependencies pinned'
       - 'Info:   0 out of   2 pipCommand dependencies pinned'
       - 'Info:   0 out of   1 npmCommand dependencies pinned'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
+      - 'Info:   0 out of   6 containerImage dependencies pinned'
+  - name: Signed-Releases
+    score: 10
+    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
     details:
-      - 'Warn: no fuzzer integrations found'
+      - 'Info: immutable release: 2.19.0: https://api.github.com/repos/scop/bash-completion/releases/470638995'
+      - 'Info: immutable release: 2.18.0: https://api.github.com/repos/scop/bash-completion/releases/349117656'
+      - 'Info: immutable release: 2.17.0: https://api.github.com/repos/scop/bash-completion/releases/258816725'
+      - 'Info: immutable release: 2.16.0: https://api.github.com/repos/scop/bash-completion/releases/192296285'
+      - 'Info: immutable release: 2.15.0: https://api.github.com/repos/scop/bash-completion/releases/187181220'
   - name: Branch-Protection
     score: 3
     reason: branch protection is not maximal on development and all release branches
@@ -319,14 +317,16 @@ checks:
       - 'Warn: could not determine whether codeowners review is allowed'
       - 'Warn: no status checks found to merge onto branch ''main'''
       - 'Warn: PRs are not required to make changes on branch ''main''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
-  - name: Security-Policy
-    score: 0
-    reason: security policy file not detected
+  - name: SAST
+    score: 5
+    reason: SAST tool is not run on all commits -- score normalized to 5
     details:
-      - 'Warn: no security policy file detected'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
+      - 'Warn: 17 commits out of 30 are checked with a SAST tool'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: CI-Tests
     score: 9
     reason: 23 out of 25 merged PRs checked by a CI test -- score normalized to 9

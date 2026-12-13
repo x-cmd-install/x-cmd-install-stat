@@ -7,7 +7,7 @@ about:
   latestVersion: "maven-3.10.3"
   latestRelease: "maven-3.10.3"
   latestPrerelease: "maven-4.0.0-rc-7"
-  collectedAt: 2026-12-11T14:53:08Z
+  collectedAt: 2026-12-12T16:03:14Z
 timeline:
   created: 2009-05-21
   lastCommit: 2026-12-11
@@ -16,12 +16,12 @@ timeline:
   lastPrerelease: 2026-09-24
 popularity:
   star: 5395
-  watcher: 232
-  fork: 3083
+  watcher: 228
+  fork: 3069
   release: 39
   contributor: 280
-  pullRequest: 5388
-  issue: 8859
+  pullRequest: 5395
+  issue: 8861
 language:
   Java: 17982280
   Shell: 75157
@@ -33,63 +33,63 @@ language:
 totalBytes: 18103938
 recent:
   last30d:
-    since: 2026-11-11
+    since: 2026-11-12
     release: 3
-    mergedPR: 231
-    openPR: 50
-    closedIssue: 24
-    openIssue: 21
+    mergedPR: 221
+    openPR: 54
+    closedIssue: 25
+    openIssue: 22
     commit: 109
   last60d:
-    since: 2026-10-12
+    since: 2026-10-13
     release: 3
-    mergedPR: 570
-    openPR: 59
-    closedIssue: 75
-    openIssue: 61
+    mergedPR: 545
+    openPR: 63
+    closedIssue: 71
+    openIssue: 53
     commit: 327
   last90d:
-    since: 2026-09-12
+    since: 2026-09-13
     release: 5
-    mergedPR: 820
-    openPR: 64
+    mergedPR: 818
+    openPR: 68
     closedIssue: 120
-    openIssue: 67
+    openIssue: 68
     commit: 460
   last180d:
-    since: 2026-06-14
+    since: 2026-06-15
     release: 7
-    mergedPR: 1425
-    openPR: 76
-    closedIssue: 242
-    openIssue: 73
+    mergedPR: 1424
+    openPR: 80
+    closedIssue: 243
+    openIssue: 74
     commit: 870
   last360d:
-    since: 2025-12-16
-    release: 12
-    mergedPR: 1876
-    openPR: 85
-    closedIssue: 323
-    openIssue: 77
+    since: 2025-12-17
+    release: 11
+    mergedPR: 1874
+    openPR: 89
+    closedIssue: 322
+    openIssue: 78
     commit: 1094
   last720d:
-    since: 2024-12-21
+    since: 2024-12-22
     release: 17
-    mergedPR: 2741
-    openPR: 95
-    closedIssue: 1116
-    openIssue: 129
+    mergedPR: 2742
+    openPR: 99
+    closedIssue: 1111
+    openIssue: 130
     commit: 1521
 total:
   release: 39
-  mergedPR: 3895
-  openPR: 111
-  closedIssue: 8279
-  openIssue: 580
+  mergedPR: 3897
+  openPR: 115
+  closedIssue: 8280
+  openIssue: 581
   commit: 16821
 ---
 path: /home/runner/.x-repo/github.com/apache/maven
-collectedAt: 2026-12-11T14:53:33Z
+collectedAt: 2026-12-12T16:03:26Z
 loc:
   Java:
     code: 273340
@@ -266,4 +266,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":446244335,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAMmk84amSXv","tag_name":"maven-3.10.3","target_commitish":"maven-3.10.x","name":"3.10.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-07T14:06:55Z","updated_at":"2026-12-11T10:25:50Z","published_at":"2026-12-10T15:09:31Z","assets":[],"body":"Maven 3.10.3 is a maintenance release of the 3.10 line. It makes dependency management from a BOM in the same reactor consistent, turns two silent failures into warnings, and updates Maven Resolver to 2.0.27.\r\n\r\n[Download](https://maven.apache.org/download.cgi) · [Release notes on the Maven site](https://maven.apache.org/docs/3.10.3/release-notes.html) · [Full changelog](https://github.com/apache/maven/compare/maven-3.10.2...maven-3.10.3)\r\n\r\n## ✨ Highlights\r\n\r\n- **BOMs from the same reactor (#14124).** One code path treated a BOM that is part of the reactor as an external one, so the dependency management a module received could differ from what the BOM's effective POM shows. Both now agree.\r\n- **Password encryption explains itself (#14095).** `mvn --encrypt-password` no longer prints a bare exception when `settings-security.xml` is missing or its `<master>` value is unusable; the message names the file and the way out. A build also warns when an encrypted server or proxy password cannot be decrypted.\r\n- **Sisu annotations in plugins (#14190).** Maven exports the `org.eclipse.sisu` package to plugins, so `@Priority`, `@Description`, `@Typed` and `@EagerSingleton` on plugin components take effect. Its sub-packages stay hidden.\r\n- **No `jcl-over-slf4j` for `maven-core` consumers (#14110).** Maven Core and the CLI use Commons Logging 1.4.0, which logs through Maven's SLF4J logger. Applications that embed `maven-core` no longer inherit the bridge.\r\n- **Transitive dependencies after a version conflict (#14155).** Maven 3.10.2 could select a dependency version after a conflict and omit that version's transitive dependencies, which showed as a `ClassNotFoundException` in tests. The update to [Maven Resolver 2.0.27](https://github.com/apache/maven-resolver/releases/tag/maven-resolver-2.0.27) fixes it.\r\n\r\n## ⚠️ Upgrade notes\r\n\r\n- **New warning for a non-POM file on a `pom` project (#14092).** A build such as `mvn jar:jar deploy:deploy` on a `pom`-packaged project can publish the JAR in place of the POM. Maven now warns once and names the mojo that set the file. The fix itself is in the plugins: apache/maven-install-plugin#457 and apache/maven-deploy-plugin#753.\r\n- **New warning for a password left encrypted (#14095).** Before, the encrypted value was sent to the server as written and the failure showed only with `-X`. A build with core extensions prints the warning twice.\r\n- **Maven 2 leftovers removed from `maven-compat` (#14237).** With `ModelValidator` gone, `install:install-file` needs `maven-install-plugin` 3.x and `gpg:sign-and-deploy-file` needs `maven-gpg-plugin` 3.x. The default lifecycle bindings already use `maven-install-plugin` 3.x.\r\n\r\n## 🚨 Removed\r\n\r\n- Remove Maven 2 leftovers from maven-compat that nothing uses (#14237) @slachiewicz\r\n\r\n## 🚀 New features and improvements\r\n\r\n- Export org.eclipse.sisu package to plugins (#14190) @slawekjaranowski\r\n- Explain an unusable master password and warn about passwords left encrypted (#14095) @slachiewicz\r\n\r\n## 🐛 Bug Fixes\r\n\r\n- Stop omitting the transitive dependencies of a version selected after a conflict (fixes #14155, through the Resolver 2.0.27 update in [af114cd02](https://github.com/apache/maven/commit/af114cd020a553969b6f67d016b0af86f1e5c46f)) @cstamas\r\n- Warn when a mojo sets a non-POM file on a pom project's main artifact (#14092, part of #10481) @slachiewicz\r\n- fix: resolve the conflict how models are being built (#14124) @cstamas\r\n- [#14019] Use Commons Logging in Maven Core and the CLI (#14110) @ksrathod\r\n- Disable RAT SCM ignore file parsing to avoid traversal hang (#14107) @gnodet\r\n\r\n## 📝 Documentation updates\r\n\r\n- Document MessageBuilder.style and resetStyle as Maven 4 does (#14088) @slachiewicz\r\n\r\n## 👻 Maintenance\r\n\r\n- ci: skip checkstyle on non-Linux build and integration-test jobs (#14209) @gnodet\r\n\r\n## 🔧 Build\r\n\r\n- Exclude Git worktree pointer from RAT checks (#14202) @gnodet\r\n\r\n## 📦 Dependency updates\r\n\r\n- Maven Resolver from 2.0.26 to 2.0.27, plexus-utils from 3.6.4 to 3.7.0, plexus-classworlds from 2.12.1 to 2.12.2 and plexus-interpolation from 1.30.0 to 1.30.1 ([af114cd02](https://github.com/apache/maven/commit/af114cd020a553969b6f67d016b0af86f1e5c46f)) @cstamas\r\n- Commons Logging 1.4.0 replaces `jcl-over-slf4j` (#14110) @ksrathod\r\n\r\n<details>\r\n<summary>Build and test dependency updates</summary>\r\n\r\n- plexus-testing from 2.2.0 to 2.3.0, modello-maven-plugin from 2.10.0 to 2.10.1 and buildnumber-maven-plugin from 3.4.0 to 3.4.1 ([af114cd02](https://github.com/apache/maven/commit/af114cd020a553969b6f67d016b0af86f1e5c46f)) @cstamas\r\n- build: bump org.codehaus.mojo:build-helper-maven-plugin from 3.8.0 to 3.9.0 (#14221) @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- build: bump org.codehaus.mojo:exec-maven-plugin from 3.7.0 to 3.8.0 (#14224) @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- build: bump org.codehaus.mojo:animal-sniffer-maven-plugin from 1.29.1 to 1.29.2 (#14131) @[dependabot[bot]](https://github.com/apps/dependabot)\r\n\r\n</details>\r\n","reactions":{"total_count":2,"+1":0,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":1,"eyes":0},"mentions_count":5}
+{"id":446244335,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAAMmk84amSXv","tag_name":"maven-3.10.3","target_commitish":"maven-3.10.x","name":"3.10.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-07T14:06:55Z","updated_at":"2026-12-11T10:25:50Z","published_at":"2026-12-10T15:09:31Z","assets":[],"body":"Maven 3.10.3 is a maintenance release of the 3.10 line. It makes dependency management from a BOM in the same reactor consistent, turns two silent failures into warnings, and updates Maven Resolver to 2.0.27.\r\n\r\n[Download](https://maven.apache.org/download.cgi) · [Release notes on the Maven site](https://maven.apache.org/docs/3.10.3/release-notes.html) · [Full changelog](https://github.com/apache/maven/compare/maven-3.10.2...maven-3.10.3)\r\n\r\n## ✨ Highlights\r\n\r\n- **BOMs from the same reactor (#14124).** One code path treated a BOM that is part of the reactor as an external one, so the dependency management a module received could differ from what the BOM's effective POM shows. Both now agree.\r\n- **Password encryption explains itself (#14095).** `mvn --encrypt-password` no longer prints a bare exception when `settings-security.xml` is missing or its `<master>` value is unusable; the message names the file and the way out. A build also warns when an encrypted server or proxy password cannot be decrypted.\r\n- **Sisu annotations in plugins (#14190).** Maven exports the `org.eclipse.sisu` package to plugins, so `@Priority`, `@Description`, `@Typed` and `@EagerSingleton` on plugin components take effect. Its sub-packages stay hidden.\r\n- **No `jcl-over-slf4j` for `maven-core` consumers (#14110).** Maven Core and the CLI use Commons Logging 1.4.0, which logs through Maven's SLF4J logger. Applications that embed `maven-core` no longer inherit the bridge.\r\n- **Transitive dependencies after a version conflict (#14155).** Maven 3.10.2 could select a dependency version after a conflict and omit that version's transitive dependencies, which showed as a `ClassNotFoundException` in tests. The update to [Maven Resolver 2.0.27](https://github.com/apache/maven-resolver/releases/tag/maven-resolver-2.0.27) fixes it.\r\n\r\n## ⚠️ Upgrade notes\r\n\r\n- **New warning for a non-POM file on a `pom` project (#14092).** A build such as `mvn jar:jar deploy:deploy` on a `pom`-packaged project can publish the JAR in place of the POM. Maven now warns once and names the mojo that set the file. The fix itself is in the plugins: apache/maven-install-plugin#457 and apache/maven-deploy-plugin#753.\r\n- **New warning for a password left encrypted (#14095).** Before, the encrypted value was sent to the server as written and the failure showed only with `-X`. A build with core extensions prints the warning twice.\r\n- **Maven 2 leftovers removed from `maven-compat` (#14237).** With `ModelValidator` gone, `install:install-file` needs `maven-install-plugin` 3.x and `gpg:sign-and-deploy-file` needs `maven-gpg-plugin` 3.x. The default lifecycle bindings already use `maven-install-plugin` 3.x.\r\n\r\n## 🚨 Removed\r\n\r\n- Remove Maven 2 leftovers from maven-compat that nothing uses (#14237) @slachiewicz\r\n\r\n## 🚀 New features and improvements\r\n\r\n- Export org.eclipse.sisu package to plugins (#14190) @slawekjaranowski\r\n- Explain an unusable master password and warn about passwords left encrypted (#14095) @slachiewicz\r\n\r\n## 🐛 Bug Fixes\r\n\r\n- Stop omitting the transitive dependencies of a version selected after a conflict (fixes #14155, through the Resolver 2.0.27 update in [af114cd02](https://github.com/apache/maven/commit/af114cd020a553969b6f67d016b0af86f1e5c46f)) @cstamas\r\n- Warn when a mojo sets a non-POM file on a pom project's main artifact (#14092, part of #10481) @slachiewicz\r\n- fix: resolve the conflict how models are being built (#14124) @cstamas\r\n- [#14019] Use Commons Logging in Maven Core and the CLI (#14110) @ksrathod\r\n- Disable RAT SCM ignore file parsing to avoid traversal hang (#14107) @gnodet\r\n\r\n## 📝 Documentation updates\r\n\r\n- Document MessageBuilder.style and resetStyle as Maven 4 does (#14088) @slachiewicz\r\n\r\n## 👻 Maintenance\r\n\r\n- ci: skip checkstyle on non-Linux build and integration-test jobs (#14209) @gnodet\r\n\r\n## 🔧 Build\r\n\r\n- Exclude Git worktree pointer from RAT checks (#14202) @gnodet\r\n\r\n## 📦 Dependency updates\r\n\r\n- Maven Resolver from 2.0.26 to 2.0.27, plexus-utils from 3.6.4 to 3.7.0, plexus-classworlds from 2.12.1 to 2.12.2 and plexus-interpolation from 1.30.0 to 1.30.1 ([af114cd02](https://github.com/apache/maven/commit/af114cd020a553969b6f67d016b0af86f1e5c46f)) @cstamas\r\n- Commons Logging 1.4.0 replaces `jcl-over-slf4j` (#14110) @ksrathod\r\n\r\n<details>\r\n<summary>Build and test dependency updates</summary>\r\n\r\n- plexus-testing from 2.2.0 to 2.3.0, modello-maven-plugin from 2.10.0 to 2.10.1 and buildnumber-maven-plugin from 3.4.0 to 3.4.1 ([af114cd02](https://github.com/apache/maven/commit/af114cd020a553969b6f67d016b0af86f1e5c46f)) @cstamas\r\n- build: bump org.codehaus.mojo:build-helper-maven-plugin from 3.8.0 to 3.9.0 (#14221) @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- build: bump org.codehaus.mojo:exec-maven-plugin from 3.7.0 to 3.8.0 (#14224) @[dependabot[bot]](https://github.com/apps/dependabot)\r\n- build: bump org.codehaus.mojo:animal-sniffer-maven-plugin from 1.29.1 to 1.29.2 (#14131) @[dependabot[bot]](https://github.com/apps/dependabot)\r\n\r\n</details>\r\n","reactions":{"total_count":3,"+1":1,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":1,"eyes":0},"mentions_count":5}
