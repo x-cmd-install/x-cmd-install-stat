@@ -2,25 +2,25 @@ about:
   description: "The strictest and most opinionated python linter ever!"
   license: MIT
   homepage: https://wemake-python-styleguide.rtfd.io
-  head: 4ee475d
+  head: 2546c94
   archived: false
   latestVersion: "1.9.0"
   latestRelease: "1.9.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-12T15:24:57Z
+  collectedAt: 2026-12-13T15:11:10Z
 timeline:
   created: 2018-03-09
-  lastCommit: 2026-12-07
+  lastCommit: 2026-12-13
   lastVersion: 2026-11-18
   lastRelease: 2026-11-18
   lastPrerelease: 
 popularity:
-  star: 2964
+  star: 2965
   watcher: 28
   fork: 444
   release: 72
   contributor: 236
-  pullRequest: 2684
+  pullRequest: 2685
   issue: 1217
 language:
   Python: 1373072
@@ -30,63 +30,63 @@ language:
 totalBytes: 1377971
 recent:
   last30d:
-    since: 2026-11-12
+    since: 2026-11-13
     release: 1
-    mergedPR: 17
+    mergedPR: 16
     openPR: 2
     closedIssue: 2
     openIssue: 3
-    commit: 18
+    commit: 9
   last60d:
-    since: 2026-10-13
+    since: 2026-10-14
     release: 1
-    mergedPR: 41
+    mergedPR: 40
     openPR: 2
     closedIssue: 4
     openIssue: 3
-    commit: 41
+    commit: 37
   last90d:
-    since: 2026-09-13
+    since: 2026-09-14
     release: 1
-    mergedPR: 77
+    mergedPR: 78
     openPR: 2
     closedIssue: 10
     openIssue: 4
     commit: 77
   last180d:
-    since: 2026-06-15
+    since: 2026-06-16
     release: 5
-    mergedPR: 190
+    mergedPR: 191
     openPR: 2
     closedIssue: 27
     openIssue: 6
-    commit: 197
+    commit: 191
   last360d:
-    since: 2025-12-17
+    since: 2025-12-18
     release: 9
-    mergedPR: 260
+    mergedPR: 261
     openPR: 2
     closedIssue: 41
     openIssue: 6
-    commit: 276
+    commit: 273
   last720d:
-    since: 2024-12-22
+    since: 2024-12-23
     release: 14
-    mergedPR: 557
+    mergedPR: 551
     openPR: 2
-    closedIssue: 100
+    closedIssue: 94
     openIssue: 6
-    commit: 606
+    commit: 597
 total:
   release: 72
-  mergedPR: 2309
+  mergedPR: 2310
   openPR: 2
   closedIssue: 1204
   openIssue: 13
-  commit: 3276
+  commit: 3277
 ---
 path: /home/runner/.x-repo/github.com/wemake-services/wemake-python-styleguide
-collectedAt: 2026-12-12T15:25:00Z
+collectedAt: 2026-12-13T15:11:14Z
 loc:
   Python:
     code: 48870
@@ -99,7 +99,7 @@ loc:
     blanks: 503
     files: 38
   Toml:
-    code: 253
+    code: 252
     comments: 26
     blanks: 30
     files: 1
@@ -154,7 +154,7 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 50486
+  code: 50485
   comments: 2897
   blanks: 8749
   files: 471
@@ -254,4 +254,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":449894251,"author":{"login":"sobolevn","id":4660275,"node_id":"MDQ6VXNlcjQ2NjAyNzU=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB20joc4a0Ndr","tag_name":"1.9.0","target_commitish":"master","name":"Version 1.9.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-18T11:30:59Z","updated_at":"2026-11-18T11:32:50Z","published_at":"2026-11-18T11:32:50Z","assets":[],"body":"## What's Changed\r\n\r\n### Features\r\n\r\n- Adds `WPS484`: forbid strings that look like docstrings\r\n  but document nothing, #3808\r\n- Adds `WPS367`: forbid using ``#:`` comments, #3823\r\n- Adds `yes` to banned names in `WPS110`, #3845\r\n- Extends `WPS617` to support checking `lambda` values assigned\r\n  via tuple unpacking, #3863\r\n- `WPS237` now forbids nested replacement fields\r\n  in format specifiers, like `{value:{spec}}`, #3888\r\n- Disallows `__lazy_modules__` as module metadata, # 3891\r\n\r\n### Bugfixes\r\n\r\n- Fixes `WPS237` reporting single format specifiers\r\n  like `:b`, `:o`, `:d`, `:.2%`, `:.2g`, `:.2E` as too complex, #3888\r\n- Fixes `WPS237` reporting violation on the first string component\r\n  instead of the complex placeholder in implicitly concatenated\r\n  formatted strings, #3874\r\n- Fixes `WPS235`: ignore imports from `typing` and `typing_extensions`, #3824\r\n- Fixes `wps explain`: now we replace RST roles with readable plain text, #3787\r\n- Fixes the MCP server only starting from a repository checkout:\r\n  now it runs with `python -m wemake_python_styleguide.mcp`, #3859\r\n- Fixes the missing `[mcp]` extra hint breaking the MCP stdio protocol:\r\n  now it goes to `stderr`, #3859\r\n- Fixes `WPS221` counting literal parts of f-strings and t-strings one by one:\r\n  now each formatted part (`{...}` placeholder) counts as one\r\n  and all literal parts count as one in total, #3820\r\n\r\n### Misc\r\n\r\n- Bundles the `wps` agent skill inside the Python package\r\n  for Library Skills discovery, #3843\r\n- Adds `typing-extensions` as a direct dependency, #3849\r\n\r\n## New Contributors\r\n* @Tejaraju0 made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3826\r\n* @bernalalexis-try made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3822\r\n* @vishaalinimanikandan made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3837\r\n* @skatromb made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3845\r\n* @3oFiz4 made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3882\r\n* @mccalpink made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3889\r\n* @nibirietz made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3891\r\n\r\n**Full Changelog**: https://github.com/wemake-services/wemake-python-styleguide/compare/1.8.1...1.9.0","mentions_count":7}
+{"id":449894251,"author":{"login":"sobolevn","id":4660275,"node_id":"MDQ6VXNlcjQ2NjAyNzU=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOB20joc4a0Ndr","tag_name":"1.9.0","target_commitish":"master","name":"Version 1.9.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-18T11:30:59Z","updated_at":"2026-12-12T17:40:36Z","published_at":"2026-11-18T11:32:50Z","assets":[],"body":"## What's Changed\r\n\r\n### Features\r\n\r\n- Adds `WPS484`: forbid strings that look like docstrings\r\n  but document nothing, #3808\r\n- Adds `WPS367`: forbid using ``#:`` comments, #3823\r\n- Adds `yes` to banned names in `WPS110`, #3845\r\n- Extends `WPS617` to support checking `lambda` values assigned\r\n  via tuple unpacking, #3863\r\n- `WPS237` now forbids nested replacement fields\r\n  in format specifiers, like `{value:{spec}}`, #3888\r\n- Disallows `__lazy_modules__` as module metadata, #3891\r\n\r\n### Bugfixes\r\n\r\n- Fixes `WPS237` reporting single format specifiers\r\n  like `:b`, `:o`, `:d`, `:.2%`, `:.2g`, `:.2E` as too complex, #3888\r\n- Fixes `WPS237` reporting violation on the first string component\r\n  instead of the complex placeholder in implicitly concatenated\r\n  formatted strings, #3874\r\n- Fixes `WPS235`: ignore imports from `typing` and `typing_extensions`, #3824\r\n- Fixes `wps explain`: now we replace RST roles with readable plain text, #3787\r\n- Fixes the MCP server only starting from a repository checkout:\r\n  now it runs with `python -m wemake_python_styleguide.mcp`, #3859\r\n- Fixes the missing `[mcp]` extra hint breaking the MCP stdio protocol:\r\n  now it goes to `stderr`, #3859\r\n- Fixes `WPS221` counting literal parts of f-strings and t-strings one by one:\r\n  now each formatted part (`{...}` placeholder) counts as one\r\n  and all literal parts count as one in total, #3820\r\n\r\n### Misc\r\n\r\n- Bundles the `wps` agent skill inside the Python package\r\n  for Library Skills discovery, #3843\r\n- Adds `typing-extensions` as a direct dependency, #3849\r\n\r\n## New Contributors\r\n* @Tejaraju0 made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3826\r\n* @bernalalexis-try made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3822\r\n* @vishaalinimanikandan made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3837\r\n* @skatromb made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3845\r\n* @3oFiz4 made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3882\r\n* @mccalpink made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3889\r\n* @nibirietz made their first contribution in https://github.com/wemake-services/wemake-python-styleguide/pull/3891\r\n\r\n**Full Changelog**: https://github.com/wemake-services/wemake-python-styleguide/compare/1.8.1...1.9.0","mentions_count":7}
