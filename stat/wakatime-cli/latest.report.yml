@@ -4,23 +4,23 @@ about:
   homepage: https://wakatime.com/plugins
   head: 1e9304b
   archived: false
-  latestVersion: "v2.28.4"
-  latestRelease: "v2.28.4"
-  latestPrerelease: "v2.28.4-alpha.1"
-  collectedAt: 2026-12-13T14:02:45Z
+  latestVersion: "v2.28.5"
+  latestRelease: "v2.28.5"
+  latestPrerelease: "v2.28.5-alpha.1"
+  collectedAt: 2026-12-14T16:19:04Z
 timeline:
   created: 2020-03-04
   lastCommit: 2026-12-12
-  lastVersion: 2026-11-05
-  lastRelease: 2026-11-05
-  lastPrerelease: 2026-11-05
+  lastVersion: 2026-12-14
+  lastRelease: 2026-12-14
+  lastPrerelease: 2026-12-14
 popularity:
   star: 470
   watcher: 13
   fork: 107
-  release: 850
+  release: 852
   contributor: 20
-  pullRequest: 1254
+  pullRequest: 1255
   issue: 420
 language:
   Go: 3146951
@@ -29,63 +29,63 @@ language:
 totalBytes: 3159500
 recent:
   last30d:
-    since: 2026-11-13
-    release: 0
-    mergedPR: 4
-    openPR: 8
+    since: 2026-11-14
+    release: 2
+    mergedPR: 5
+    openPR: 6
     closedIssue: 1
     openIssue: 6
     commit: 4
   last60d:
-    since: 2026-10-14
-    release: 18
+    since: 2026-10-15
+    release: 20
     mergedPR: 23
     openPR: 13
     closedIssue: 5
     openIssue: 12
     commit: 12
   last90d:
-    since: 2026-09-14
-    release: 59
-    mergedPR: 70
+    since: 2026-09-15
+    release: 58
+    mergedPR: 71
     openPR: 14
     closedIssue: 25
     openIssue: 13
     commit: 62
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 100
-    mergedPR: 142
+    mergedPR: 140
     openPR: 14
     closedIssue: 36
     openIssue: 13
     commit: 108
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 100
-    mergedPR: 323
+    mergedPR: 324
     openPR: 14
     closedIssue: 57
     openIssue: 14
     commit: 243
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 100
-    mergedPR: 400
+    mergedPR: 401
     openPR: 14
     closedIssue: 69
     openIssue: 17
     commit: 576
 total:
-  release: 850
-  mergedPR: 1109
+  release: 852
+  mergedPR: 1110
   openPR: 14
   closedIssue: 399
   openIssue: 21
   commit: 1944
 ---
 path: /home/runner/.x-repo/github.com/wakatime/wakatime-cli
-collectedAt: 2026-12-13T14:02:48Z
+collectedAt: 2026-12-14T16:19:07Z
 loc:
   Go:
     code: 94321
@@ -378,18 +378,22 @@ total:
   blanks: 20460
   files: 1082
 ---
-date: "2026-12-07"
+date: "2026-12-14"
 repo:
   name: github.com/wakatime/wakatime-cli
-  commit: 7ab26b5db6fe233fd7ead543bf70ffae2dd7c188
+  commit: 1e9304b7f56f1a4dfe17c72ce607750f038fd084
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4.3
 checks:
+  - name: Code-Review
+    score: 4
+    reason: Found 6/15 approved changesets -- score normalized to 4
+    details: null
   - name: Maintained
     score: 10
-    reason: 30 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 10
+    reason: 30 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Dangerous-Workflow
     score: 10
@@ -400,10 +404,6 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Code-Review
-    score: 5
-    reason: Found 7/14 approved changesets -- score normalized to 5
-    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -428,40 +428,49 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
+    score: 5
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''develop'''
+      - 'Info: ''force pushes'' disabled on branch ''develop'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''develop'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''develop'''
+      - 'Warn: required approving review count is 1 on branch ''develop'''
+      - 'Warn: codeowners review is not required on branch ''develop'''
+      - 'Warn: ''last push approval'' is disabled on branch ''develop'''
+      - 'Info: status check found to merge onto on branch ''develop'''
+      - 'Info: PRs are required in order to make changes on branch ''develop'''
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
     details:
+      - 'Warn: release artifact v2.28.5 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/481068066'
+      - 'Warn: release artifact v2.28.5-alpha.1 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/481060308'
       - 'Warn: release artifact v2.28.4 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/435806600'
       - 'Warn: release artifact v2.28.4-alpha.1 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/435614551'
       - 'Warn: release artifact v2.28.2-alpha.1 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/435606663'
-      - 'Warn: release artifact v2.28.1-alpha.1 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/425973602'
-      - 'Warn: release artifact v2.28.0 not signed: https://api.github.com/repos/wakatime/wakatime-cli/releases/421874559'
+      - 'Warn: release artifact v2.28.5 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/481068066'
+      - 'Warn: release artifact v2.28.5-alpha.1 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/481060308'
       - 'Warn: release artifact v2.28.4 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/435806600'
       - 'Warn: release artifact v2.28.4-alpha.1 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/435614551'
       - 'Warn: release artifact v2.28.2-alpha.1 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/435606663'
-      - 'Warn: release artifact v2.28.1-alpha.1 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/425973602'
-      - 'Warn: release artifact v2.28.0 is not immutable: https://api.github.com/repos/wakatime/wakatime-cli/releases/421874559'
+      - 'Warn: release artifact v2.28.5 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/481068066'
+      - 'Warn: release artifact v2.28.5-alpha.1 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/481060308'
       - 'Warn: release artifact v2.28.4 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/435806600'
       - 'Warn: release artifact v2.28.4-alpha.1 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/435614551'
       - 'Warn: release artifact v2.28.2-alpha.1 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/435606663'
-      - 'Warn: release artifact v2.28.1-alpha.1 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/425973602'
-      - 'Warn: release artifact v2.28.0 does not have provenance: https://api.github.com/repos/wakatime/wakatime-cli/releases/421874559'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
@@ -475,10 +484,55 @@ checks:
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_pull_request_linter.yml:11: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_pull_request_linter.yml/develop?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_pull_request_linter.yml:23: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_pull_request_linter.yml/develop?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_pull_request_linter.yml:30: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_pull_request_linter.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:113: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:115: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:371: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:374: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:388: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:395: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:330: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:333: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:347: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:354: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:138: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:140: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:153: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:248: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:264: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:535: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:538: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:552: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:559: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:87: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:89: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:102: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:453: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:456: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:470: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:477: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:51: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:164: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:166: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:62: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:412: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:415: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:429: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:436: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:576: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:579: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:586: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:616: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:623: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:189: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:200: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:494: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:497: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:511: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:518: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:649: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:656: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:667: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
@@ -486,58 +540,13 @@ checks:
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:693: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:707: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:718: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:22: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:42: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:51: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:371: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:374: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:388: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:395: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:576: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:579: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:586: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:616: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:623: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:453: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:456: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:470: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:477: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:494: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:497: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:511: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:518: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:164: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:166: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:213: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:215: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:282: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:285: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:306: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:313: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:535: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:538: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:552: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:559: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:248: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:264: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:330: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:333: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:347: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:354: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:62: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:113: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:115: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:87: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:89: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:102: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:213: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:215: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:138: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:140: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:153: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/on_push.yml:189: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/on_push.yml:200: update your workflow using https://app.stepsecurity.io/secureworkflow/wakatime/wakatime-cli/on_push.yml/develop?enable=pin'
       - 'Info:   0 out of  53 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   2 out of  15 third-party GitHubAction dependencies pinned'
 ---
-{"id":435806600,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDODpnFa84Z-eGI","tag_name":"v2.28.4","target_commitish":"9fee1b464bfbfae5b8409b6f68942be444f464e2","name":"v2.28.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-05T19:11:00Z","updated_at":"2026-11-05T22:16:25Z","published_at":"2026-11-05T22:16:25Z","assets":[{"id":715009961,"node_id":"RA_kwDODpnFa84qni-p","name":"checksums_sha256.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":2079,"digest":"sha256:9adbc271fe1c7dbc19d558efea832913413e0d6bd357a8a2c781a68be249395c","download_count":401,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009957,"node_id":"RA_kwDODpnFa84qni-l","name":"wakatime-cli-android-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8555916,"digest":"sha256:3200e6948d04449251b060e7143fadffe45bf6ab6141a2f73977ff4f2cdb3f65","download_count":26,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009958,"node_id":"RA_kwDODpnFa84qni-m","name":"wakatime-cli-android-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8210433,"digest":"sha256:4ea0ccdbfa835ac0eac015e282f2c4b4da62482ad1194eb8ab02bb4a36af87f3","download_count":4148,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009960,"node_id":"RA_kwDODpnFa84qni-o","name":"wakatime-cli-darwin-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8766481,"digest":"sha256:e8fed4233155e55a33d06f2bb365abe6f5bf6789b3753dea522ef3dea8bd6884","download_count":13370,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009964,"node_id":"RA_kwDODpnFa84qni-s","name":"wakatime-cli-darwin-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7946482,"digest":"sha256:e70db3d824d73939bf4b79146dd3679ff429527b925a10f3d82a7291dec03c6d","download_count":193232,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009962,"node_id":"RA_kwDODpnFa84qni-q","name":"wakatime-cli-freebsd-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6279835,"digest":"sha256:fc543c1df7efd04399ef09abe62a6c92c206cfea99ee08bfaeb5eddd7a236a02","download_count":14,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009951,"node_id":"RA_kwDODpnFa84qni-f","name":"wakatime-cli-freebsd-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8407568,"digest":"sha256:2d133b9913cc0c27a11227eebb32ec44837362192a5f24eac3fa810a8d73dfd8","download_count":29,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009955,"node_id":"RA_kwDODpnFa84qni-j","name":"wakatime-cli-freebsd-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6262421,"digest":"sha256:f7906f0c008260fe31b5ff742122f621019e18d197abc332a91cc8bb4d7c6152","download_count":9,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009953,"node_id":"RA_kwDODpnFa84qni-h","name":"wakatime-cli-linux-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8165509,"digest":"sha256:ca838d13e8bed8f15752d40a950bb8d901eb2da0334b0f6a5a7f8da8bd8baf98","download_count":37,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009949,"node_id":"RA_kwDODpnFa84qni-d","name":"wakatime-cli-linux-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8552636,"digest":"sha256:e1dfa9fc4960cb0ebed90ee978c921b8ded9c61ffa63e750ddabd2fedb570345","download_count":138026,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009946,"node_id":"RA_kwDODpnFa84qni-a","name":"wakatime-cli-linux-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8138570,"digest":"sha256:81ac4620219db8a0200273c8958156f15cbc363f5df087386a01e3dfdf2b53be","download_count":19,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009939,"node_id":"RA_kwDODpnFa84qni-T","name":"wakatime-cli-linux-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7841839,"digest":"sha256:77ee19b58880d6c91037584b2f505c3f3fd4e6d550b3b306e72cbfceb3558355","download_count":2873,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009944,"node_id":"RA_kwDODpnFa84qni-Y","name":"wakatime-cli-linux-riscv64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8109892,"digest":"sha256:6eb12a8f08cbc5655b39090e7db69c56b29b99a669a0abc35451932b56cea107","download_count":10,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009937,"node_id":"RA_kwDODpnFa84qni-R","name":"wakatime-cli-netbsd-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6268916,"digest":"sha256:e9b0eae25f193dcab473995b04491275a393ba3eb5b596458f963b977b98d3e0","download_count":16,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009945,"node_id":"RA_kwDODpnFa84qni-Z","name":"wakatime-cli-netbsd-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6519902,"digest":"sha256:b78a8fa3351367e4c2c30cf67ed1c6ec0591b916bb61bdfac0fdd28b9e9eafb5","download_count":15,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009947,"node_id":"RA_kwDODpnFa84qni-b","name":"wakatime-cli-netbsd-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6249952,"digest":"sha256:6de2135b02011192d19b9881a852b3e0b2e2a3e2c8750abfc73ae653e64b7c4c","download_count":17,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009954,"node_id":"RA_kwDODpnFa84qni-i","name":"wakatime-cli-openbsd-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6278640,"digest":"sha256:50dc6019994baffe8fbc2821d0809ba695514a05a57e0b7e5510b9bf9fa98bf2","download_count":10,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009940,"node_id":"RA_kwDODpnFa84qni-U","name":"wakatime-cli-openbsd-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8399602,"digest":"sha256:83d0d3edcb0a7a75f49ad1c2810d25e075c619999963f5b06cd1ab32de5d0629","download_count":20,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009950,"node_id":"RA_kwDODpnFa84qni-e","name":"wakatime-cli-openbsd-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6259430,"digest":"sha256:c513eede91514062ed55c2b9ba8fd02add73c160544d6efd80f94ac9f2ccd399","download_count":12,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009943,"node_id":"RA_kwDODpnFa84qni-X","name":"wakatime-cli-openbsd-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7708682,"digest":"sha256:a7e65c3f57c81792c326c0609d4a780d4f9cc9c02c4e6985cc187de66a834daf","download_count":13,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009938,"node_id":"RA_kwDODpnFa84qni-S","name":"wakatime-cli-windows-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8401945,"digest":"sha256:c7c3b89885f741343e1530d3939773f026710a264f9ff3216e8d9b7eaaaa6ccd","download_count":470,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009956,"node_id":"RA_kwDODpnFa84qni-k","name":"wakatime-cli-windows-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8645407,"digest":"sha256:76f90160dd5268f3b74be2aa75323c9387e79db0874cae71269d1d74c88dd661","download_count":272384,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"},{"id":715009952,"node_id":"RA_kwDODpnFa84qni-g","name":"wakatime-cli-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7852916,"digest":"sha256:d3d1d6df9383160fa7a95b592890d60bc39098e1dd72344609729dcb0ab18454","download_count":1148,"created_at":"2026-11-05T22:16:23Z","updated_at":"2026-11-05T22:16:24Z"}],"body":"## Changelog\n- Skip antigravity parsing older than cutoff #1661\n- Attribute Codex prompts to the following turn context #1664\n- Codex backfillUserModel improvements #1665\n- Use the Mercurial repository root as the project folder #1648"}
+{"id":481068066,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDODpnFa84crIQi","tag_name":"v2.28.5","target_commitish":"a1e72ec8bf42f034949be29e826982d8ff775b58","name":"v2.28.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-14T03:22:09Z","updated_at":"2026-12-14T03:29:36Z","published_at":"2026-12-14T03:29:36Z","assets":[{"id":877625488,"node_id":"RA_kwDODpnFa840T4CQ","name":"checksums_sha256.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain","state":"uploaded","size":2079,"digest":"sha256:327241584c5711bb44475fff57f9b795451eea1cd518eef6a79109e921720f39","download_count":33,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:34Z"},{"id":877625491,"node_id":"RA_kwDODpnFa840T4CT","name":"wakatime-cli-android-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8567127,"digest":"sha256:c407db29304d2dc945c23db1cf09ee55d47c21515b1c64984d4385d632364259","download_count":2,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625476,"node_id":"RA_kwDODpnFa840T4CE","name":"wakatime-cli-android-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8218341,"digest":"sha256:4d06c246b8b6569251b018db515dad67835ae9fc051457b111b84aeaed00915b","download_count":52,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625481,"node_id":"RA_kwDODpnFa840T4CJ","name":"wakatime-cli-darwin-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8776122,"digest":"sha256:d1d478a5ca606faafec7dfdb222bcc8c8147c6f0d9faaf88630cd77caf48ce8e","download_count":672,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625474,"node_id":"RA_kwDODpnFa840T4CC","name":"wakatime-cli-darwin-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7957758,"digest":"sha256:a523aaa2c92e83d961f1d4584ff4b54de0c7e060b88f6cc0f6c4bdf030b95c1a","download_count":9654,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625499,"node_id":"RA_kwDODpnFa840T4Cb","name":"wakatime-cli-freebsd-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6291095,"digest":"sha256:5bcafa6ba2bffd0663898610f9314c42cacabe064d878bc553cd5b1ab97ad386","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625475,"node_id":"RA_kwDODpnFa840T4CD","name":"wakatime-cli-freebsd-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8418673,"digest":"sha256:e542c10f9d7540141a35f991a24bb82772936fd46e19370d474ccad1e6fb72d8","download_count":2,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625472,"node_id":"RA_kwDODpnFa840T4CA","name":"wakatime-cli-freebsd-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6273926,"digest":"sha256:39ca51c628eb09b9a118dbf4c17ffc5f2130e63ba0ac2fda98a702176788a00d","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625489,"node_id":"RA_kwDODpnFa840T4CR","name":"wakatime-cli-linux-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8177345,"digest":"sha256:4d9816adfa1afe731b9f1f4f3355e1b093219989b12e2d385f241ce3be42c2e6","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625494,"node_id":"RA_kwDODpnFa840T4CW","name":"wakatime-cli-linux-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8565284,"digest":"sha256:5f7cb14209d955ac8c87666c87325885fdfa9e742cc69f3f73ccf7c266996e61","download_count":6638,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625479,"node_id":"RA_kwDODpnFa840T4CH","name":"wakatime-cli-linux-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8148578,"digest":"sha256:1f0edcc5df1245b3995d8cef33ba79a35b2a0b9d0a3c407fe695e9cc3ee608b6","download_count":2,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625477,"node_id":"RA_kwDODpnFa840T4CF","name":"wakatime-cli-linux-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7853885,"digest":"sha256:16b97d6a71f2399b376ba018807405b1c0ea78f032c1a43597873387c395cc76","download_count":185,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625483,"node_id":"RA_kwDODpnFa840T4CL","name":"wakatime-cli-linux-riscv64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8123180,"digest":"sha256:f8630a25b3aab9cf111237afb466096d5d937da2ba4667786fcaa7e26f8ecdb7","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625486,"node_id":"RA_kwDODpnFa840T4CO","name":"wakatime-cli-netbsd-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6280332,"digest":"sha256:b216c3c580ffb8e8c17424ccacd205c1d582523f7040d9cc430afd620eb7cef6","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625505,"node_id":"RA_kwDODpnFa840T4Ch","name":"wakatime-cli-netbsd-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6528091,"digest":"sha256:795b96041e07644d4367894521f156204782aae997d5e3bd0048df7ff61d330f","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625478,"node_id":"RA_kwDODpnFa840T4CG","name":"wakatime-cli-netbsd-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6259341,"digest":"sha256:a128469458dfc0cb4e5ad2f0218805dd812e80c677c1a51fb1407e9621ed56bc","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625501,"node_id":"RA_kwDODpnFa840T4Cd","name":"wakatime-cli-openbsd-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6290374,"digest":"sha256:f0f14b35041db56319bc59db07e2dd999421840d628fd6cebdd5c7b4e5c75f59","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625492,"node_id":"RA_kwDODpnFa840T4CU","name":"wakatime-cli-openbsd-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8410531,"digest":"sha256:5900728987eabb351605badc28919556cdcecfd109fa03536b47be81b4f92e40","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625495,"node_id":"RA_kwDODpnFa840T4CX","name":"wakatime-cli-openbsd-arm.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6271766,"digest":"sha256:8bd26be063f64d4d1c7ed1c808b376bcb48f0b7060bdcab5a96123a33e8ddebc","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625470,"node_id":"RA_kwDODpnFa840T4B-","name":"wakatime-cli-openbsd-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7719757,"digest":"sha256:1cb6796421d1b247163f6b76c8deaa4cf7d2a031a13679c8cb110a09b8640bbb","download_count":1,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625485,"node_id":"RA_kwDODpnFa840T4CN","name":"wakatime-cli-windows-386.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8414341,"digest":"sha256:62bd8910e6accad6de21f1f96fe227b456abc693dd3711a78025919928ae3890","download_count":9,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625467,"node_id":"RA_kwDODpnFa840T4B7","name":"wakatime-cli-windows-amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":8655684,"digest":"sha256:ab72bd0b49835fc20975193aa6a239ee3397e718f2a600354a03a9f4f24f2650","download_count":12040,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"},{"id":877625471,"node_id":"RA_kwDODpnFa840T4B_","name":"wakatime-cli-windows-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":7864117,"digest":"sha256:9d930b3193846d26a7dd3d51116341bc99973749b85a6bac84a1ccd965059a1c","download_count":58,"created_at":"2026-12-14T03:29:34Z","updated_at":"2026-12-14T03:29:35Z"}],"body":"## Changelog\n- Fix repeated escaping of the machine name header #1690\n- Upgrade Go to v1.27.5 #1693\n- Use global cutoff for Kiro ai parsing #1692\n- Upgrade go modules #1694"}

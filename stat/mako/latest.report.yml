@@ -7,7 +7,7 @@ about:
   latestVersion: "rel_1_4_3"
   latestRelease: "rel_1_4_3"
   latestPrerelease: ""
-  collectedAt: 2026-12-13T10:49:38Z
+  collectedAt: 2026-12-14T11:35:42Z
 timeline:
   created: 2018-11-26
   lastCommit: 2026-12-01
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 465
   watcher: 10
-  fork: 133
+  fork: 132
   release: 82
   contributor: 56
   pullRequest: 55
@@ -29,7 +29,7 @@ language:
 totalBytes: 651339
 recent:
   last30d:
-    since: 2026-11-13
+    since: 2026-11-14
     release: 0
     mergedPR: 0
     openPR: 0
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 1
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 0
     mergedPR: 0
     openPR: 0
@@ -45,7 +45,7 @@ recent:
     openIssue: 1
     commit: 1
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 2
     mergedPR: 0
     openPR: 0
@@ -53,7 +53,7 @@ recent:
     openIssue: 1
     commit: 7
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 4
     mergedPR: 0
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 1
     commit: 29
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 6
     mergedPR: 0
     openPR: 0
@@ -69,7 +69,7 @@ recent:
     openIssue: 1
     commit: 43
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 8
     mergedPR: 1
     openPR: 1
@@ -85,7 +85,7 @@ total:
   commit: 1024
 ---
 path: /home/runner/.x-repo/github.com/sqlalchemy/mako
-collectedAt: 2026-12-13T10:49:39Z
+collectedAt: 2026-12-14T11:35:43Z
 loc:
   Python:
     code: 17117
@@ -138,27 +138,22 @@ total:
   blanks: 4366
   files: 114
 ---
-date: "2026-11-30"
+date: "2026-12-14"
 repo:
   name: github.com/sqlalchemy/mako
-  commit: 14889bc0feacd12102ee61f0769677be2fddbc1b
+  commit: 11d5760795f7b0166d824fbbf7d201e72a7ea1e0
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 4.8
+score: 4.9
 checks:
-  - name: Maintained
-    score: 6
-    reason: 6 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 6
-    details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Code-Review
     score: 0
     reason: Found 0/30 approved changesets -- score normalized to 0
+    details: null
+  - name: Maintained
+    score: 7
+    reason: 7 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 7
     details: null
   - name: Dangerous-Workflow
     score: 10
@@ -179,6 +174,11 @@ checks:
       - 'Warn: no topLevel permission defined: .github/workflows/run-on-pr.yaml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/run-test.yaml:1'
       - 'Info: no jobLevel write permissions found'
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: SAST
     score: 0
     reason: no SAST tool detected
@@ -203,10 +203,6 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -226,5 +222,9 @@ checks:
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''main'''
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
 ---
 {"id":394113303,"author":{"login":"sqla-tester","id":8250554,"node_id":"MDQ6VXNlcjgyNTA1NTQ=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCX3SNs4XfbEX","tag_name":"rel_1_4_3","target_commitish":"main","name":"1.4.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-09-22T20:53:48Z","updated_at":"2026-09-22T20:54:36Z","published_at":"2026-09-22T20:54:36Z","assets":[],"body":"\n# 1.4.3\n\nReleased: Tue Sep 22 2026\n## bug\n\n\n-   **[bug] [tests]** Fixed regression caused in 1.4.2 where tests added to the suite were\n    unable to run directly on Windows, due to posix mechanics: the tests force\n    `os.path` to `posixpath`, whereas\n    `TemplateLookup.get_template()` converts the configured directory\n    using `os.path.sep`.  These tests are now skipped on that platform,\n    where the traversal check is instead exercised against `ntpath`\n    natively.\n    \n    References: [#441](https://github.com/sqlalchemy/mako/issues/441)\n"}

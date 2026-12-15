@@ -7,7 +7,7 @@ about:
   latestVersion: "v5.4.0"
   latestRelease: "v5.4.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-13T14:27:53Z
+  collectedAt: 2026-12-14T14:34:40Z
 timeline:
   created: 2019-05-24
   lastCommit: 2026-12-11
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-09
   lastPrerelease: 
 popularity:
-  star: 18286
+  star: 18298
   watcher: 205
-  fork: 2800
+  fork: 2802
   release: 52
   contributor: 77
   pullRequest: 725
@@ -33,15 +33,15 @@ language:
 totalBytes: 6224884
 recent:
   last30d:
-    since: 2026-11-13
-    release: 2
+    since: 2026-11-14
+    release: 1
     mergedPR: 5
     openPR: 12
     closedIssue: 0
     openIssue: 4
     commit: 7
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 3
     mergedPR: 39
     openPR: 13
@@ -49,7 +49,7 @@ recent:
     openIssue: 5
     commit: 118
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 4
     mergedPR: 61
     openPR: 15
@@ -57,7 +57,7 @@ recent:
     openIssue: 5
     commit: 172
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 5
     mergedPR: 85
     openPR: 15
@@ -65,7 +65,7 @@ recent:
     openIssue: 7
     commit: 359
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 6
     mergedPR: 105
     openPR: 16
@@ -73,7 +73,7 @@ recent:
     openIssue: 13
     commit: 419
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 17
     mergedPR: 173
     openPR: 16
@@ -89,7 +89,7 @@ total:
   commit: 3597
 ---
 path: /home/runner/.x-repo/github.com/tradingview/lightweight-charts
-collectedAt: 2026-12-13T14:28:57Z
+collectedAt: 2026-12-14T14:36:29Z
 loc:
   TypeScript:
     code: 66703
@@ -157,10 +157,10 @@ total:
   blanks: 31260
   files: 2469
 ---
-date: "2026-11-30"
+date: "2026-12-14"
 repo:
   name: github.com/tradingview/lightweight-charts
-  commit: cd3aba9b3dcb84782398eb9a8aa12bd07f414022
+  commit: 98aae0aa7a5faa60bc26ae6e495688013c1063dc
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -168,13 +168,8 @@ score: 7.4
 checks:
   - name: Code-Review
     score: 6
-    reason: Found 10/15 approved changesets -- score normalized to 6
+    reason: Found 11/17 approved changesets -- score normalized to 6
     details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
@@ -183,6 +178,11 @@ checks:
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Token-Permissions
     score: 9
     reason: detected GitHub workflow tokens with excessive permissions
@@ -224,15 +224,15 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
   - name: Branch-Protection
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
@@ -241,6 +241,6 @@ checks:
     score: 9
     reason: SAST tool is not run on all commits -- score normalized to 9
     details:
-      - 'Warn: 28 commits out of 29 are checked with a SAST tool'
+      - 'Warn: 26 commits out of 27 are checked with a SAST tool'
 ---
 {"id":475121633,"author":{"login":"SlicedSilver","id":3482679,"node_id":"MDQ6VXNlcjM0ODI2Nzk=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCztWr84cUcfh","tag_name":"v5.4.0","target_commitish":"master","name":"v5.4.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-09T11:53:04Z","updated_at":"2026-12-09T12:02:44Z","published_at":"2026-12-09T12:02:44Z","assets":[],"body":"**Enhancements**\r\n\r\n- Added `IPaneApi.setVisible()` and `IPaneApi.visible()` to hide a pane without removing it. A hidden pane takes no height and has no separator, and it keeps its series, price scales and stretch factor, so showing it again restores its size. While a pane is hidden, `getHeight()` and the height from `chart.paneSize()` return `0`, and `setHeight()` does nothing. The last visible pane can't be hidden, and `chart.removePane()` doesn't remove it. See [Hiding Panes](https://tradingview.github.io/lightweight-charts/docs/panes#hiding-panes). (PR [#2198](https://github.com/tradingview/lightweight-charts/pull/2198), fixes [#1802](https://github.com/tradingview/lightweight-charts/issues/1802), contributed by [@Cujuju](https://github.com/Cujuju))\r\n\r\n**Bug Fixes**\r\n\r\n- Fixed pane primitives ignoring the `zOrder` of their pane views. Views with `'bottom'` are now drawn below the grid, and views with `'top'` above the series and the crosshair; `'normal'` (the default) is unchanged. As a result, the image watermark (`createImageWatermark`), which uses `'bottom'`, is now drawn below the grid lines instead of above them. (PR [#2209](https://github.com/tradingview/lightweight-charts/pull/2209), fixes [#1883](https://github.com/tradingview/lightweight-charts/issues/1883), contributed by [@pcbeingused33](https://github.com/pcbeingused33))\r\n- Fixed curved lines (`LineType.Curved` on Line, Area and Baseline series) skipping the first visible point and stopping short of the right edge of the pane when two or more points lay beyond an edge of the visible range. After an earlier, wider view, the edge segments could also be drawn with the wrong slope. Hit testing on these segments is fixed too. (PR [#2240](https://github.com/tradingview/lightweight-charts/pull/2240))\r\n- Fixed chart and series options with keys named like built-in object members, such as `toString` or `hasOwnProperty`, changing those members for the whole page, which made later `applyOptions()` calls throw. (PR [#2208](https://github.com/tradingview/lightweight-charts/pull/2208))\r\n\r\n**Documentation Updates**\r\n\r\n- Documented that `ITimeScaleApi.width()` and `height()` return `0` while the time scale is hidden and are updated on the next render after a layout change. To get the width the time scale has (or would have if it were visible), use `chart.paneSize()`. (PR [#2204](https://github.com/tradingview/lightweight-charts/pull/2204), fixes [#1407](https://github.com/tradingview/lightweight-charts/issues/1407), contributed by [@hakarrr](https://github.com/hakarrr))\r\n- Documented that pane primitives are drawn before the series within each `zOrder` layer. (PR [#2209](https://github.com/tradingview/lightweight-charts/pull/2209))\r\n\r\n**Contributors**\r\n\r\nWe'd like to thank our external contributors for their valuable contributions to this release:\r\n\r\n- [@Cujuju](https://github.com/Cujuju)\r\n- [@hakarrr](https://github.com/hakarrr)\r\n- [@pcbeingused33](https://github.com/pcbeingused33)\r\n\r\n[Changes since the last published version](https://github.com/tradingview/lightweight-charts/compare/v5.3.0..v5.4.0)."}

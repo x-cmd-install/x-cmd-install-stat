@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.9.23"
   latestRelease: "v0.9.23"
   latestPrerelease: ""
-  collectedAt: 2026-12-13T13:53:45Z
+  collectedAt: 2026-12-14T14:37:39Z
 timeline:
   created: 2017-11-10
   lastCommit: 2026-06-26
@@ -34,7 +34,7 @@ language:
 totalBytes: 19837223
 recent:
   last30d:
-    since: 2026-11-13
+    since: 2026-11-14
     release: 0
     mergedPR: 0
     openPR: 0
@@ -42,7 +42,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 0
     mergedPR: 0
     openPR: 0
@@ -50,7 +50,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 0
     mergedPR: 0
     openPR: 0
@@ -58,7 +58,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 0
     mergedPR: 0
     openPR: 0
@@ -66,7 +66,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 0
     mergedPR: 0
     openPR: 0
@@ -74,7 +74,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 0
     mergedPR: 0
     openPR: 0
@@ -90,7 +90,7 @@ total:
   commit: 20985
 ---
 path: /home/runner/.x-repo/github.com/facebook/pyre-check
-collectedAt: 2026-12-13T13:55:01Z
+collectedAt: 2026-12-14T14:39:02Z
 loc:
   OCaml:
     code: 322650
@@ -188,7 +188,7 @@ total:
   blanks: 66361
   files: 1608
 ---
-date: "2026-11-30"
+date: "2026-12-14"
 repo:
   name: github.com/facebook/pyre-check
   commit: d5614e0a75f539443225fce3c3c55a77cfbfb72c
@@ -197,10 +197,6 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4.9
 checks:
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
@@ -223,6 +219,10 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -236,12 +236,6 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Pinned-Dependencies
     score: 3
     reason: dependency not pinned by hash detected -- score normalized to 3
@@ -256,15 +250,21 @@ checks:
       - 'Info:   1 out of   1 third-party GitHubAction dependencies pinned'
       - 'Info:   1 out of   1 containerImage dependencies pinned'
       - 'Info:   0 out of   6 pipCommand dependencies pinned'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
   - name: Security-Policy
     score: 9
     reason: security policy file detected

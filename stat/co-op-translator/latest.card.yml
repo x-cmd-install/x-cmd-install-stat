@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.25.0"
   latestRelease: "v0.25.0"
   latestPrerelease: "v0.10.0rc3"
-  collectedAt: 2026-12-13T14:33:55Z
+  collectedAt: 2026-12-14T15:01:01Z
 timeline:
   created: 2024-09-19
   lastCommit: 2026-12-12
@@ -30,7 +30,7 @@ language:
 totalBytes: 1473688
 recent:
   last30d:
-    since: 2026-11-13
+    since: 2026-11-14
     release: 4
     mergedPR: 14
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 3
     commit: 14
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 8
     mergedPR: 27
     openPR: 2
@@ -46,7 +46,7 @@ recent:
     openIssue: 3
     commit: 28
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 11
     mergedPR: 58
     openPR: 4
@@ -54,23 +54,23 @@ recent:
     openIssue: 6
     commit: 47
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 16
-    mergedPR: 138
+    mergedPR: 134
     openPR: 4
     closedIssue: 7
     openIssue: 9
     commit: 137
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 39
-    mergedPR: 233
+    mergedPR: 230
     openPR: 4
     closedIssue: 19
     openIssue: 11
     commit: 237
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 74
     mergedPR: 418
     openPR: 4
@@ -86,7 +86,7 @@ total:
   commit: 526
 ---
 path: /home/runner/.x-repo/github.com/Azure/co-op-translator
-collectedAt: 2026-12-13T14:34:06Z
+collectedAt: 2026-12-14T15:01:12Z
 loc:
   Python:
     code: 34147
@@ -154,7 +154,7 @@ total:
   blanks: 55714
   files: 1161
 ---
-date: "2026-12-12T11:48:55Z"
+date: "2026-12-14T04:52:17Z"
 repo:
   name: github.com/Azure/co-op-translator
   commit: ab199bba823ad050e0551f1aca54e80a49c90766
@@ -163,17 +163,25 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.2
 checks:
-  - name: Code-Review
-    score: 0
-    reason: Found 2/23 approved changesets -- score normalized to 0
-    details: null
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
+  - name: Code-Review
+    score: 0
+    reason: Found 2/23 approved changesets -- score normalized to 0
+    details: null
   - name: Maintained
     score: 10
-    reason: 30 commit(s) and 8 issue activity found in the last 90 days -- score normalized to 10
+    reason: 30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Token-Permissions
     score: 10
@@ -195,26 +203,24 @@ checks:
       - 'Info: found token with ''none'' permissions: .github/workflows/python-publish.yml:1'
       - 'Info: found token with ''none'' permissions: .github/workflows/scorecard.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: Security-Policy
-    score: 10
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: SECURITY.md:1'
-      - 'Info: Found linked content: SECURITY.md:1'
-      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
-      - 'Info: Found text in security policy: SECURITY.md:1'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
     details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Pinned-Dependencies
     score: 10
     reason: all dependencies are pinned
     details:
       - 'Info:  20 out of  20 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   7 out of   7 third-party GitHubAction dependencies pinned'
-      - 'Info:   7 out of   7 pipCommand dependencies pinned'
       - 'Info:   2 out of   2 containerImage dependencies pinned'
+      - 'Info:   7 out of   7 pipCommand dependencies pinned'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -225,9 +231,18 @@ checks:
     details:
       - 'Info: SAST configuration detected: CodeQL'
       - 'Info: all commits (28) are checked with a SAST tool'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: PythonAtherisFuzzer integration found: tests/fuzz/fuzz_metadata.py:5'
   - name: Vulnerabilities
     score: 10
     reason: 0 existing vulnerabilities detected
+    details: null
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
     details: null
   - name: Packaging
     score: 10
@@ -239,26 +254,11 @@ checks:
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: :0'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''main'''
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: PythonAtherisFuzzer integration found: tests/fuzz/fuzz_metadata.py:5'
   - name: CI-Tests
     score: 10
     reason: 28 out of 28 merged PRs checked by a CI test -- score normalized to 10

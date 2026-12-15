@@ -7,7 +7,7 @@ about:
   latestVersion: "1.10.8"
   latestRelease: "1.10.8"
   latestPrerelease: "1.9.6"
-  collectedAt: 2026-12-13T11:57:47Z
+  collectedAt: 2026-12-14T12:46:40Z
 timeline:
   created: 2014-05-01
   lastCommit: 2025-12-19
@@ -29,7 +29,7 @@ language:
 totalBytes: 954179
 recent:
   last30d:
-    since: 2026-11-13
+    since: 2026-11-14
     release: 0
     mergedPR: 0
     openPR: 1
@@ -37,7 +37,7 @@ recent:
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 0
     mergedPR: 0
     openPR: 1
@@ -45,7 +45,7 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 0
     mergedPR: 0
     openPR: 1
@@ -53,7 +53,7 @@ recent:
     openIssue: 1
     commit: 0
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 0
     mergedPR: 0
     openPR: 1
@@ -61,15 +61,15 @@ recent:
     openIssue: 2
     commit: 0
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 0
-    mergedPR: 1
+    mergedPR: 0
     openPR: 1
-    closedIssue: 1
+    closedIssue: 0
     openIssue: 4
     commit: 0
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 0
     mergedPR: 4
     openPR: 2
@@ -85,7 +85,7 @@ total:
   commit: 1307
 ---
 path: /home/runner/.x-repo/github.com/ebassi/graphene
-collectedAt: 2026-12-13T11:57:49Z
+collectedAt: 2026-12-14T12:46:40Z
 loc:
   C:
     code: 11991
@@ -138,7 +138,7 @@ total:
   blanks: 3913
   files: 95
 ---
-date: "2026-11-30"
+date: "2026-12-14"
 repo:
   name: github.com/ebassi/graphene
   commit: 98173e59a3d80d3dd5ad6e4eaab919b4649ac7e5
@@ -147,9 +147,9 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 2.2
 checks:
-  - name: Dangerous-Workflow
+  - name: Token-Permissions
     score: -1
-    reason: no workflows found
+    reason: No tokens found
     details: null
   - name: Maintained
     score: 0
@@ -164,9 +164,9 @@ checks:
     score: 2
     reason: Found 2/8 approved changesets -- score normalized to 2
     details: null
-  - name: Token-Permissions
+  - name: Dangerous-Workflow
     score: -1
-    reason: No tokens found
+    reason: no workflows found
     details: null
   - name: Binary-Artifacts
     score: 10
@@ -188,17 +188,21 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 9
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE.txt:0'
       - 'Warn: project license file does not contain an FSF or OSI license.'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -215,10 +219,6 @@ checks:
       - 'Warn: release artifact 1.10.4 does not have provenance: https://api.github.com/repos/ebassi/graphene/releases/37831741'
       - 'Warn: release artifact 1.10.2 does not have provenance: https://api.github.com/repos/ebassi/graphene/releases/27790703'
       - 'Warn: release artifact 1.10.0 does not have provenance: https://api.github.com/repos/ebassi/graphene/releases/19835695'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0

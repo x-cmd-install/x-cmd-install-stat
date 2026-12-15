@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.21.1"
   latestRelease: "v1.21.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-13T14:11:18Z
+  collectedAt: 2026-12-14T16:17:15Z
 timeline:
   created: 2015-12-15
   lastCommit: 2026-12-04
@@ -29,7 +29,7 @@ language:
 totalBytes: 162760
 recent:
   last30d:
-    since: 2026-11-13
+    since: 2026-11-14
     release: 1
     mergedPR: 1
     openPR: 0
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 3
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 3
     mergedPR: 1
     openPR: 0
@@ -45,7 +45,7 @@ recent:
     openIssue: 0
     commit: 19
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 3
     mergedPR: 1
     openPR: 0
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 19
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 4
     mergedPR: 1
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 24
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 5
     mergedPR: 1
     openPR: 0
@@ -69,7 +69,7 @@ recent:
     openIssue: 1
     commit: 26
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 10
     mergedPR: 2
     openPR: 0
@@ -85,7 +85,7 @@ total:
   commit: 770
 ---
 path: /home/runner/.x-repo/github.com/zimfw/zimfw
-collectedAt: 2026-12-13T14:11:20Z
+collectedAt: 2026-12-14T16:17:15Z
 loc:
   RubyHtml:
     code: 1178
@@ -118,27 +118,35 @@ total:
   blanks: 244
   files: 35
 ---
-date: "2026-11-30"
+date: "2026-12-14"
 repo:
   name: github.com/zimfw/zimfw
-  commit: b892020d091f0a6ccb5cc91cff870169063bf975
+  commit: f6a7d2c555639be5bf18c28784a28dda896a58b9
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.8
 checks:
-  - name: Code-Review
-    score: 0
-    reason: Found 0/30 approved changesets -- score normalized to 0
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Code-Review
+    score: 0
+    reason: Found 1/30 approved changesets -- score normalized to 0
+    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 19 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
     details: null
   - name: Token-Permissions
     score: 0
@@ -146,19 +154,6 @@ checks:
     details:
       - 'Warn: no topLevel permission defined: .github/workflows/main.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: Maintained
-    score: 10
-    reason: 17 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
-  - name: SAST
-    score: 0
-    reason: no SAST tool detected
-    details:
-      - 'Warn: no pull requests merged into dev branch'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -168,24 +163,20 @@ checks:
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
-  - name: Pinned-Dependencies
-    score: 0
-    reason: dependency not pinned by hash detected -- score normalized to 0
-    details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yml:8: update your workflow using https://app.stepsecurity.io/secureworkflow/zimfw/zimfw/main.yml/master?enable=pin'
-      - 'Warn: containerImage not pinned by hash: .github/action/Dockerfile:1: pin your Docker image by updating alpine:latest to alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf'
-      - 'Info:   0 out of   1 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   0 out of   1 containerImage dependencies pinned'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
+  - name: Pinned-Dependencies
+    score: 0
+    reason: dependency not pinned by hash detected -- score normalized to 0
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/main.yml:8: update your workflow using https://app.stepsecurity.io/secureworkflow/zimfw/zimfw/main.yml/master?enable=pin'
+      - 'Warn: containerImage not pinned by hash: .github/action/Dockerfile:1: pin your Docker image by updating alpine:latest to alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc'
+      - 'Info:   0 out of   1 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   1 containerImage dependencies pinned'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -205,6 +196,10 @@ checks:
       - 'Warn: release artifact v1.20.2 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/428581863'
       - 'Warn: release artifact v1.20.1 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/371451364'
       - 'Warn: release artifact v1.20.0 does not have provenance: https://api.github.com/repos/zimfw/zimfw/releases/271759411'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Security-Policy
     score: 0
     reason: security policy file not detected
@@ -213,5 +208,10 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 1 are checked with a SAST tool'
 ---
-{"id":448686817,"author":{"login":"ericbn","id":4120606,"node_id":"MDQ6VXNlcjQxMjA2MDY=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAty-ac4avmrh","tag_name":"v1.21.1","target_commitish":"master","name":"v1.21.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-17T13:30:38Z","updated_at":"2026-11-17T13:42:38Z","published_at":"2026-11-17T13:42:38Z","assets":[{"id":759224271,"node_id":"RA_kwDOAty-ac4tQNfP","name":"zimfw.zsh","label":null,"uploader":{"login":"ericbn","id":4120606,"node_id":"MDQ6VXNlcjQxMjA2MDY=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":53778,"digest":"sha256:486a3b5a6659a0eb3737f518ddd8686bbef70600582f364b7265df60a56d0e93","download_count":5574,"created_at":"2026-11-17T13:42:22Z","updated_at":"2026-11-17T13:42:24Z"},{"id":759224480,"node_id":"RA_kwDOAty-ac4tQNig","name":"zimfw.zsh.gz","label":null,"uploader":{"login":"ericbn","id":4120606,"node_id":"MDQ6VXNlcjQxMjA2MDY=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gzip","state":"uploaded","size":13899,"digest":"sha256:36c29725e0d915ee3c737169047cdc2ef95061e938cc1f12116a995af8476405","download_count":6712,"created_at":"2026-11-17T13:42:26Z","updated_at":"2026-11-17T13:42:27Z"}],"body":"### Fixed\r\n- Glob used by `compile` action, which didn't work on the Zsh s390x port for Debian.\r\n"}
+{"id":448686817,"author":{"login":"ericbn","id":4120606,"node_id":"MDQ6VXNlcjQxMjA2MDY=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAty-ac4avmrh","tag_name":"v1.21.1","target_commitish":"master","name":"v1.21.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-17T13:30:38Z","updated_at":"2026-11-17T13:42:38Z","published_at":"2026-11-17T13:42:38Z","assets":[{"id":759224271,"node_id":"RA_kwDOAty-ac4tQNfP","name":"zimfw.zsh","label":null,"uploader":{"login":"ericbn","id":4120606,"node_id":"MDQ6VXNlcjQxMjA2MDY=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":53778,"digest":"sha256:486a3b5a6659a0eb3737f518ddd8686bbef70600582f364b7265df60a56d0e93","download_count":5862,"created_at":"2026-11-17T13:42:22Z","updated_at":"2026-11-17T13:42:24Z"},{"id":759224480,"node_id":"RA_kwDOAty-ac4tQNig","name":"zimfw.zsh.gz","label":null,"uploader":{"login":"ericbn","id":4120606,"node_id":"MDQ6VXNlcjQxMjA2MDY=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gzip","state":"uploaded","size":13899,"digest":"sha256:36c29725e0d915ee3c737169047cdc2ef95061e938cc1f12116a995af8476405","download_count":7020,"created_at":"2026-11-17T13:42:26Z","updated_at":"2026-11-17T13:42:27Z"}],"body":"### Fixed\r\n- Glob used by `compile` action, which didn't work on the Zsh s390x port for Debian.\r\n"}

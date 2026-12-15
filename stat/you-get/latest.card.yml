@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.4.1743"
   latestRelease: "v0.4.1743"
   latestPrerelease: ""
-  collectedAt: 2026-12-13T14:19:53Z
+  collectedAt: 2026-12-14T15:41:07Z
 timeline:
   created: 2012-08-20
   lastCommit: 2025-04-27
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2025-01-04
   lastPrerelease: 
 popularity:
-  star: 56841
+  star: 56840
   watcher: 1340
-  fork: 9625
+  fork: 9623
   release: 123
   contributor: 225
   pullRequest: 1091
@@ -29,7 +29,7 @@ language:
 totalBytes: 556536
 recent:
   last30d:
-    since: 2026-11-13
+    since: 2026-11-14
     release: 0
     mergedPR: 0
     openPR: 0
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-14
+    since: 2026-10-15
     release: 0
     mergedPR: 0
     openPR: 0
@@ -45,7 +45,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-14
+    since: 2026-09-15
     release: 0
     mergedPR: 0
     openPR: 1
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-16
+    since: 2026-06-17
     release: 0
     mergedPR: 0
     openPR: 2
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-18
+    since: 2025-12-19
     release: 0
     mergedPR: 0
     openPR: 4
@@ -69,7 +69,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-23
+    since: 2024-12-24
     release: 1
     mergedPR: 0
     openPR: 12
@@ -85,7 +85,7 @@ total:
   commit: 2600
 ---
 path: /home/runner/.x-repo/github.com/soimort/you-get
-collectedAt: 2026-12-13T14:19:53Z
+collectedAt: 2026-12-14T15:41:08Z
 loc:
   Python:
     code: 11381
@@ -138,7 +138,7 @@ total:
   blanks: 2743
   files: 137
 ---
-date: "2026-11-23"
+date: "2026-12-14"
 repo:
   name: github.com/soimort/you-get
   commit: 049548f3f3f35e67ba8d3181c71fdc71d11cf260
@@ -147,25 +147,18 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4.3
 checks:
+  - name: Maintained
+    score: 0
+    reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+    details: null
   - name: Code-Review
     score: 1
     reason: Found 4/27 approved changesets -- score normalized to 1
     details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
-  - name: Token-Permissions
-    score: 0
-    reason: detected GitHub workflow tokens with excessive permissions
-    details:
-      - 'Warn: no topLevel permission defined: .github/workflows/python-package.yml:1'
-      - 'Info: no jobLevel write permissions found'
   - name: Security-Policy
     score: 9
     reason: security policy file detected
@@ -174,10 +167,17 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Maintained
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Token-Permissions
     score: 0
-    reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-    details: null
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Warn: no topLevel permission defined: .github/workflows/python-package.yml:1'
+      - 'Info: no jobLevel write permissions found'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -191,6 +191,12 @@ checks:
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
+  - name: License
+    score: 9
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE.txt:0'
+      - 'Warn: project license file does not contain an FSF or OSI license.'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -206,12 +212,6 @@ checks:
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
-  - name: License
-    score: 9
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE.txt:0'
-      - 'Warn: project license file does not contain an FSF or OSI license.'
   - name: Signed-Releases
     score: 8
     reason: 5 out of the last 5 releases have a total of 5 signed artifacts.
