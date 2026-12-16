@@ -7,7 +7,7 @@ about:
   latestVersion: "2026.11"
   latestRelease: "2026.11"
   latestPrerelease: ""
-  collectedAt: 2026-12-15T18:59:35Z
+  collectedAt: 2026-12-16T11:24:18Z
 timeline:
   created: 2017-05-17
   lastCommit: 2026-12-14
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-30
   lastPrerelease: 
 popularity:
-  star: 57961
+  star: 57981
   watcher: 793
-  fork: 11935
+  fork: 11939
   release: 120
   contributor: 348
-  pullRequest: 7983
+  pullRequest: 7988
   issue: 5698
 language:
   Python: 5627325
@@ -34,31 +34,31 @@ language:
 totalBytes: 5709370
 recent:
   last30d:
-    since: 2026-11-15
+    since: 2026-11-16
     release: 1
-    mergedPR: 43
+    mergedPR: 36
     openPR: 2
     closedIssue: 6
     openIssue: 1
     commit: 169
   last60d:
-    since: 2026-10-16
+    since: 2026-10-17
     release: 2
-    mergedPR: 98
+    mergedPR: 97
     openPR: 2
-    closedIssue: 21
+    closedIssue: 20
     openIssue: 1
     commit: 371
   last90d:
-    since: 2026-09-16
+    since: 2026-09-17
     release: 3
-    mergedPR: 161
+    mergedPR: 160
     openPR: 2
-    closedIssue: 40
+    closedIssue: 39
     openIssue: 2
     commit: 698
   last180d:
-    since: 2026-06-18
+    since: 2026-06-19
     release: 6
     mergedPR: 354
     openPR: 2
@@ -66,21 +66,21 @@ recent:
     openIssue: 2
     commit: 1583
   last360d:
-    since: 2025-12-20
+    since: 2025-12-21
     release: 13
     mergedPR: 739
     openPR: 3
-    closedIssue: 224
+    closedIssue: 223
     openIssue: 2
     commit: 3341
   last720d:
-    since: 2024-12-25
+    since: 2024-12-26
     release: 29
-    mergedPR: 1461
+    mergedPR: 1459
     openPR: 3
-    closedIssue: 827
+    closedIssue: 823
     openIssue: 2
-    commit: 6381
+    commit: 6375
 total:
   release: 120
   mergedPR: 6910
@@ -90,7 +90,7 @@ total:
   commit: 33593
 ---
 path: /home/runner/.x-repo/github.com/freqtrade/freqtrade
-collectedAt: 2026-12-15T19:00:07Z
+collectedAt: 2026-12-16T11:24:53Z
 loc:
   Json:
     code: 134372
@@ -306,4 +306,4 @@ checks:
     details:
       - 'Info: all commits (29) are checked with a SAST tool'
 ---
-{"id":463782540,"author":{"login":"xmatthias","id":5024695,"node_id":"MDQ6VXNlcjUwMjQ2OTU=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBXYo-M4bpMKM","tag_name":"2026.11","target_commitish":"stable","name":"2026.11","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-30T18:28:30Z","updated_at":"2026-11-30T18:34:08Z","published_at":"2026-11-30T18:34:08Z","assets":[],"body":"# Highlighted changes\r\n\r\n- Allow Consumers to request full dataframes from Producers (needs both producer and consumer to be updated).\r\n- FreqUI:\r\n    - Improved profit distribution chart.\r\n    - Completely reworked Backtesting view.\r\n    - Improved Pairlist Generation layout behavior.\r\n    - Live chart after Pairlist Generation, allowing to inspect the new pairlist pairs immediately.\r\n- Drop pre-built armv7 image.\r\n- Ensure minimum pandas version is 3.0.\r\n- RemotePairList and FreqAI security - constrain local files to be be within `user_data` directory.\r\n- Automated release process.\r\n- Telegram - `/mix_tags` profit_ratio calculation corrected.\r\n\r\n### Sponsors\r\n\r\nYou can sponsor the work on freqtrade via the following links:\r\n\r\n- froggleston (FTUI) https://github.com/sponsors/froggleston/\r\n- robcaulk (freqAI) https://github.com/sponsors/robcaulk/\r\n- xmatthias (freqtrade and freqUI): https://github.com/sponsors/xmatthias/\r\n\r\n## New Contributors\r\n* @aligundogar made their first contribution in https://github.com/freqtrade/freqtrade/pull/13738\r\n* @SneejooK made their first contribution in https://github.com/freqtrade/freqtrade/pull/13743\r\n* @Amadeus-22 made their first contribution in https://github.com/freqtrade/freqtrade/pull/13783\r\n\r\n## How to update\r\n\r\nAs always, you can update your bot using one of the following commands:\r\n\r\n### docker-compose\r\n\r\n```bash\r\ndocker-compose pull\r\ndocker-compose up -d\r\n```\r\n\r\n### Installation via setup script\r\n\r\n``` bash\r\n# Deactivate venv and run \r\n./setup.sh --update\r\n```\r\n\r\n### Plain native installation\r\n\r\n``` bash\r\ngit pull\r\npip install -U -r requirements.txt\r\n```\r\n\r\n<details>\r\n<summary>Expand full changelog</summary>\r\n\r\n```\r\n9a95c547f chore: bump version to 2026.11\r\n9f0270e5a chore(ci): clean up after yourself after failed release PR creations\r\n32691c20d feat: clean up the new_release branch after a release\r\ne00d3d5ad docs: update documentation for new release process\r\n4d3d526f9 feat: automatically create a release\r\nd445d3d71 feat: add release PR CI\r\ne7408a6d1 test: improve test coverage for price_to_precision\r\nb74f87764 fix: edge-case rounding error in price_to_precision\r\n9b5b3972e fix: remove dependency on Decimal module\r\n25728f736 test: increase test coverage of price_to_precision\r\n68b3ae418 fix: properly capture futures balances in backtesting\r\ne191b543f fix: avoid config pollution in webserver backtests\r\nd2570bb6e chore: update binance leverage tiers\r\n590cb97a1 fix: evict backtest cache if startup-candles change\r\na71068807 chore: add IB to known bad exchanges\r\n222b275e9 chore: simplify trade_parallelism fix\r\ncb39e6321 fix: edge-case with 7d candles\r\ne1c002deb fix: also fix  trade_parallelism weekly labels\r\ne6574ad93 fix: label weekly trades_to_ohlcv candles by their open date\r\n4d341c149 chore(deps): update dependency ccxt to v4.5.94\r\n263939eb8 chore(deps): update python non-major dependencies\r\n685d0790b chore(deps): update dependency pytest-asyncio to v1.5.0\r\n9e0e014d4 chore(deps): update ruff to v0.17.5\r\nf2a6aff01 chore(deps): update dependency ccxt to v4.5.93\r\n464f56757 chore(deps): update peter-evans/create-pull-request action to v8.1.3\r\na025e7fb3 chore: improved schema description for ccxt_config\r\n14d0cc585 chore: update binance leverage tiers\r\nb23d6083d chore(deps): update peter-evans/create-pull-request action to v8.1.2\r\n734749243 fix: SIM102 - collapse elif branch\r\nd5d690887 chore(deps): update python non-major dependencies\r\n1485dc295 chore(deps): update dependency pymdown-extensions to v13\r\nea2bd800b chore(deps): update dependency cachetools to v8\r\nee48abdbc chore(deps): update pre-commit hook woodruffw/zizmor-pre-commit to v1.32.0\r\n9b0848385 chore(deps): update github-actions non-major dependencies\r\n7e0ade8e8 chore(deps): update ruff to v0.17.4\r\n6838da276 chore(deps): update pre-commit hook types-python-dateutil to v2.9.0.20261104\r\nb6d30da09 chore: remove pyarrow custom renovate group\r\n791e8e958 test: add tests for new model-directory rejections\r\n36f753b8e fix: model directory escape through model identifier\r\n53415b500 doc: update RemotePairList new behavior\r\n1e97c3f34 test: add remotepairlist exploit tests\r\nef0be40b2 fix: ensure pairlist files are within the userdata directory\r\ne4c80b773 fix: entry/exit analysis shouldn't duplicate rows on duplicate trades.\r\nee877ac1d chore: update binance leverage tiers\r\n227997806 test: add orderbook_depth = None testcase\r\n53eedd747 chore: treat torch minor releases as big releases\r\n6652f4ec8 chore(deps): update dependency python-dateutil to v4\r\n0ad4e6321 chore(deps): update mypy to v2.4.1\r\n1da89e31b chore(deps): update python non-major dependencies\r\n9b14cd5ff chore: shorten comment, fold depth check into existing unwatch test\r\n431a6cb05 chore(deps): update python non-major dev dependencies\r\naecfa3923 chore(deps): update ruff to v0.17.3\r\nad7c6dd14 chore(deps): update freqai dependencies\r\ne8d02549f chore(deps): update dependency ta-lib to v0.8.3\r\nae4e90be5 chore(deps): update dependency ccxt to v4.5.92\r\n969f6aa80 chore(deps): update astral-sh/setup-uv action to v10.3.3\r\n0dd349431 chore: install httpx2 for better testing\r\nfc99c1c6d chore: remove deprecated XGBRFRegressor and Classifier\r\n51b5157bb test: add test-cases for force-exit with open orders\r\n7bf6df661 fix: improve force-exit behavior\r\n4f836e63e fix: align DecimalParameter and SKDecimal parameter rounding\r\ne51444c93 fix: unwatch orderbook with the subscribed depth\r\n967d82514 chore: update binance leverage tiers\r\n34696788b fix: exit with code 2 on ConfigurationError\r\n7d9717cdf chore: cleanup gitignore\r\n28240889f chore(renovate): remove specific armhf renovate section\r\n7bb37ec64 docs: add note about removed armhf images\r\n7175e2b71 chore: remove armhf image build\r\n0a0ff5465 fix: don't fill string columns with integers\r\n7dfa9cf2b fix: deprecation warning for pandas4\r\n398a3a565 chore: bump pandas min-version to 3.0\r\n75609bf9d fix: further pandas deprecations\r\nec8e507d5 fix: remove deprecated pandas assignment\r\n94014ba76 fix: dayofweek -> day_of_week\r\n2e2d48b58 fix: pandas deprecated inplace=True\r\n31b938d13 test: fix hyperopt-list test\r\n4dfbbcb4f fix: pandas 3.1.0 will require\r\nd65fb5752 chore(deps): update python non-major dependencies\r\ne8ad6c186 chore: revert pandas to 3.0.x for now\r\n20ce409fe chore(deps): update dependency python-dateutil to v3\r\n9b7ae5e7c chore(deps): update github-actions non-major dependencies\r\n29ed9cb56 chore(deps): update ruff to v0.17.2\r\nb2fc703ce chore(deps): update python non-major dev dependencies\r\nf52370131 chore(deps): update python non-major dependencies\r\nf26f8db7e chore(deps): update dependency ccxt to v4.5.91\r\n5afe7ee53 docs: update telegram docs for mix_tags\r\n12f7ac79a test: adapt tests to new logic\r\n10c36a439 fix: profit_ratio in mix_tags shouldn't sum\r\neea497b88 fix: improve resilience of generic_performance_query\r\nd70a1c8aa test: add test for message broadcaster (full df)\r\n36a743546 test: Add test for initial_request logic\r\n5acf4d75f fet: add full_analyzed_df to consumer\r\na65970309 feat: implement full_analyzed_df for producers\r\nbfe300ca3 chore: fix version spacing\r\n3463c5e30 chore: improve pypi classifiers\r\nfbf32a063 chore: update project urls for pypi publish\r\n7fea5ea24 fix: hyperliquid filled for partial orders\r\n693d246ac chore: bump version to 2026.11-dev\r\n```\r\n\r\n</details>\r\n","reactions":{"total_count":2,"+1":2,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":3}
+{"id":463782540,"author":{"login":"xmatthias","id":5024695,"node_id":"MDQ6VXNlcjUwMjQ2OTU=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBXYo-M4bpMKM","tag_name":"2026.11","target_commitish":"stable","name":"2026.11","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-30T18:28:30Z","updated_at":"2026-11-30T18:34:08Z","published_at":"2026-11-30T18:34:08Z","assets":[],"body":"# Highlighted changes\r\n\r\n- Allow Consumers to request full dataframes from Producers (needs both producer and consumer to be updated).\r\n- FreqUI:\r\n    - Improved profit distribution chart.\r\n    - Completely reworked Backtesting view.\r\n    - Improved Pairlist Generation layout behavior.\r\n    - Live chart after Pairlist Generation, allowing to inspect the new pairlist pairs immediately.\r\n- Drop pre-built armv7 image.\r\n- Ensure minimum pandas version is 3.0.\r\n- RemotePairList and FreqAI security - constrain local files to be be within `user_data` directory.\r\n- Automated release process.\r\n- Telegram - `/mix_tags` profit_ratio calculation corrected.\r\n\r\n### Sponsors\r\n\r\nYou can sponsor the work on freqtrade via the following links:\r\n\r\n- froggleston (FTUI) https://github.com/sponsors/froggleston/\r\n- robcaulk (freqAI) https://github.com/sponsors/robcaulk/\r\n- xmatthias (freqtrade and freqUI): https://github.com/sponsors/xmatthias/\r\n\r\n## New Contributors\r\n* @aligundogar made their first contribution in https://github.com/freqtrade/freqtrade/pull/13738\r\n* @SneejooK made their first contribution in https://github.com/freqtrade/freqtrade/pull/13743\r\n* @Amadeus-22 made their first contribution in https://github.com/freqtrade/freqtrade/pull/13783\r\n\r\n## How to update\r\n\r\nAs always, you can update your bot using one of the following commands:\r\n\r\n### docker-compose\r\n\r\n```bash\r\ndocker-compose pull\r\ndocker-compose up -d\r\n```\r\n\r\n### Installation via setup script\r\n\r\n``` bash\r\n# Deactivate venv and run \r\n./setup.sh --update\r\n```\r\n\r\n### Plain native installation\r\n\r\n``` bash\r\ngit pull\r\npip install -U -r requirements.txt\r\n```\r\n\r\n<details>\r\n<summary>Expand full changelog</summary>\r\n\r\n```\r\n9a95c547f chore: bump version to 2026.11\r\n9f0270e5a chore(ci): clean up after yourself after failed release PR creations\r\n32691c20d feat: clean up the new_release branch after a release\r\ne00d3d5ad docs: update documentation for new release process\r\n4d3d526f9 feat: automatically create a release\r\nd445d3d71 feat: add release PR CI\r\ne7408a6d1 test: improve test coverage for price_to_precision\r\nb74f87764 fix: edge-case rounding error in price_to_precision\r\n9b5b3972e fix: remove dependency on Decimal module\r\n25728f736 test: increase test coverage of price_to_precision\r\n68b3ae418 fix: properly capture futures balances in backtesting\r\ne191b543f fix: avoid config pollution in webserver backtests\r\nd2570bb6e chore: update binance leverage tiers\r\n590cb97a1 fix: evict backtest cache if startup-candles change\r\na71068807 chore: add IB to known bad exchanges\r\n222b275e9 chore: simplify trade_parallelism fix\r\ncb39e6321 fix: edge-case with 7d candles\r\ne1c002deb fix: also fix  trade_parallelism weekly labels\r\ne6574ad93 fix: label weekly trades_to_ohlcv candles by their open date\r\n4d341c149 chore(deps): update dependency ccxt to v4.5.94\r\n263939eb8 chore(deps): update python non-major dependencies\r\n685d0790b chore(deps): update dependency pytest-asyncio to v1.5.0\r\n9e0e014d4 chore(deps): update ruff to v0.17.5\r\nf2a6aff01 chore(deps): update dependency ccxt to v4.5.93\r\n464f56757 chore(deps): update peter-evans/create-pull-request action to v8.1.3\r\na025e7fb3 chore: improved schema description for ccxt_config\r\n14d0cc585 chore: update binance leverage tiers\r\nb23d6083d chore(deps): update peter-evans/create-pull-request action to v8.1.2\r\n734749243 fix: SIM102 - collapse elif branch\r\nd5d690887 chore(deps): update python non-major dependencies\r\n1485dc295 chore(deps): update dependency pymdown-extensions to v13\r\nea2bd800b chore(deps): update dependency cachetools to v8\r\nee48abdbc chore(deps): update pre-commit hook woodruffw/zizmor-pre-commit to v1.32.0\r\n9b0848385 chore(deps): update github-actions non-major dependencies\r\n7e0ade8e8 chore(deps): update ruff to v0.17.4\r\n6838da276 chore(deps): update pre-commit hook types-python-dateutil to v2.9.0.20261104\r\nb6d30da09 chore: remove pyarrow custom renovate group\r\n791e8e958 test: add tests for new model-directory rejections\r\n36f753b8e fix: model directory escape through model identifier\r\n53415b500 doc: update RemotePairList new behavior\r\n1e97c3f34 test: add remotepairlist exploit tests\r\nef0be40b2 fix: ensure pairlist files are within the userdata directory\r\ne4c80b773 fix: entry/exit analysis shouldn't duplicate rows on duplicate trades.\r\nee877ac1d chore: update binance leverage tiers\r\n227997806 test: add orderbook_depth = None testcase\r\n53eedd747 chore: treat torch minor releases as big releases\r\n6652f4ec8 chore(deps): update dependency python-dateutil to v4\r\n0ad4e6321 chore(deps): update mypy to v2.4.1\r\n1da89e31b chore(deps): update python non-major dependencies\r\n9b14cd5ff chore: shorten comment, fold depth check into existing unwatch test\r\n431a6cb05 chore(deps): update python non-major dev dependencies\r\naecfa3923 chore(deps): update ruff to v0.17.3\r\nad7c6dd14 chore(deps): update freqai dependencies\r\ne8d02549f chore(deps): update dependency ta-lib to v0.8.3\r\nae4e90be5 chore(deps): update dependency ccxt to v4.5.92\r\n969f6aa80 chore(deps): update astral-sh/setup-uv action to v10.3.3\r\n0dd349431 chore: install httpx2 for better testing\r\nfc99c1c6d chore: remove deprecated XGBRFRegressor and Classifier\r\n51b5157bb test: add test-cases for force-exit with open orders\r\n7bf6df661 fix: improve force-exit behavior\r\n4f836e63e fix: align DecimalParameter and SKDecimal parameter rounding\r\ne51444c93 fix: unwatch orderbook with the subscribed depth\r\n967d82514 chore: update binance leverage tiers\r\n34696788b fix: exit with code 2 on ConfigurationError\r\n7d9717cdf chore: cleanup gitignore\r\n28240889f chore(renovate): remove specific armhf renovate section\r\n7bb37ec64 docs: add note about removed armhf images\r\n7175e2b71 chore: remove armhf image build\r\n0a0ff5465 fix: don't fill string columns with integers\r\n7dfa9cf2b fix: deprecation warning for pandas4\r\n398a3a565 chore: bump pandas min-version to 3.0\r\n75609bf9d fix: further pandas deprecations\r\nec8e507d5 fix: remove deprecated pandas assignment\r\n94014ba76 fix: dayofweek -> day_of_week\r\n2e2d48b58 fix: pandas deprecated inplace=True\r\n31b938d13 test: fix hyperopt-list test\r\n4dfbbcb4f fix: pandas 3.1.0 will require\r\nd65fb5752 chore(deps): update python non-major dependencies\r\ne8ad6c186 chore: revert pandas to 3.0.x for now\r\n20ce409fe chore(deps): update dependency python-dateutil to v3\r\n9b7ae5e7c chore(deps): update github-actions non-major dependencies\r\n29ed9cb56 chore(deps): update ruff to v0.17.2\r\nb2fc703ce chore(deps): update python non-major dev dependencies\r\nf52370131 chore(deps): update python non-major dependencies\r\nf26f8db7e chore(deps): update dependency ccxt to v4.5.91\r\n5afe7ee53 docs: update telegram docs for mix_tags\r\n12f7ac79a test: adapt tests to new logic\r\n10c36a439 fix: profit_ratio in mix_tags shouldn't sum\r\neea497b88 fix: improve resilience of generic_performance_query\r\nd70a1c8aa test: add test for message broadcaster (full df)\r\n36a743546 test: Add test for initial_request logic\r\n5acf4d75f fet: add full_analyzed_df to consumer\r\na65970309 feat: implement full_analyzed_df for producers\r\nbfe300ca3 chore: fix version spacing\r\n3463c5e30 chore: improve pypi classifiers\r\nfbf32a063 chore: update project urls for pypi publish\r\n7fea5ea24 fix: hyperliquid filled for partial orders\r\n693d246ac chore: bump version to 2026.11-dev\r\n```\r\n\r\n</details>\r\n","reactions":{"total_count":3,"+1":3,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":3}
