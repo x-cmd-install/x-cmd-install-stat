@@ -2,12 +2,12 @@ about:
   description: "Package manager based on libdnf and libsolv. Replaces YUM."
   license: GPL-2.0
   homepage: 
-  head: ebc64c1
+  head: 8b68b9c
   archived: false
   latestVersion: "4.25.0"
   latestRelease: "4.25.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-14T14:06:03Z
+  collectedAt: 2026-12-15T20:12:37Z
 timeline:
   created: 2012-03-09
   lastCommit: 2026-12-14
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-14
   lastPrerelease: 
 popularity:
-  star: 1384
+  star: 1385
   watcher: 58
   fork: 429
   release: 39
@@ -30,63 +30,63 @@ language:
 totalBytes: 1650822
 recent:
   last30d:
-    since: 2026-11-14
+    since: 2026-11-15
     release: 1
-    mergedPR: 6
-    openPR: 2
+    mergedPR: 7
+    openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 2
+    commit: 3
   last60d:
-    since: 2026-10-15
-    release: 1
-    mergedPR: 10
-    openPR: 2
-    closedIssue: 2
-    openIssue: 2
-    commit: 6
-  last90d:
-    since: 2026-09-15
+    since: 2026-10-16
     release: 1
     mergedPR: 11
-    openPR: 2
+    openPR: 1
     closedIssue: 2
     openIssue: 2
-    commit: 11
-  last180d:
-    since: 2026-06-17
+    commit: 7
+  last90d:
+    since: 2026-09-16
     release: 1
-    mergedPR: 21
-    openPR: 2
+    mergedPR: 12
+    openPR: 1
+    closedIssue: 2
+    openIssue: 2
+    commit: 12
+  last180d:
+    since: 2026-06-18
+    release: 1
+    mergedPR: 22
+    openPR: 1
     closedIssue: 8
     openIssue: 2
-    commit: 18
+    commit: 19
   last360d:
-    since: 2025-12-19
+    since: 2025-12-20
     release: 1
-    mergedPR: 53
-    openPR: 5
+    mergedPR: 54
+    openPR: 4
     closedIssue: 12
     openIssue: 7
-    commit: 41
+    commit: 42
   last720d:
-    since: 2024-12-24
+    since: 2024-12-25
     release: 3
-    mergedPR: 106
-    openPR: 7
+    mergedPR: 107
+    openPR: 6
     closedIssue: 40
     openIssue: 14
-    commit: 111
+    commit: 112
 total:
   release: 39
-  mergedPR: 1086
-  openPR: 15
+  mergedPR: 1087
+  openPR: 14
   closedIssue: 156
   openIssue: 47
-  commit: 9813
+  commit: 9814
 ---
 path: /home/runner/.x-repo/github.com/rpm-software-management/dnf
-collectedAt: 2026-12-14T14:06:11Z
+collectedAt: 2026-12-15T20:12:47Z
 loc:
   Python:
     code: 31219
@@ -375,4 +375,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 30 are checked with a SAST tool'
 ---
-{"id":481354736,"author":{"login":"kontura","id":16435876,"node_id":"MDQ6VXNlcjE2NDM1ODc2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOADgHZc4csOPw","tag_name":"4.25.0","target_commitish":"master","name":"4.25.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-14T09:10:33Z","updated_at":"2026-12-14T09:12:43Z","published_at":"2026-12-14T09:12:43Z","assets":[],"body":"Enhancements:\r\n\r\n- DNF now recognizes Elbrus2000 architectures (e2k, e2kv4, e2kv5, and e2kv6)\r\n  and maps them to \"e2k\" base architecture.\r\n- Access control list is preserved when rotating log files.\r\n- DNF release notes are packaged now as a documentation.\r\n- CMakeLists.txt: Allow overriding PYTHON_INSTALL_DIR\r\n- Add '--noplugins' tsflag config value\r\n- repoinfo/repolist -v: print number of nevra unique packages\r\n- automatic: Add systemd inhibitor lock\r\n- Add `FileLock` for read/write and blocking/non blocking locks\r\n- Add clean command lock demand\r\n- Configure `demands.clean_command_lock` for commands that need it\r\n- Import keys allowed by auto_import_local_keys without asking\r\n\r\nChanges:\r\n- doc: use FIND_PROGRAM for sphinx binary instead of hardcoding for Python3\r\n- doc: link to GitHub\r\n- autoremove: warn and skip dangling protected dependencies\r\n- rpmkeys: Ignore untrusted signatures if there is trusted one\r\n- Documenting dnf updateinfo subcommands\r\n- doc: fix poorly formatted Python examples in use_cases.rst\r\n- doc: Document filtering update advisories with modularity\r\n- RepoReader: disclose ConfigError\r\n- Docs: Link dnf-automatic boolean options to boolean type\r\n- Docs: Fix makecache metadata refresh description\r\n\r\nBug fixes:\r\n\r\n- GPL-2.0 license text and disclaimers were updated to the current Free\r\n  Software Foundation's wording, replacing the invalid postal address.\r\n- Overlong dnf-bootc package description was wrapped.\r\n- bootc: unlock only if /usr is read-only\r\n- Fix unconditional result overwrite in GPG signature check for untrusted keys\r\n- history info: Fix Persistence display for interval queries\r\n- bootc: Call make_writable when DeploymentUnlockedState.TRANSIENT\r\n- Fix pattern to remove temp metadata files during cleanup\r\n- Fix remote packages not copied to destdir in download_packages\r\n- Fix delta RPM wasted percentage calculation to use expected full size as base\r\n- Don't prepend installroot to cachedir when set from commandline\r\n- repolist: Format number of unique packages consistently\r\n- comps: Do not record an already installed group\r\n- util: detect bootc systems by probing bootc status\r\n\r\nInternal changes:\r\n- fix: correct typos in source code, documentation, and tests\r\n- Don't use spec defined version if it contains '^'\r\n- Amend os.walk list for test_clean.py.\r\n- ConfigureTest: use writable installroot\r\n- tests: use installroot for fake root tests\r\n- Require libdnf >= 0.77.0 with `auto_import_local_keys` option\r\n- Add new test for Base._sig_check_pkg()"}
+{"id":481354736,"author":{"login":"kontura","id":16435876,"node_id":"MDQ6VXNlcjE2NDM1ODc2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOADgHZc4csOPw","tag_name":"4.25.0","target_commitish":"master","name":"4.25.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-14T09:10:33Z","updated_at":"2026-12-14T09:12:43Z","published_at":"2026-12-14T09:12:43Z","assets":[],"body":"Enhancements:\r\n\r\n- DNF now recognizes Elbrus2000 architectures (e2k, e2kv4, e2kv5, and e2kv6)\r\n  and maps them to \"e2k\" base architecture.\r\n- Access control list is preserved when rotating log files.\r\n- DNF release notes are packaged now as a documentation.\r\n- CMakeLists.txt: Allow overriding PYTHON_INSTALL_DIR\r\n- Add '--noplugins' tsflag config value\r\n- repoinfo/repolist -v: print number of nevra unique packages\r\n- automatic: Add systemd inhibitor lock\r\n- Add `FileLock` for read/write and blocking/non blocking locks\r\n- Add clean command lock demand\r\n- Configure `demands.clean_command_lock` for commands that need it\r\n- Import keys allowed by auto_import_local_keys without asking\r\n\r\nChanges:\r\n- doc: use FIND_PROGRAM for sphinx binary instead of hardcoding for Python3\r\n- doc: link to GitHub\r\n- autoremove: warn and skip dangling protected dependencies\r\n- rpmkeys: Ignore untrusted signatures if there is trusted one\r\n- Documenting dnf updateinfo subcommands\r\n- doc: fix poorly formatted Python examples in use_cases.rst\r\n- doc: Document filtering update advisories with modularity\r\n- RepoReader: disclose ConfigError\r\n- Docs: Link dnf-automatic boolean options to boolean type\r\n- Docs: Fix makecache metadata refresh description\r\n\r\nBug fixes:\r\n\r\n- GPL-2.0 license text and disclaimers were updated to the current Free\r\n  Software Foundation's wording, replacing the invalid postal address.\r\n- Overlong dnf-bootc package description was wrapped.\r\n- bootc: unlock only if /usr is read-only\r\n- Fix unconditional result overwrite in GPG signature check for untrusted keys\r\n- history info: Fix Persistence display for interval queries\r\n- bootc: Call make_writable when DeploymentUnlockedState.TRANSIENT\r\n- Fix pattern to remove temp metadata files during cleanup\r\n- Fix remote packages not copied to destdir in download_packages\r\n- Fix delta RPM wasted percentage calculation to use expected full size as base\r\n- Don't prepend installroot to cachedir when set from commandline\r\n- repolist: Format number of unique packages consistently\r\n- comps: Do not record an already installed group\r\n- util: detect bootc systems by probing bootc status\r\n\r\nInternal changes:\r\n- fix: correct typos in source code, documentation, and tests\r\n- Don't use spec defined version if it contains '^'\r\n- Amend os.walk list for test_clean.py.\r\n- ConfigureTest: use writable installroot\r\n- tests: use installroot for fake root tests\r\n- Require libdnf >= 0.77.0 with `auto_import_local_keys` option\r\n- Add new test for Base._sig_check_pkg()","reactions":{"total_count":3,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":1}}

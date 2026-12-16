@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.5.24"
   latestRelease: "v0.5.24"
   latestPrerelease: ""
-  collectedAt: 2026-12-14T16:18:41Z
+  collectedAt: 2026-12-15T21:36:16Z
 timeline:
   created: 2026-09-24
   lastCommit: 2026-12-12
@@ -30,63 +30,63 @@ language:
 totalBytes: 5431901
 recent:
   last30d:
-    since: 2026-11-14
+    since: 2026-11-15
     release: 33
     mergedPR: 7
     openPR: 0
     closedIssue: 4
-    openIssue: 16
+    openIssue: 14
     commit: 138
   last60d:
-    since: 2026-10-15
+    since: 2026-10-16
     release: 40
     mergedPR: 15
     openPR: 0
-    closedIssue: 6
-    openIssue: 32
+    closedIssue: 7
+    openIssue: 31
     commit: 406
   last90d:
-    since: 2026-09-15
+    since: 2026-09-16
     release: 40
     mergedPR: 15
     openPR: 0
-    closedIssue: 6
-    openIssue: 32
+    closedIssue: 7
+    openIssue: 31
     commit: 447
   last180d:
-    since: 2026-06-17
+    since: 2026-06-18
     release: 40
     mergedPR: 15
     openPR: 0
-    closedIssue: 6
-    openIssue: 32
+    closedIssue: 7
+    openIssue: 31
     commit: 447
   last360d:
-    since: 2025-12-19
+    since: 2025-12-20
     release: 40
     mergedPR: 15
     openPR: 0
-    closedIssue: 6
-    openIssue: 32
+    closedIssue: 7
+    openIssue: 31
     commit: 447
   last720d:
-    since: 2024-12-24
+    since: 2024-12-25
     release: 40
     mergedPR: 15
     openPR: 0
-    closedIssue: 6
-    openIssue: 32
+    closedIssue: 7
+    openIssue: 31
     commit: 460
 total:
   release: 40
   mergedPR: 15
   openPR: 0
-  closedIssue: 6
-  openIssue: 32
+  closedIssue: 7
+  openIssue: 31
   commit: 460
 ---
 path: /home/runner/.x-repo/github.com/x-cmd/draw
-collectedAt: 2026-12-14T16:18:44Z
+collectedAt: 2026-12-15T21:36:19Z
 loc:
   TypeScript:
     code: 79644
@@ -139,7 +139,7 @@ total:
   blanks: 33391
   files: 1582
 ---
-date: "2026-12-12T14:49:09Z"
+date: "2026-12-14T17:58:56Z"
 repo:
   name: github.com/x-cmd/draw
   commit: f2a7ae5961f55cc1fcda40ebbb0a8d231a89ea76
@@ -148,28 +148,23 @@ scorecard:
   commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
 score: 5.2
 checks:
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Code-Review
+  - name: Maintained
     score: 0
-    reason: Found 0/30 approved changesets -- score normalized to 0
-    details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
+    reason: project was created within the last 90 days. Please review its contents carefully
     details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+      - 'Warn: Repository was created within the last 90 days.'
   - name: CI-Tests
     score: -1
     reason: no pull request found
     details: null
-  - name: Dangerous-Workflow
+  - name: Security-Policy
     score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
   - name: Token-Permissions
     score: 9
     reason: detected GitHub workflow tokens with excessive permissions
@@ -181,19 +176,24 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/codeql.yml:11'
       - 'Warn: no topLevel permission defined: .github/workflows/publish.yml:1'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecard.yml:16'
-  - name: Security-Policy
-    score: 10
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: SECURITY.md:1'
-      - 'Info: Found linked content: SECURITY.md:1'
-      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
-      - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Maintained
+  - name: Code-Review
     score: 0
-    reason: project was created within the last 90 days. Please review its contents carefully
+    reason: Found 0/30 approved changesets -- score normalized to 0
+    details: null
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
     details:
-      - 'Warn: Repository was created within the last 90 days.'
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: SAST
     score: 10
     reason: 'SAST tool detected: CodeQL'
@@ -233,22 +233,6 @@ checks:
     score: -1
     reason: no releases found
     details: null
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
-  - name: Branch-Protection
-    score: 0
-    reason: branch protection not enabled on development/release branches
-    details:
-      - 'Warn: branch protection not enabled for branch ''main'''
   - name: Vulnerabilities
     score: 0
     reason: 33 existing vulnerabilities detected
@@ -286,6 +270,22 @@ checks:
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-rq7h-c2jc-7f22'
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-37g9-w4hg-h9qr'
       - 'Warn: Project is vulnerable to: https://osv.dev/GHSA-mrhx-c7xc-m3w5'
+  - name: Branch-Protection
+    score: 0
+    reason: branch protection not enabled on development/release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''main'''
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Contributors
     score: 6
     reason: project has 2 contributing companies or organizations -- score normalized to 6
