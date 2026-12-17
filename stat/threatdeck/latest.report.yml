@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.7.0"
   latestRelease: "v0.7.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-16T11:07:24Z
+  collectedAt: 2026-12-17T04:44:10Z
 timeline:
   created: 2026-04-24
   lastCommit: 2026-12-11
@@ -29,7 +29,7 @@ language:
 totalBytes: 1377934
 recent:
   last30d:
-    since: 2026-11-16
+    since: 2026-11-17
     release: 2
     mergedPR: 0
     openPR: 1
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 6
   last60d:
-    since: 2026-10-17
+    since: 2026-10-18
     release: 2
     mergedPR: 1
     openPR: 1
@@ -45,7 +45,7 @@ recent:
     openIssue: 0
     commit: 13
   last90d:
-    since: 2026-09-17
+    since: 2026-09-18
     release: 2
     mergedPR: 1
     openPR: 1
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 13
   last180d:
-    since: 2026-06-19
+    since: 2026-06-20
     release: 2
     mergedPR: 1
     openPR: 1
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 18
   last360d:
-    since: 2025-12-21
+    since: 2025-12-22
     release: 10
     mergedPR: 2
     openPR: 1
@@ -69,7 +69,7 @@ recent:
     openIssue: 1
     commit: 94
   last720d:
-    since: 2024-12-26
+    since: 2024-12-27
     release: 10
     mergedPR: 2
     openPR: 1
@@ -85,7 +85,7 @@ total:
   commit: 96
 ---
 path: /home/runner/.x-repo/github.com/gripebomb/threatdeck
-collectedAt: 2026-12-16T11:07:25Z
+collectedAt: 2026-12-17T04:44:11Z
 loc:
   Rust:
     code: 34209
@@ -120,4 +120,4 @@ total:
 ---
 
 ---
-{"id":478922181,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOSLoxAs4ci8XF","tag_name":"v0.7.0","target_commitish":"main","name":"Release v0.7.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-11T22:19:03Z","updated_at":"2026-12-11T22:27:50Z","published_at":"2026-12-11T22:27:50Z","assets":[{"id":867529751,"node_id":"RA_kwDOSLoxAs4ztXQX","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":498,"digest":"sha256:1d792e6c8ea9fdf0da3ded5d9c4ed68c4b67fb4d7d1e8b6e06976d53d3dfcfe6","download_count":3,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:49Z"},{"id":867529750,"node_id":"RA_kwDOSLoxAs4ztXQW","name":"ThreatDeck-aarch64-macos","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":9338096,"digest":"sha256:9a70ab861db0bc276e5bb80a19dec2b7235a754db51254976eae982741e279b7","download_count":1,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:50Z"},{"id":867529753,"node_id":"RA_kwDOSLoxAs4ztXQZ","name":"ThreatDeck-x86_64-linux","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":11428264,"digest":"sha256:d782368186f0abe0c6d99b97e72918202372b4d807ef8769abc3a5f52f5090bf","download_count":10,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:50Z"},{"id":867529748,"node_id":"RA_kwDOSLoxAs4ztXQU","name":"ThreatDeck-x86_64-macos","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":9973008,"digest":"sha256:ae5e0f4d315a165d656265704995611c78ae537ac9fb15957293ec5b3a064bfd","download_count":1,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:50Z"}],"body":"## ThreatDeck v0.7.0\n\nThreatDeck now delivers alerts to seven channel types. You can route notifications by tag or enrichment result, test channels, and review or retry failed deliveries from the terminal.\n\n### Notification Engine & Multi-Channel Delivery\n\n- **Background delivery:** Workers send notifications after automatic and manual feed fetches and after enrichment without blocking the interface.\n- **Seven channel types, up from three:** Choose **Email (SMTP)**, **Webhook**, **Discord**, **Slack** (Block Kit), **Microsoft Teams** (Adaptive Card 1.4), **ntfy**, or **Matrix**. ThreatDeck migrates your SQLite database automatically. Matrix uses idempotent PUT transaction IDs and RFC 3986 encoding for room IDs.\n- **SMTP delivery:** The `lettre` client supports STARTTLS, implicit TLS (wrapper), and plaintext (none). It honors `TlsTrustStore`, reads credentials from `env:VAR` references, and sanitizes message headers.\n- **Delivery security:** HTTP channels require HTTPS except on loopback or when you explicitly enable `allow_insecure_http`. ThreatDeck refuses redirects, limits response sizes, and redacts secrets and URLs in delivery logs and diagnostics.\n\n### Persistent Delivery Outbox, Retries & CLI\n\n- **Persistent outbox:** SQLite stores pending notifications in `notification_deliveries`. Workers claim deliveries with atomic leases, retry with exponential backoff, and prune old history. ThreatDeck deduplicates notifications triggered by both the initial alert and later enrichment.\n- **Command line:** Process pending deliveries with `--notify-once` (`--notify-limit`), test a channel with `--notify-test <NAME|ID>`, or inspect delivery history with `--notify-log` (`--notify-log-limit`).\n\n### Tag & Enrichment Routing Engine\n\n- **Per-channel rules:** Filter by feed or keyword and match tags from the alert, feed, and matching keywords using `require_any_tags`, `require_all_tags`, or `exclude_tags`.\n- **Enrichment filters:** Require a CISA Known Exploited Vulnerabilities match (`require_cisa_kev`), set a minimum fresh risk score (`min_risk_score`), or select reputations and indicator types. Choose `All` or `Any` to combine conditions.\n- **Post-enrichment routing:** `EnrichmentWorker` checks rules again after enrichment (stage 2), refreshes expired results automatically, and recovers pending retries after a restart.\n\n### TUI Settings & Command Palette Upgrades\n\n- **Settings → Notifications:** Create, view, edit, or delete channels in a split-pane view. Review the **Routing** summary column, inspect the **Delivery Log**, press `t` to send a test notification, or press `r` to retry failed deliveries.\n- **Channel editor:** Switch between `[1] Channel` and `[2] Routing`. The editor validates your settings and provides starter JSON templates for all seven channel types.\n- **Command Palette:** Run `DoctorNotifications`, `NotifyProcessPending`, or `NotifyTestSelected`. Test a specific channel type with `NotifyTestEmail`, `NotifyTestWebhook`, `NotifyTestDiscord`, `NotifyTestSlack`, `NotifyTestTeams`, `NotifyTestNtfy`, or `NotifyTestMatrix`.\n\n### Binaries\n\n| Platform | Architecture | Artifact |\n|----------|--------------|----------|\n| Linux | x86_64 | `ThreatDeck-x86_64-linux` |\n| macOS | x86_64 | `ThreatDeck-x86_64-macos` |\n| macOS | Apple Silicon / ARM64 | `ThreatDeck-aarch64-macos` |\n\n### Installation\n\nDownload the binary for your platform, make it executable, and place it in your `$PATH`:\n\n```bash\nchmod +x ThreatDeck-<platform>\nsudo mv ThreatDeck-<platform> /usr/local/bin/ThreatDeck\n```\n\n### Verification\n\nVerify the checksum:\n\n```bash\nsha256sum -c SHA256SUMS\n```\n"}
+{"id":478922181,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOSLoxAs4ci8XF","tag_name":"v0.7.0","target_commitish":"main","name":"Release v0.7.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-11T22:19:03Z","updated_at":"2026-12-11T22:27:50Z","published_at":"2026-12-11T22:27:50Z","assets":[{"id":867529751,"node_id":"RA_kwDOSLoxAs4ztXQX","name":"SHA256SUMS","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":498,"digest":"sha256:1d792e6c8ea9fdf0da3ded5d9c4ed68c4b67fb4d7d1e8b6e06976d53d3dfcfe6","download_count":3,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:49Z"},{"id":867529750,"node_id":"RA_kwDOSLoxAs4ztXQW","name":"ThreatDeck-aarch64-macos","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":9338096,"digest":"sha256:9a70ab861db0bc276e5bb80a19dec2b7235a754db51254976eae982741e279b7","download_count":1,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:50Z"},{"id":867529753,"node_id":"RA_kwDOSLoxAs4ztXQZ","name":"ThreatDeck-x86_64-linux","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":11428264,"digest":"sha256:d782368186f0abe0c6d99b97e72918202372b4d807ef8769abc3a5f52f5090bf","download_count":11,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:50Z"},{"id":867529748,"node_id":"RA_kwDOSLoxAs4ztXQU","name":"ThreatDeck-x86_64-macos","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":9973008,"digest":"sha256:ae5e0f4d315a165d656265704995611c78ae537ac9fb15957293ec5b3a064bfd","download_count":1,"created_at":"2026-12-11T22:27:49Z","updated_at":"2026-12-11T22:27:50Z"}],"body":"## ThreatDeck v0.7.0\n\nThreatDeck now delivers alerts to seven channel types. You can route notifications by tag or enrichment result, test channels, and review or retry failed deliveries from the terminal.\n\n### Notification Engine & Multi-Channel Delivery\n\n- **Background delivery:** Workers send notifications after automatic and manual feed fetches and after enrichment without blocking the interface.\n- **Seven channel types, up from three:** Choose **Email (SMTP)**, **Webhook**, **Discord**, **Slack** (Block Kit), **Microsoft Teams** (Adaptive Card 1.4), **ntfy**, or **Matrix**. ThreatDeck migrates your SQLite database automatically. Matrix uses idempotent PUT transaction IDs and RFC 3986 encoding for room IDs.\n- **SMTP delivery:** The `lettre` client supports STARTTLS, implicit TLS (wrapper), and plaintext (none). It honors `TlsTrustStore`, reads credentials from `env:VAR` references, and sanitizes message headers.\n- **Delivery security:** HTTP channels require HTTPS except on loopback or when you explicitly enable `allow_insecure_http`. ThreatDeck refuses redirects, limits response sizes, and redacts secrets and URLs in delivery logs and diagnostics.\n\n### Persistent Delivery Outbox, Retries & CLI\n\n- **Persistent outbox:** SQLite stores pending notifications in `notification_deliveries`. Workers claim deliveries with atomic leases, retry with exponential backoff, and prune old history. ThreatDeck deduplicates notifications triggered by both the initial alert and later enrichment.\n- **Command line:** Process pending deliveries with `--notify-once` (`--notify-limit`), test a channel with `--notify-test <NAME|ID>`, or inspect delivery history with `--notify-log` (`--notify-log-limit`).\n\n### Tag & Enrichment Routing Engine\n\n- **Per-channel rules:** Filter by feed or keyword and match tags from the alert, feed, and matching keywords using `require_any_tags`, `require_all_tags`, or `exclude_tags`.\n- **Enrichment filters:** Require a CISA Known Exploited Vulnerabilities match (`require_cisa_kev`), set a minimum fresh risk score (`min_risk_score`), or select reputations and indicator types. Choose `All` or `Any` to combine conditions.\n- **Post-enrichment routing:** `EnrichmentWorker` checks rules again after enrichment (stage 2), refreshes expired results automatically, and recovers pending retries after a restart.\n\n### TUI Settings & Command Palette Upgrades\n\n- **Settings → Notifications:** Create, view, edit, or delete channels in a split-pane view. Review the **Routing** summary column, inspect the **Delivery Log**, press `t` to send a test notification, or press `r` to retry failed deliveries.\n- **Channel editor:** Switch between `[1] Channel` and `[2] Routing`. The editor validates your settings and provides starter JSON templates for all seven channel types.\n- **Command Palette:** Run `DoctorNotifications`, `NotifyProcessPending`, or `NotifyTestSelected`. Test a specific channel type with `NotifyTestEmail`, `NotifyTestWebhook`, `NotifyTestDiscord`, `NotifyTestSlack`, `NotifyTestTeams`, `NotifyTestNtfy`, or `NotifyTestMatrix`.\n\n### Binaries\n\n| Platform | Architecture | Artifact |\n|----------|--------------|----------|\n| Linux | x86_64 | `ThreatDeck-x86_64-linux` |\n| macOS | x86_64 | `ThreatDeck-x86_64-macos` |\n| macOS | Apple Silicon / ARM64 | `ThreatDeck-aarch64-macos` |\n\n### Installation\n\nDownload the binary for your platform, make it executable, and place it in your `$PATH`:\n\n```bash\nchmod +x ThreatDeck-<platform>\nsudo mv ThreatDeck-<platform> /usr/local/bin/ThreatDeck\n```\n\n### Verification\n\nVerify the checksum:\n\n```bash\nsha256sum -c SHA256SUMS\n```\n"}

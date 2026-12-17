@@ -2,12 +2,12 @@ about:
   description: "Distributed reliable key-value store for the most critical data of a distributed system"
   license: Apache-2.0
   homepage: https://etcd.io
-  head: abac958
+  head: 83327da
   archived: false
   latestVersion: "v3.7.5"
   latestRelease: "v3.7.5"
   latestPrerelease: "v3.7.0-rc.0"
-  collectedAt: 2026-12-16T13:25:29Z
+  collectedAt: 2026-12-17T07:13:03Z
 timeline:
   created: 2013-07-06
   lastCommit: 2026-12-16
@@ -15,85 +15,85 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 2026-06-01
 popularity:
-  star: 52739
+  star: 52743
   watcher: 1276
-  fork: 10667
+  fork: 10670
   release: 304
   contributor: 1020
-  pullRequest: 15089
+  pullRequest: 15095
   issue: 7437
 language:
-  Go: 5898487
+  Go: 5905557
   Shell: 160302
   Jsonnet: 60072
   Makefile: 25176
   Procfile: 8280
   Dockerfile: 6157
-totalBytes: 6158474
+totalBytes: 6165544
 recent:
   last30d:
-    since: 2026-11-16
+    since: 2026-11-17
     release: 6
-    mergedPR: 74
+    mergedPR: 78
     openPR: 134
-    closedIssue: 4
-    openIssue: 57
-    commit: 94
+    closedIssue: 3
+    openIssue: 56
+    commit: 100
   last60d:
-    since: 2026-10-17
+    since: 2026-10-18
     release: 9
-    mergedPR: 156
-    openPR: 180
-    closedIssue: 41
+    mergedPR: 160
+    openPR: 181
+    closedIssue: 40
     openIssue: 94
-    commit: 219
+    commit: 225
   last90d:
-    since: 2026-09-17
+    since: 2026-09-18
     release: 12
-    mergedPR: 214
-    openPR: 214
-    closedIssue: 60
+    mergedPR: 219
+    openPR: 215
+    closedIssue: 59
     openIssue: 107
-    commit: 294
+    commit: 300
   last180d:
-    since: 2026-06-19
+    since: 2026-06-20
     release: 18
-    mergedPR: 390
-    openPR: 297
+    mergedPR: 395
+    openPR: 298
     closedIssue: 85
     openIssue: 151
-    commit: 574
+    commit: 580
   last360d:
-    since: 2025-12-21
+    since: 2025-12-22
     release: 35
-    mergedPR: 827
-    openPR: 371
-    closedIssue: 185
-    openIssue: 167
-    commit: 1368
+    mergedPR: 830
+    openPR: 372
+    closedIssue: 186
+    openIssue: 166
+    commit: 1374
   last720d:
-    since: 2024-12-26
+    since: 2024-12-27
     release: 63
-    mergedPR: 1867
-    openPR: 391
+    mergedPR: 1870
+    openPR: 392
     closedIssue: 505
-    openIssue: 193
-    commit: 3275
+    openIssue: 192
+    commit: 3281
 total:
   release: 304
-  mergedPR: 10885
+  mergedPR: 10890
   openPR: 403
-  closedIssue: 7219
-  openIssue: 218
-  commit: 25535
+  closedIssue: 7220
+  openIssue: 217
+  commit: 25541
 ---
 path: /home/runner/.x-repo/github.com/etcd-io/etcd
-collectedAt: 2026-12-16T13:25:46Z
+collectedAt: 2026-12-17T07:13:12Z
 loc:
   Go:
-    code: 169290
-    comments: 27078
-    blanks: 25721
+    code: 169438
+    comments: 27077
+    blanks: 25723
     files: 1097
   Json:
     code: 5063
@@ -156,20 +156,28 @@ loc:
     blanks: 21
     files: 3
 total:
-  code: 183516
-  comments: 37552
-  blanks: 31456
+  code: 183664
+  comments: 37551
+  blanks: 31458
   files: 1304
 ---
-date: "2026-12-16T10:42:37Z"
+date: "2026-12-16T20:41:54Z"
 repo:
   name: github.com/etcd-io/etcd
-  commit: abac9584b4e2a755193c9def242cb93e7fa40c34
+  commit: 83327da60caa05f3cb88ee20d11f3068b8f0ad02
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 7
 checks:
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 14 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
   - name: Security-Policy
     score: 9
     reason: security policy file detected
@@ -178,14 +186,11 @@ checks:
       - 'Info: Found linked content: .github/SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: .github/SECURITY.md:1'
-  - name: Code-Review
-    score: 10
-    reason: all changesets reviewed
-    details: null
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 15 issue activity found in the last 90 days -- score normalized to 10
-    details: null
+  - name: Dangerous-Workflow
+    score: 0
+    reason: dangerous workflow patterns detected
+    details:
+      - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -209,15 +214,16 @@ checks:
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Dangerous-Workflow
-    score: 0
-    reason: dangerous workflow patterns detected
-    details:
-      - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
     details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: CII-Best-Practices
     score: 5
     reason: 'badge detected: Passing'
@@ -238,17 +244,6 @@ checks:
       - 'Info:   5 out of   5 third-party GitHubAction dependencies pinned'
       - 'Info:   2 out of   7 containerImage dependencies pinned'
       - 'Info:   5 out of   8 goCommand dependencies pinned'
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: all commits (30) are checked with a SAST tool'
-  - name: Vulnerabilities
-    score: 9
-    reason: 1 existing vulnerabilities detected
-    details:
-      - 'Warn: Project is vulnerable to: https://osv.dev/GO-2026-6222'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -268,21 +263,22 @@ checks:
       - 'Warn: release artifact v3.5.37 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
       - 'Warn: release artifact v3.7.4 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
       - 'Warn: release artifact v3.6.17 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
+  - name: Vulnerabilities
+    score: 9
+    reason: 1 existing vulnerabilities detected
+    details:
+      - 'Warn: Project is vulnerable to: https://osv.dev/GO-2026-6222'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/antithesis-test.yml:40'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed
@@ -291,9 +287,13 @@ checks:
       - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:30'
       - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:76'
       - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:121'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: CI-Tests
     score: 10
-    reason: 13 out of 13 merged PRs checked by a CI test -- score normalized to 10
+    reason: 14 out of 14 merged PRs checked by a CI test -- score normalized to 10
     details: null
   - name: Contributors
     score: 10
