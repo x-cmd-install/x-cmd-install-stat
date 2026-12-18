@@ -2,96 +2,96 @@ about:
   description: "The official CLI and Python client for the Hugging Face Hub."
   license: Apache-2.0
   homepage: https://huggingface.co/docs/huggingface_hub
-  head: 83be22f
+  head: efaae9d
   archived: false
-  latestVersion: "v2.7.0"
-  latestRelease: "v2.7.0"
+  latestVersion: "v2.8.0"
+  latestRelease: "v2.8.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-17T05:36:59Z
+  collectedAt: 2026-12-18T04:58:56Z
 timeline:
   created: 2020-12-22
-  lastCommit: 2026-12-16
-  lastVersion: 2026-12-10
-  lastRelease: 2026-12-10
+  lastCommit: 2026-12-17
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
   lastPrerelease: 
 popularity:
-  star: 4145
+  star: 4152
   watcher: 78
-  fork: 1407
-  release: 202
+  fork: 1409
+  release: 203
   contributor: 472
-  pullRequest: 3602
+  pullRequest: 3608
   issue: 1860
 language:
-  Python: 5225816
+  Python: 5229305
   Shell: 18355
   PowerShell: 16415
   Makefile: 967
-totalBytes: 5261553
+totalBytes: 5265042
 recent:
   last30d:
-    since: 2026-11-17
-    release: 3
+    since: 2026-11-18
+    release: 4
     mergedPR: 118
     openPR: 14
-    closedIssue: 54
-    openIssue: 9
-    commit: 126
+    closedIssue: 55
+    openIssue: 7
+    commit: 131
   last60d:
-    since: 2026-10-18
-    release: 5
-    mergedPR: 194
+    since: 2026-10-19
+    release: 6
+    mergedPR: 192
     openPR: 17
-    closedIssue: 101
-    openIssue: 11
-    commit: 193
+    closedIssue: 103
+    openIssue: 9
+    commit: 198
   last90d:
-    since: 2026-09-18
-    release: 10
-    mergedPR: 301
+    since: 2026-09-19
+    release: 11
+    mergedPR: 304
     openPR: 25
-    closedIssue: 167
-    openIssue: 13
-    commit: 305
+    closedIssue: 168
+    openIssue: 11
+    commit: 310
   last180d:
-    since: 2026-06-20
-    release: 25
-    mergedPR: 549
+    since: 2026-06-21
+    release: 26
+    mergedPR: 554
     openPR: 33
-    closedIssue: 301
-    openIssue: 16
-    commit: 548
+    closedIssue: 302
+    openIssue: 14
+    commit: 553
   last360d:
-    since: 2025-12-22
-    release: 60
-    mergedPR: 994
+    since: 2025-12-23
+    release: 61
+    mergedPR: 999
     openPR: 41
-    closedIssue: 452
-    openIssue: 41
-    commit: 1004
+    closedIssue: 453
+    openIssue: 39
+    commit: 1009
   last720d:
-    since: 2024-12-27
+    since: 2024-12-28
     release: 100
-    mergedPR: 1452
+    mergedPR: 1457
     openPR: 44
-    closedIssue: 794
-    openIssue: 65
-    commit: 1434
+    closedIssue: 796
+    openIssue: 63
+    commit: 1439
 total:
-  release: 202
-  mergedPR: 2861
+  release: 203
+  mergedPR: 2866
   openPR: 44
-  closedIssue: 1758
-  openIssue: 102
-  commit: 3074
+  closedIssue: 1761
+  openIssue: 99
+  commit: 3079
 ---
 path: /home/runner/.x-repo/github.com/huggingface/huggingface_hub
-collectedAt: 2026-12-17T05:37:04Z
+collectedAt: 2026-12-18T04:59:03Z
 loc:
   Python:
-    code: 105062
+    code: 105123
     comments: 7046
-    blanks: 15256
+    blanks: 15260
     files: 277
   Yaml:
     code: 3651
@@ -125,7 +125,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 13131
+    comments: 13143
     blanks: 6699
     files: 80
   Text:
@@ -134,9 +134,9 @@ loc:
     blanks: 0
     files: 1
 total:
-  code: 111935
-  comments: 20824
-  blanks: 22546
+  code: 111996
+  comments: 20836
+  blanks: 22550
   files: 377
 ---
 date: "2026-11-30"
@@ -275,4 +275,4 @@ checks:
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
 ---
-{"id":476749411,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOE0mels4cap5j","tag_name":"v2.7.0","target_commitish":"main","name":"[v2.7.0] Agent-ready CLI, richer buckets, and hardened sandboxes","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T14:09:54Z","updated_at":"2026-12-11T23:03:14Z","published_at":"2026-12-10T14:04:10Z","assets":[],"body":"## 🤖 A leaner `hf-cli` skill for agents\r\n\r\nThe `hf-cli` skill shipped with the CLI was rebuilt with agents in mind. Instead of an 8.7k-token flag reference that agents pay for on every turn, the skill now opens with a short command index and instructs agents to run `hf <command> --help` before first use — down to 2.3k tokens. It walks through golden paths (logging in via a prefilled token-creation link with name and scopes already set, deploying a static Space, launching a GPU Job, pushing a container image with the `hf-containers` extension) and adds tips like grouping related Jobs under a shared `--label` and keeping the CLI and its extensions up to date. Every tip was evaluated with real agents running against the live Hub: the same success rate, at 8–15% lower cost per run.\r\n\r\n```bash\r\nhf skills add --global\r\n```\r\n\r\n- [CLI] Revamp hf-cli skill by @hanouticelina in #5519\r\n- [CLI] Point agents to a prefilled token link in the hf-cli skill by @Pierrci in #5552\r\n- [CLI] Tip agents in the hf-cli skill to group related Jobs with a shared label by @moon-bot-app[bot] in #5405\r\n- [CLI] Mention hf extensions update in hf-cli skill by @hanouticelina in #5574\r\n- [CLI] Drop hf skills update from hf-cli skill by @hanouticelina in #5575\r\n\r\n📚 **Documentation:** [Hugging Face CLI for AI Agents](https://huggingface.co/docs/hub/agents-cli)\r\n\r\n## 🪣 Buckets: descriptions and POSIX file modes\r\n\r\nBuckets gain a couple of metadata niceties. You can now set a description (up to 500 characters) when creating a bucket or later through its settings, and it is returned in `BucketInfo.description`. On POSIX systems, files uploaded from a local path now also carry their permission bits alongside the modification time. Downloads via `hf buckets cp` and `hf buckets sync` do not restore those permission bits on local files. The stored mode is exposed as `mode` on `BucketFile` objects from tree listings, paths-info and `HfFileSystem`, and in `BucketFileMetadata` returned by `get_bucket_file_metadata()`. Finally, include/exclude patterns ending in a slash now match every file under that folder — just like `upload_folder` and `snapshot_download` — so `hf buckets sync --delete --exclude dir/` protects the whole folder instead of silently deleting inside it.\r\n\r\n```bash\r\nhf buckets create user/my-bucket --description \"Training checkpoints\"\r\nhf buckets settings user/my-bucket --description \"Nightly checkpoints\"\r\n```\r\n\r\n- [Buckets] Add `description` to bucket creation, info and settings by @Wauplin in #5538\r\n- [Buckets] Support POSIX file mode on bucket files by @coyotte508 in #5460\r\n- [Buckets] Expose POSIX file mode in get_bucket_file_metadata by @Wauplin in #5539\r\n- [Buckets] Match folders with a trailing slash in include/exclude patterns by @shamshadkhalil in #5577\r\n\r\n📚 **Documentation:** [Buckets guide](https://huggingface.co/docs/huggingface_hub/main/en/guides/buckets)\r\n\r\n## ⚡ `hf jobs run` now parses arguments like `docker run`\r\n\r\nOptions go before the image, and everything after it is passed to the container as is. Previously, flags meant for the container command were swallowed by the CLI: `hf jobs run --flavor t4-small python:3.12 nvidia-smi --format=csv` failed because `--format` was read as a CLI formatting flag, and `-v` in the command became a volume mount. A leading `--` is still stripped as the old workaround, and a `--` in the middle of the container command is now passed through as is.\r\n\r\n> [!WARNING]\r\n> **Breaking change:** options placed after the image used to be read by `hf` and now go to the container (no docs or examples used that form), and unknown options before the image (typos like `--dryrun`, Docker-only flags like `--rm`) now fail locally instead of being treated as the image. `hf jobs scheduled run` and `hf jobs uv run` keep their current parsing.\r\n\r\n```bash\r\n$ hf jobs run --dry-run python:3.12 nvidia-smi --query-gpu=name --format=csv\r\n  command  nvidia-smi --query-gpu=name --format=csv\r\n```\r\n\r\n- [CLI] Pass everything after IMAGE to the container in `hf jobs run` by @hanouticelina in #5547\r\n\r\n📚 **Documentation:** [CLI guide](https://huggingface.co/docs/huggingface_hub/main/en/guides/cli)\r\n\r\n## 🛡️ Dedicated sandboxes now run unprivileged\r\n\r\nThe sandbox server image was bumped to `sbx-server` 0.9.0, and dedicated sandboxes now run your commands as an unprivileged user (uid ≥ 20000, no capabilities, `HOME=/sbx/home`) instead of root, so untrusted code can no longer signal, trace or read the in-job server, and the file API acts as that same user. The network allowlist also keeps working for processes that outlive the command that started them (daemons, `setsid`, tmux servers) instead of failing with `ENOSYS` on every socket call, and IP source routing is refused so an allowlisted connection cannot be rerouted to another host.\r\n\r\n> [!WARNING]\r\n> **Breaking change in dedicated sandboxes:** `apt-get install`, `sudo` and writes to root-owned paths (`/usr`, `/opt`, `/root`) now fail — install system packages in the image instead. `pip install` falls back to a user install (which is on `PATH`), and commands start in the image's `WORKDIR`, or in `/sbx/home` if the image has none. Pooled sandboxes are unchanged.\r\n\r\n- [Sandbox] Bump sbx-server to 0.9.0 (allowlist covers background processes, unprivileged dedicated commands) by @Wauplin in #5528\r\n\r\n📚 **Documentation:** [Sandboxes guide](https://huggingface.co/docs/huggingface_hub/main/en/guides/sandbox)\r\n\r\n\r\n## 🖥️ CLI\r\n\r\n- [CLI] Mention live availability in hf jobs hardware and --flavor help by @davanstrien in #5544\r\n- [CLI] Mention pricing, quota, and availability in endpoints and spaces hardware help by @davanstrien in #5549\r\n- [CLI] Clarify hf jobs run/uv/rerun streaming defaults and [tool.hf-jobs] headers by @davanstrien in #5554\r\n- [CLI] Surface key caveats in sandbox, resource-groups, spaces, and webhooks help by @davanstrien in #5557\r\n- [CLI] Hint -a/--all when hf jobs ls label filter matches no active jobs by @davanstrien in #5556\r\n- [CLI] Fix inaccurate hf upload help text for local_path and --every by @davanstrien in #5548\r\n- [CLI] Warn when text output is skipped with --format json/quiet by @Wauplin in #5569\r\n- [CLI] Only warn about skipped text output if nothing else was printed by @Wauplin in #5580\r\n\r\n## 📊 Jobs\r\n\r\n- [Jobs] Network group peers resolve by bare alias by @Wauplin in #5559 — [docs](https://huggingface.co/docs/huggingface_hub/main/en/guides/jobs)\r\n- [Jobs] Use `me` namespace instead of calling `whoami` by @Wauplin in #5579\r\n\r\n## 🔧 Other QoL Improvements\r\n\r\n- Add `SpaceInfo.agent_instructions` by @Wauplin in #5566\r\n- Add `oauth-app-policy` and `token-revoked` to `OAuthOrgInfo.security_restrictions` by @Wauplin in #5567\r\n\r\n## 📖 Documentation\r\n\r\n- [Docs] Fix HF_XET_HIGH_PERFORMANCE anchors to match the published slug by @agilealpha1 in #5537\r\n- [Docs] Fix stale links to the restructured Inference Providers and Hub docs by @agilealpha1 in #5555\r\n- [Docs] Add missing API reference entries for public classes by @agilealpha1 in #5564\r\n- [Docs] Fix outdated links in docstrings by @agilealpha1 in #5571\r\n\r\n## 🐛 Bug and typo fixes\r\n\r\n- fix(cli): preserve folder destination for single-file hf upload by @gouravroy27 in #5525\r\n- [HfFileSystem] Resolve the size of a stream file lazily by @lhoestq in #5550\r\n- [Cache] Fix concurrent initialization of the shared blob store by @Wauplin in #5553\r\n- [PaperInfo] Preserve 0 upvotes in nested search payloads by @davanstrien in #5561\r\n- [Download] Ask the Hub for Xet file info to support browser/Pyodide downloads by @Wauplin in #5568\r\n\r\n## 🏗️ Internal\r\n\r\n- Post-release: bump version to 2.7.0.dev0 by @huggingface-hub-bot[bot] in #5531\r\n- Bump the actions group with 5 updates by @dependabot[bot] in #5570\r\n","mentions_count":10}
+{"id":486221794,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOE0mels4c-yfi","tag_name":"v2.8.0","target_commitish":"main","name":"[v2.8.0] Resilient downloads, paginated CLI output and safer test reports","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T11:30:49Z","updated_at":"2026-12-17T11:31:06Z","published_at":"2026-12-17T11:27:49Z","assets":[],"body":"## ⬇️ More resilient downloads and uploads\r\n\r\nDownloads now survive flaky connections. When a non-Xet download breaks mid-stream (e.g. an SSL record layer failure), `http_get` resumes from where it stopped with a `Range` request instead of failing. And when the connection to the Hub is dropped or reset entirely, `hf_hub_download` and `snapshot_download` fall back to files already in your cache, a behavior that regressed in the move to `httpx` in 1.0. If the file is not cached, you get the usual `LocalEntryNotFoundError` with the network error as its cause.\r\n\r\nLarge Xet downloads no longer stall silently. Xet token refresh got two fixes for multi-worker downloads: the token fetch now has a 10s timeout so a stalled connection raises and is retried on a fresh connection, and tokens are refreshed ahead of time (when less than 5 minutes of validity is left) so workers keep using the still-valid cached token instead of blocking forever behind the refresh lock. This unblocks cases like an anonymous `hf download` of a ~510 GB model that used to stall after ~38 GB.\r\n\r\nOn the upload side, binary file objects like `io.BytesIO` and open file handles passed to `upload_file` / `create_commit` were never uploaded with Xet: the client logged a warning and fell back to the legacy LFS protocol for the whole commit. They are now streamed to Xet in 8 MB chunks, just like paths and bytes.\r\n\r\n```py\r\n>>> from huggingface_hub import HfApi\r\n>>> HfApi().upload_file(path_or_fileobj=open(\"weights.bin\", \"rb\"), path_in_repo=\"weights.bin\", repo_id=\"org/repo\")\r\n```\r\n\r\n- [Download] Retry on ReadError in http_get by @Wauplin in #5588\r\n- [Download] Use cached files when the connection is dropped by @anishmehta24 in #5589\r\n- [Xet] Add timeout to token fetch and refresh it ahead of expiration by @Wauplin in #5606\r\n- [Xet] Stream binary file objects to Xet instead of falling back to LFS by @Wauplin in #5615\r\n\r\n## 🖥️ Paginated output for `hf papers read` and `hf * card`\r\n\r\n`hf papers read` can print ~115k characters for a single paper — a lot for a terminal, and even more for an agent's context. `hf papers read` and `hf models|datasets|spaces card` now print at most 20,000 characters by default and end with a hint giving the exact command to read the next page. Use `--offset` to start mid-text and `--max-chars` to change the page size; pages end on a line break when possible so markdown lines aren't cut in half.\r\n\r\n> [!WARNING]\r\n> **Breaking change:** these commands now truncate at 20,000 characters by default in every output mode (short cards are unaffected). To get the full text as before, pass `--max-chars 0`.\r\n\r\n```bash\r\n$ hf papers read 2502.16161\r\n...\r\n### 2.2 Key Information Extraction\r\n\r\nHint: Showing characters 0-18596 of 115205. Read the next page with `hf papers read 2502.16161 --offset 18596 --max-chars 20000` or everything with `hf papers read 2502.16161 --max-chars 0`.\r\n```\r\n\r\n- [CLI] Add `--offset`/`--max-chars` to `hf papers read` and `hf * card` by @Wauplin in #5620 — [docs](https://huggingface.co/docs/huggingface_hub/main/en/package_reference/cli)\r\n\r\n## 🛡️ Tokens redacted from pytest failure reports\r\n\r\nWhen a test fails inside a Hub call (gated repo, 401, network error) and runs with `pytest --showlocals`, the HF token used to be printed in failure reports — and could leak through uploaded CI test-report artifacts, which is how a transformers CI token leaked. `huggingface_hub` now ships a pytest plugin, auto-registered in any test suite where the library is installed (transformers, diffusers, ...), that replaces `hf_…` / `hf_oauth_…` / `api_org_…` tokens — plus the configured `HF_TOKEN` — with `hf_***` in tracebacks, locals and captured output, before pytest prints or serializes them. Opt out with `-p no:huggingface_hub`.\r\n\r\n```\r\n# pytest -l, before\r\ntoken      = 'hf_FAKEargTOKENleak000…'\r\n# after\r\ntoken      = 'hf_***'\r\n```\r\n\r\n- Redact HF tokens from pytest failure reports (pytest plugin) by @Wauplin in #5601\r\n\r\n## 🔐 Ready for SHA-256 repositories\r\n\r\nThe Hub is adding support for git repositories using the SHA-256 object format, and `huggingface_hub` is ready for them: 64-hex commit and blob OIDs are accepted in `create_commit` and revision resolution, uploads pick the right OID automatically, and `hf_hub_download(..., local_dir=...)` doesn't re-download unchanged files in those repos. The new `hashAlgorithm` and `storageVersion` expand properties tell you which object format and storage version a repo uses. Nothing changes for existing SHA-1 repos.\r\n\r\n- feat: accept SHA-256 commit and blob OIDs by @Kakulukian in #5560\r\n- Skip re-downloading unchanged regular files in SHA-256 repos (local_dir) + remove unused lfs.OID_REGEX by @Wauplin in #5604\r\n- [HfApi] Add `hashAlgorithm` and `storageVersion` expand properties by @Wauplin in #5614\r\n\r\n## 🖥️ CLI\r\n\r\n- [CLI] Reject hf://papers URIs, show AI summaries in papers search by @hanouticelina in #5572 — [docs](https://huggingface.co/docs/huggingface_hub/main/en/package_reference/hf_uris)\r\n- [CLI] Show clean errors on `hf datasets sql` query failures by @Wauplin in #5616\r\n\r\n## 🤖 Inference\r\n\r\n- [Inference] Send LoRA weights in Replicate image-to-image by @hanouticelina in #5624\r\n\r\n## 🪣 Buckets\r\n\r\n- [Buckets] Keep the executable bit when downloading bucket files by @Wauplin in #5602 — [docs](https://huggingface.co/docs/huggingface_hub/main/en/guides/buckets)\r\n- [Buckets] Retry HTTP 409 on bucket batch operations by @Wauplin in #5621\r\n\r\n## 📊 Jobs\r\n\r\n- [Jobs] Network group help: members are no longer placed together by @co42 in #5583\r\n\r\n## 🔧 Other QoL Improvements\r\n\r\n- [HfApi] Paginate `list_repo_likers` by @Wauplin in #5623\r\n\r\n## 📖 Documentation\r\n\r\n- [Docs] Clarify how upload_folder applies .gitignore by @gee-46 in #5597\r\n- Minor: remove sh -c trick in network group docs by @lhoestq in #5605 — [docs](https://huggingface.co/docs/huggingface_hub/main/en/guides/cli)\r\n\r\n## 🐛 Bug and typo fixes\r\n\r\n- [Download] Skip Xet `Accept` header in `get_hf_file_metadata` when `HF_HUB_DISABLE_XET` is set by @royal5493 in #5599\r\n\r\n## 🏗️ Internal\r\n\r\n- Post-release: bump version to 2.8.0.dev0 by @huggingface-hub-bot[bot] in #5582\r\n- Bump astral-sh/setup-uv from 10.4.1 to 10.4.2 in the actions group by @dependabot[bot] in #5618\r\n\r\n","mentions_count":9}
