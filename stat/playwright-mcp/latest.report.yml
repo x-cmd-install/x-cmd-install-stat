@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.0.88"
   latestRelease: "v0.0.88"
   latestPrerelease: ""
-  collectedAt: 2026-12-18T05:38:56Z
+  collectedAt: 2026-12-19T05:29:18Z
 timeline:
   created: 2025-03-21
   lastCommit: 2026-12-17
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-17
   lastPrerelease: 
 popularity:
-  star: 41190
-  watcher: 151
-  fork: 3634
+  star: 41224
+  watcher: 152
+  fork: 3639
   release: 78
   contributor: 68
   pullRequest: 911
-  issue: 963
+  issue: 966
 language:
   TypeScript: 24886
   JavaScript: 14320
@@ -30,63 +30,63 @@ language:
 totalBytes: 50272
 recent:
   last30d:
-    since: 2026-11-18
-    release: 3
+    since: 2026-11-19
+    release: 2
     mergedPR: 15
     openPR: 0
-    closedIssue: 18
+    closedIssue: 21
     openIssue: 3
     commit: 15
   last60d:
-    since: 2026-10-19
+    since: 2026-10-20
     release: 5
     mergedPR: 53
     openPR: 0
-    closedIssue: 53
+    closedIssue: 56
     openIssue: 3
     commit: 53
   last90d:
-    since: 2026-09-19
+    since: 2026-09-20
     release: 6
     mergedPR: 64
     openPR: 0
-    closedIssue: 73
+    closedIssue: 76
     openIssue: 3
     commit: 64
   last180d:
-    since: 2026-06-21
+    since: 2026-06-22
     release: 12
     mergedPR: 96
     openPR: 0
-    closedIssue: 105
+    closedIssue: 108
     openIssue: 3
     commit: 96
   last360d:
-    since: 2025-12-23
+    since: 2025-12-24
     release: 33
     mergedPR: 216
     openPR: 0
-    closedIssue: 289
+    closedIssue: 291
     openIssue: 3
     commit: 227
   last720d:
-    since: 2024-12-28
+    since: 2024-12-29
     release: 78
     mergedPR: 619
     openPR: 0
-    closedIssue: 960
+    closedIssue: 963
     openIssue: 3
     commit: 652
 total:
   release: 78
   mergedPR: 620
   openPR: 0
-  closedIssue: 960
+  closedIssue: 963
   openIssue: 3
   commit: 652
 ---
 path: /home/runner/.x-repo/github.com/microsoft/playwright-mcp
-collectedAt: 2026-12-18T05:38:58Z
+collectedAt: 2026-12-19T05:29:19Z
 loc:
   Json:
     code: 1377
@@ -126,4 +126,4 @@ total:
 ---
 
 ---
-{"id":487160596,"author":{"login":"microsoft-playwright-automation[bot]","id":203992400,"node_id":"BOT_kgDODCitUA","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOMjd8M4dCXsU","tag_name":"v0.0.88","target_commitish":"main","name":"v0.0.88","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T23:23:40Z","updated_at":"2026-12-17T23:28:40Z","published_at":"2026-12-17T23:28:40Z","assets":[],"body":"## ✨ Highlights\r\n\r\nThis patch focuses on session isolation and reliability. There are no new MCP tools or options.\r\n\r\n## 🐛 Fixes\r\n\r\n- `fix(mcp): preserve isolated context during crash recovery` — after a tab crashes, its replacement stays in the same named isolated context rather than switching to the default context, preserving the intended cookies and local storage for subsequent tool calls ([#1907](https://github.com/microsoft/playwright-mcp/issues/1907)). ([microsoft/playwright#44824](https://github.com/microsoft/playwright/pull/44824))\r\n- `fix(mcp): separate HTTP client output directories` — HTTP and SSE sessions save automatically generated snapshots, screenshots and session logs in separate client subdirectories, preventing concurrent clients from overwriting each other's artifacts. Trace files remain shared, and `browser_stop_tracing` links to their actual location. Stdio output paths are unchanged ([microsoft/playwright#44720](https://github.com/microsoft/playwright/issues/44720)). ([microsoft/playwright#44756](https://github.com/microsoft/playwright/pull/44756))\r\n- `fix(mcp): resolve dangling symlinks before checking file access` — tools saving files, such as `browser_evaluate` with `filename`, reject dangling symlinks whose targets are outside the allowed roots, including paths through linked folders ([microsoft/playwright#44825](https://github.com/microsoft/playwright/issues/44825)). ([microsoft/playwright#44828](https://github.com/microsoft/playwright/pull/44828))\r\n- `fix(mcp): bound tab request and event retention` — long-running sessions no longer accumulate unlimited network requests and recent events. Each tab retains at most 1,000 requests and 1,000 recent events; `browser_network_requests` with `all: true` includes only retained requests from earlier navigations, and `browser_network_request` reports an error for an evicted request index ([microsoft/playwright#44777](https://github.com/microsoft/playwright/issues/44777)). ([microsoft/playwright#44780](https://github.com/microsoft/playwright/pull/44780))\r\n- `fix(mcp): reset request history boundary on page navigations` — `browser_network_requests` correctly limits its default results to the current navigation, including after `browser_navigate_back`. Pass `all: true` to include retained requests from earlier pages ([#1909](https://github.com/microsoft/playwright-mcp/issues/1909)). ([microsoft/playwright#44820](https://github.com/microsoft/playwright/pull/44820))\r\n- `fix(mcp): preserve INI string map values` — INI values in `secrets`, HTTP and CDP headers, remote endpoint headers and browser environment variables remain strings instead of being converted to numbers or booleans. Values such as `0123`, `false` and `1e3` keep their original text ([microsoft/playwright#44719](https://github.com/microsoft/playwright/issues/44719)). ([microsoft/playwright#44743](https://github.com/microsoft/playwright/pull/44743))\r\n- `fix(extension): keep new tabs in the session window` — with an updated Playwright Extension, `browser_tabs` creates tabs in the session's window rather than whichever window is active. Moving the session's tab group to another window also preserves its ownership. ([microsoft/playwright#44676](https://github.com/microsoft/playwright/pull/44676))\r\n- `fix(aria): fall back to aria-label when aria-labelledby gives only whitespace` — `browser_snapshot` and snapshots returned after actions show the `aria-label` name when referenced labels contain only whitespace, instead of leaving the element unnamed. ([microsoft/playwright#44787](https://github.com/microsoft/playwright/pull/44787))\r\n- `fix(aria): quote snapshot properties that look like regular expressions` — snapshots returned by `browser_snapshot` and action tools quote values such as `/url: \"/docs/\"`, so generated snapshots preserve literal URLs when reused in ARIA snapshot assertions ([microsoft/playwright#44817](https://github.com/microsoft/playwright/issues/44817)). ([microsoft/playwright#44823](https://github.com/microsoft/playwright/pull/44823))\r\n\r\n## 📦 Upgrading\r\n\r\n**Network history is bounded.** `browser_network_requests` retains up to 1,000 recent requests per tab; `all: true` no longer means unlimited session history.\r\n\r\n**HTTP and SSE artifact paths now include a client subdirectory.** Use the file links returned by tools instead of assuming artifacts are directly inside the output directory. Trace files remain outside these client subdirectories.\r\n\r\nConfigs that use `@playwright/mcp@latest` pick this release up on the next client restart. To pin it:\r\n\r\n```bash\r\nnpx @playwright/mcp@0.0.88\r\n```"}
+{"id":487160596,"author":{"login":"microsoft-playwright-automation[bot]","id":203992400,"node_id":"BOT_kgDODCitUA","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOOMjd8M4dCXsU","tag_name":"v0.0.88","target_commitish":"main","name":"v0.0.88","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-17T23:23:40Z","updated_at":"2026-12-17T23:28:40Z","published_at":"2026-12-17T23:28:40Z","assets":[],"body":"## ✨ Highlights\r\n\r\nThis patch focuses on session isolation and reliability. There are no new MCP tools or options.\r\n\r\n## 🐛 Fixes\r\n\r\n- `fix(mcp): preserve isolated context during crash recovery` — after a tab crashes, its replacement stays in the same named isolated context rather than switching to the default context, preserving the intended cookies and local storage for subsequent tool calls ([#1907](https://github.com/microsoft/playwright-mcp/issues/1907)). ([microsoft/playwright#44824](https://github.com/microsoft/playwright/pull/44824))\r\n- `fix(mcp): separate HTTP client output directories` — HTTP and SSE sessions save automatically generated snapshots, screenshots and session logs in separate client subdirectories, preventing concurrent clients from overwriting each other's artifacts. Trace files remain shared, and `browser_stop_tracing` links to their actual location. Stdio output paths are unchanged ([microsoft/playwright#44720](https://github.com/microsoft/playwright/issues/44720)). ([microsoft/playwright#44756](https://github.com/microsoft/playwright/pull/44756))\r\n- `fix(mcp): resolve dangling symlinks before checking file access` — tools saving files, such as `browser_evaluate` with `filename`, reject dangling symlinks whose targets are outside the allowed roots, including paths through linked folders ([microsoft/playwright#44825](https://github.com/microsoft/playwright/issues/44825)). ([microsoft/playwright#44828](https://github.com/microsoft/playwright/pull/44828))\r\n- `fix(mcp): bound tab request and event retention` — long-running sessions no longer accumulate unlimited network requests and recent events. Each tab retains at most 1,000 requests and 1,000 recent events; `browser_network_requests` with `all: true` includes only retained requests from earlier navigations, and `browser_network_request` reports an error for an evicted request index ([microsoft/playwright#44777](https://github.com/microsoft/playwright/issues/44777)). ([microsoft/playwright#44780](https://github.com/microsoft/playwright/pull/44780))\r\n- `fix(mcp): reset request history boundary on page navigations` — `browser_network_requests` correctly limits its default results to the current navigation, including after `browser_navigate_back`. Pass `all: true` to include retained requests from earlier pages ([#1909](https://github.com/microsoft/playwright-mcp/issues/1909)). ([microsoft/playwright#44820](https://github.com/microsoft/playwright/pull/44820))\r\n- `fix(mcp): preserve INI string map values` — INI values in `secrets`, HTTP and CDP headers, remote endpoint headers and browser environment variables remain strings instead of being converted to numbers or booleans. Values such as `0123`, `false` and `1e3` keep their original text ([microsoft/playwright#44719](https://github.com/microsoft/playwright/issues/44719)). ([microsoft/playwright#44743](https://github.com/microsoft/playwright/pull/44743))\r\n- `fix(extension): keep new tabs in the session window` — with an updated Playwright Extension, `browser_tabs` creates tabs in the session's window rather than whichever window is active. Moving the session's tab group to another window also preserves its ownership. ([microsoft/playwright#44676](https://github.com/microsoft/playwright/pull/44676))\r\n- `fix(aria): fall back to aria-label when aria-labelledby gives only whitespace` — `browser_snapshot` and snapshots returned after actions show the `aria-label` name when referenced labels contain only whitespace, instead of leaving the element unnamed. ([microsoft/playwright#44787](https://github.com/microsoft/playwright/pull/44787))\r\n- `fix(aria): quote snapshot properties that look like regular expressions` — snapshots returned by `browser_snapshot` and action tools quote values such as `/url: \"/docs/\"`, so generated snapshots preserve literal URLs when reused in ARIA snapshot assertions ([microsoft/playwright#44817](https://github.com/microsoft/playwright/issues/44817)). ([microsoft/playwright#44823](https://github.com/microsoft/playwright/pull/44823))\r\n\r\n## 📦 Upgrading\r\n\r\n**Network history is bounded.** `browser_network_requests` retains up to 1,000 recent requests per tab; `all: true` no longer means unlimited session history.\r\n\r\n**HTTP and SSE artifact paths now include a client subdirectory.** Use the file links returned by tools instead of assuming artifacts are directly inside the output directory. Trace files remain outside these client subdirectories.\r\n\r\nConfigs that use `@playwright/mcp@latest` pick this release up on the next client restart. To pin it:\r\n\r\n```bash\r\nnpx @playwright/mcp@0.0.88\r\n```","reactions":{"total_count":2,"+1":1,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":0,"eyes":0}}

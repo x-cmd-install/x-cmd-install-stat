@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.5.1"
   latestRelease: "v3.5.1"
   latestPrerelease: "v2.-4.0"
-  collectedAt: 2026-12-18T06:04:43Z
+  collectedAt: 2026-12-19T06:12:13Z
 timeline:
   created: 2016-10-27
   lastCommit: 2026-12-14
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-14
   lastPrerelease: 2020-07-28
 popularity:
-  star: 9536
+  star: 9539
   watcher: 66
   fork: 382
   release: 50
@@ -34,7 +34,7 @@ language:
 totalBytes: 1773798
 recent:
   last30d:
-    since: 2026-11-18
+    since: 2026-11-19
     release: 1
     mergedPR: 2
     openPR: 0
@@ -42,15 +42,15 @@ recent:
     openIssue: 2
     commit: 15
   last60d:
-    since: 2026-10-19
+    since: 2026-10-20
     release: 2
-    mergedPR: 8
-    openPR: 3
+    mergedPR: 7
+    openPR: 2
     closedIssue: 5
     openIssue: 2
     commit: 60
   last90d:
-    since: 2026-09-19
+    since: 2026-09-20
     release: 2
     mergedPR: 30
     openPR: 3
@@ -58,15 +58,15 @@ recent:
     openIssue: 2
     commit: 155
   last180d:
-    since: 2026-06-21
+    since: 2026-06-22
     release: 3
-    mergedPR: 56
+    mergedPR: 55
     openPR: 3
     closedIssue: 50
     openIssue: 2
     commit: 217
   last360d:
-    since: 2025-12-23
+    since: 2025-12-24
     release: 3
     mergedPR: 171
     openPR: 3
@@ -74,9 +74,9 @@ recent:
     openIssue: 2
     commit: 606
   last720d:
-    since: 2024-12-28
+    since: 2024-12-29
     release: 5
-    mergedPR: 267
+    mergedPR: 266
     openPR: 3
     closedIssue: 222
     openIssue: 2
@@ -90,7 +90,7 @@ total:
   commit: 8918
 ---
 path: /home/runner/.x-repo/github.com/saulpw/visidata
-collectedAt: 2026-12-18T06:04:49Z
+collectedAt: 2026-12-19T06:12:17Z
 loc:
   Python:
     code: 35618
@@ -289,4 +289,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 4 are checked with a SAST tool'
 ---
-{"id":482390361,"author":{"login":"saulbert","id":262750122,"node_id":"U_kgDOD6k_qg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBEu2Gc4cwLFZ","tag_name":"v3.5.1","target_commitish":"develop","name":"v3.5.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-14T20:29:23Z","updated_at":"2026-12-14T22:30:59Z","published_at":"2026-12-14T22:30:59Z","assets":[{"id":882075063,"node_id":"RA_kwDOBEu2Gc40k2W3","name":"man.md","label":"","uploader":{"login":"saulbert","id":262750122,"node_id":"U_kgDOD6k_qg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/markdown; charset=utf-8","state":"uploaded","size":148891,"digest":"sha256:ec1a340ad40399d9279166e5d33980fd86c5b36ab55e345867ffa58bc13ea9ae","download_count":7,"created_at":"2026-12-14T22:30:57Z","updated_at":"2026-12-14T22:30:58Z"}],"body":"# v3.5.1\n\nv3.5.1 is a security release, with a handful of bugfixes along for the ride.\n\n## Security fixes\n\nThree people reported three security issues:\n\n- **vds**: opening a `.vds` no longer runs code from it.  Expression columns load with their saved values, and only VisiData column classes and registered types are restored, unless the new `allow_code` option is set (`--allow-code`).  A crafted `.vds` could run arbitrary Python on open.  CVE pending, reported by @gistrec.\n- **archive**: zip extraction checks and writes the same path, so a member named `../x` can no longer replace an existing file in the destination without the overwrite confirmation (or despite `--overwrite=n`).  Members that resolve outside the destination are refused.  CVE pending, reported by @AGMD-RBLX.\n- **archive**: `Ctrl+O` (sysopen-row) on a zip member opens the extracted temp copy.  A member with an absolute or `../` name is refused, where it used to open the real file at that path in `$EDITOR`.  CVE pending, reported by @mamba666uyee.\n\nYou should upgrade if you open files from sources you don't trust.\n\n## Interface changes\n\n- **`allow_code`** (default off) now gates every format that can carry code, including pickle in the numpy and pandas loaders.  `npy_allow_pickle` and `pandas_allow_pickle` still work, but are deprecated.\n- **vimcompat**: `save-cmdlog` moves to `g Ctrl+D`, so `Ctrl+D` is half-page down. (#3279)\n\n## Improvements\n\n- **xlsx**: load `.xls` and `.xlsx` from archives and compressed files. (#2557)\n- **unzip_http**: send default request headers, so Wayback Machine zip URLs load.\n\n## Bugfixes\n\n- **batch**: exit nonzero when the `-o` save fails @chiliec (#3276)\n- **open**: `-f <filetype>` with a remote url fetches it again for file loaders like csv; regression in 3.4. (#3278)\n- **xlsx**: `-o -` writes to stdout instead of creating a file named `-`. (#2557)\n- **vgit**: don't crash on `vd -f git .`; the status bar shows the branch and in-progress operations, including in linked worktrees @ackalker\n\nThanks to @daviewales, @chiliec, and @ackalker for reports and contributions, and to @gistrec, @AGMD-RBLX, and @mamba666uyee for the security reports.\n\nPlease see the [CHANGELOG](https://github.com/saulpw/visidata/blob/v3.5.1/CHANGELOG.md) for the full list of changes.\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":6}
+{"id":482390361,"author":{"login":"saulbert","id":262750122,"node_id":"U_kgDOD6k_qg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBEu2Gc4cwLFZ","tag_name":"v3.5.1","target_commitish":"develop","name":"v3.5.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-14T20:29:23Z","updated_at":"2026-12-14T22:30:59Z","published_at":"2026-12-14T22:30:59Z","assets":[{"id":882075063,"node_id":"RA_kwDOBEu2Gc40k2W3","name":"man.md","label":"","uploader":{"login":"saulbert","id":262750122,"node_id":"U_kgDOD6k_qg","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/markdown; charset=utf-8","state":"uploaded","size":148891,"digest":"sha256:ec1a340ad40399d9279166e5d33980fd86c5b36ab55e345867ffa58bc13ea9ae","download_count":9,"created_at":"2026-12-14T22:30:57Z","updated_at":"2026-12-14T22:30:58Z"}],"body":"# v3.5.1\n\nv3.5.1 is a security release, with a handful of bugfixes along for the ride.\n\n## Security fixes\n\nThree people reported three security issues:\n\n- **vds**: opening a `.vds` no longer runs code from it.  Expression columns load with their saved values, and only VisiData column classes and registered types are restored, unless the new `allow_code` option is set (`--allow-code`).  A crafted `.vds` could run arbitrary Python on open.  CVE pending, reported by @gistrec.\n- **archive**: zip extraction checks and writes the same path, so a member named `../x` can no longer replace an existing file in the destination without the overwrite confirmation (or despite `--overwrite=n`).  Members that resolve outside the destination are refused.  CVE pending, reported by @AGMD-RBLX.\n- **archive**: `Ctrl+O` (sysopen-row) on a zip member opens the extracted temp copy.  A member with an absolute or `../` name is refused, where it used to open the real file at that path in `$EDITOR`.  CVE pending, reported by @mamba666uyee.\n\nYou should upgrade if you open files from sources you don't trust.\n\n## Interface changes\n\n- **`allow_code`** (default off) now gates every format that can carry code, including pickle in the numpy and pandas loaders.  `npy_allow_pickle` and `pandas_allow_pickle` still work, but are deprecated.\n- **vimcompat**: `save-cmdlog` moves to `g Ctrl+D`, so `Ctrl+D` is half-page down. (#3279)\n\n## Improvements\n\n- **xlsx**: load `.xls` and `.xlsx` from archives and compressed files. (#2557)\n- **unzip_http**: send default request headers, so Wayback Machine zip URLs load.\n\n## Bugfixes\n\n- **batch**: exit nonzero when the `-o` save fails @chiliec (#3276)\n- **open**: `-f <filetype>` with a remote url fetches it again for file loaders like csv; regression in 3.4. (#3278)\n- **xlsx**: `-o -` writes to stdout instead of creating a file named `-`. (#2557)\n- **vgit**: don't crash on `vd -f git .`; the status bar shows the branch and in-progress operations, including in linked worktrees @ackalker\n\nThanks to @daviewales, @chiliec, and @ackalker for reports and contributions, and to @gistrec, @AGMD-RBLX, and @mamba666uyee for the security reports.\n\nPlease see the [CHANGELOG](https://github.com/saulpw/visidata/blob/v3.5.1/CHANGELOG.md) for the full list of changes.\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":6}

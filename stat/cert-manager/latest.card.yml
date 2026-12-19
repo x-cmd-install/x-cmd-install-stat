@@ -2,25 +2,25 @@ about:
   description: "Automatically provision and manage TLS certificates in Kubernetes"
   license: Apache-2.0
   homepage: https://cert-manager.io
-  head: 11138a5
+  head: 6686028
   archived: false
   latestVersion: "v1.22.0"
   latestRelease: "v1.22.0"
   latestPrerelease: "v1.22.0-beta.0"
-  collectedAt: 2026-12-18T05:33:24Z
+  collectedAt: 2026-12-19T05:24:22Z
 timeline:
   created: 2017-05-24
-  lastCommit: 2026-12-17
+  lastCommit: 2026-12-19
   lastVersion: 2026-12-17
   lastRelease: 2026-12-17
   lastPrerelease: 2026-12-10
 popularity:
-  star: 14215
+  star: 14214
   watcher: 143
-  fork: 2541
+  fork: 2545
   release: 263
   contributor: 571
-  pullRequest: 5553
+  pullRequest: 5563
   issue: 3881
 language:
   Go: 6413304
@@ -32,63 +32,63 @@ language:
 totalBytes: 6696940
 recent:
   last30d:
-    since: 2026-11-18
+    since: 2026-11-19
     release: 4
-    mergedPR: 91
-    openPR: 31
-    closedIssue: 10
-    openIssue: 12
-    commit: 176
+    mergedPR: 93
+    openPR: 36
+    closedIssue: 9
+    openIssue: 11
+    commit: 187
   last60d:
-    since: 2026-10-19
+    since: 2026-10-20
     release: 6
-    mergedPR: 178
-    openPR: 39
-    closedIssue: 22
-    openIssue: 22
-    commit: 293
+    mergedPR: 179
+    openPR: 43
+    closedIssue: 23
+    openIssue: 21
+    commit: 304
   last90d:
-    since: 2026-09-19
+    since: 2026-09-20
     release: 6
-    mergedPR: 251
-    openPR: 51
-    closedIssue: 28
-    openIssue: 27
-    commit: 402
+    mergedPR: 254
+    openPR: 56
+    closedIssue: 29
+    openIssue: 26
+    commit: 413
   last180d:
-    since: 2026-06-21
+    since: 2026-06-22
     release: 13
-    mergedPR: 561
-    openPR: 78
+    mergedPR: 562
+    openPR: 83
     closedIssue: 74
-    openIssue: 51
-    commit: 875
+    openIssue: 50
+    commit: 886
   last360d:
-    since: 2025-12-23
+    since: 2025-12-24
     release: 25
-    mergedPR: 917
-    openPR: 105
-    closedIssue: 125
-    openIssue: 83
-    commit: 1535
+    mergedPR: 921
+    openPR: 110
+    closedIssue: 126
+    openIssue: 82
+    commit: 1546
   last720d:
-    since: 2024-12-28
+    since: 2024-12-29
     release: 51
-    mergedPR: 1410
-    openPR: 117
-    closedIssue: 316
-    openIssue: 115
-    commit: 2607
+    mergedPR: 1415
+    openPR: 122
+    closedIssue: 317
+    openIssue: 114
+    commit: 2617
 total:
   release: 263
-  mergedPR: 4475
-  openPR: 124
-  closedIssue: 3730
-  openIssue: 151
-  commit: 11825
+  mergedPR: 4480
+  openPR: 129
+  closedIssue: 3731
+  openIssue: 150
+  commit: 11835
 ---
 path: /home/runner/.x-repo/github.com/cert-manager/cert-manager
-collectedAt: 2026-12-18T05:33:40Z
+collectedAt: 2026-12-19T05:24:34Z
 loc:
   Go:
     code: 189281
@@ -141,20 +141,19 @@ total:
   blanks: 25877
   files: 1178
 ---
-date: "2026-12-17T18:15:39Z"
+date: "2026-12-19T03:56:40Z"
 repo:
   name: github.com/cert-manager/cert-manager
-  commit: 11138a5c125d678fc7e02ea6b5f59adf5ca3c6db
+  commit: 6686028b2c8a7731767295d39805937abb3361d4
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.5
 checks:
-  - name: Dependency-Update-Tool
+  - name: Code-Review
     score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: RenovateBot: .github/renovate.json5:1'
+    reason: all changesets reviewed
+    details: null
   - name: Security-Policy
     score: 9
     reason: security policy file detected
@@ -163,13 +162,21 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Code-Review
+  - name: Token-Permissions
     score: 10
-    reason: all changesets reviewed
-    details: null
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/govulncheck.yaml:14'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards.yml:11'
+      - 'Info: no jobLevel write permissions found'
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: RenovateBot: .github/renovate.json5:1'
   - name: Maintained
     score: 10
-    reason: 30 commit(s) and 18 issue activity found in the last 90 days -- score normalized to 10
+    reason: 30 commit(s) and 28 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Packaging
     score: -1
@@ -180,13 +187,6 @@ checks:
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
-  - name: Token-Permissions
-    score: 10
-    reason: GitHub workflow tokens follow principle of least privilege
-    details:
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/govulncheck.yaml:14'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards.yml:11'
-      - 'Info: no jobLevel write permissions found'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -197,29 +197,16 @@ checks:
     details:
       - 'Info:   5 out of   5 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   1 out of   1 third-party GitHubAction dependencies pinned'
+  - name: CII-Best-Practices
+    score: 5
+    reason: 'badge detected: Passing'
+    details: null
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: CII-Best-Practices
-    score: 5
-    reason: 'badge detected: Passing'
-    details: null
-  - name: SAST
-    score: 0
-    reason: SAST tool is not run on all commits -- score normalized to 0
-    details:
-      - 'Warn: 0 commits out of 30 are checked with a SAST tool'
-  - name: Vulnerabilities
-    score: 10
-    reason: 0 existing vulnerabilities detected
-    details: null
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -239,6 +226,19 @@ checks:
       - 'Warn: release artifact v1.22.0-beta.0 does not have provenance: https://api.github.com/repos/cert-manager/cert-manager/releases/477219592'
       - 'Warn: release artifact v1.22.0-alpha.0 does not have provenance: https://api.github.com/repos/cert-manager/cert-manager/releases/456925969'
       - 'Warn: release artifact v1.20.5 does not have provenance: https://api.github.com/repos/cert-manager/cert-manager/releases/426501290'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
+  - name: Vulnerabilities
+    score: 10
+    reason: 0 existing vulnerabilities detected
+    details: null
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 30 are checked with a SAST tool'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed

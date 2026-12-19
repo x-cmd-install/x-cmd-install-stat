@@ -2,64 +2,64 @@ about:
   description: "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills."
   license: MIT
   homepage: 
-  head: 57a921f
+  head: 1306f19
   archived: false
-  latestVersion: "v0.20.1"
-  latestRelease: "v0.20.1"
+  latestVersion: "v0.20.3"
+  latestRelease: "v0.20.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-18T05:40:04Z
+  collectedAt: 2026-12-19T05:30:05Z
 timeline:
   created: 2025-12-23
-  lastCommit: 2026-12-15
-  lastVersion: 2026-12-15
-  lastRelease: 2026-12-15
+  lastCommit: 2026-12-18
+  lastVersion: 2026-12-18
+  lastRelease: 2026-12-18
   lastPrerelease: 
 popularity:
-  star: 6749
+  star: 6752
   watcher: 45
-  fork: 1005
-  release: 183
+  fork: 1006
+  release: 185
   contributor: 71
   pullRequest: 249
   issue: 196
 language:
-  Python: 3904194
-totalBytes: 3904194
+  Python: 3918306
+totalBytes: 3918306
 recent:
   last30d:
-    since: 2026-11-18
-    release: 15
+    since: 2026-11-19
+    release: 17
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-19
-    release: 23
+    since: 2026-10-20
+    release: 25
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-19
-    release: 35
+    since: 2026-09-20
+    release: 37
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-21
-    release: 68
+    since: 2026-06-22
+    release: 70
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-23
+    since: 2025-12-24
     release: 100
     mergedPR: 0
     openPR: 0
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-28
+    since: 2024-12-29
     release: 100
     mergedPR: 0
     openPR: 0
@@ -75,20 +75,20 @@ recent:
     openIssue: 0
     commit: 0
 total:
-  release: 183
+  release: 185
   mergedPR: 197
   openPR: 0
-  closedIssue: 195
-  openIssue: 1
-  commit: 1078
+  closedIssue: 196
+  openIssue: 0
+  commit: 1081
 ---
 path: /home/runner/.x-repo/github.com/jacob-bd/notebooklm-mcp-cli
-collectedAt: 2026-12-18T05:40:08Z
+collectedAt: 2026-12-19T05:30:07Z
 loc:
   Python:
-    code: 84618
-    comments: 3036
-    blanks: 16327
+    code: 84913
+    comments: 3038
+    blanks: 16383
     files: 345
   Json:
     code: 84
@@ -102,15 +102,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 10593
-    blanks: 4485
+    comments: 10627
+    blanks: 4494
     files: 45
 total:
-  code: 87273
-  comments: 14272
-  blanks: 21207
+  code: 87568
+  comments: 14308
+  blanks: 21272
   files: 393
 ---
 
 ---
-{"id":484003237,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4c2U2l","tag_name":"v0.20.1","target_commitish":"main","name":"v0.20.1 — Visualizer Video Downloads, Direct Artifact Share Links & Full Immersive Metadata","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-15T22:54:27Z","updated_at":"2026-12-15T22:59:25Z","published_at":"2026-12-15T22:57:32Z","assets":[{"id":887560579,"node_id":"RA_kwDOQtfMFM405xmD","name":"notebooklm-mcp-0.20.1.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2615,"digest":"sha256:08f28470e4fc93938d38d65835e931fbd4775be5da2fac47139bb3cbd1d2ec76","download_count":16,"created_at":"2026-12-15T22:59:25Z","updated_at":"2026-12-15T22:59:25Z"}],"body":"### Added\n\n- **Download Audio Overviews as Visualizer Video (`.mp4`):**\n  - Added `audio_format=\"video\"` to MCP `download_artifact` (default remains `\"audio\"` for `.m4a`) and `--video` / `--format video` to CLI `nlm download audio` (mirrored in `nlm download audio` verb parity). Downloads Google's `video/mp4` visualizer stream from Audio Overviews (such as Immersive Audio) when available, matching Gemini Notebook's \"Download video\" menu action.\n  - Added extension validation (rejecting `.m4a`/`.mp3` when downloading visualizer video) and a clear hint when an audio artifact has no visualizer stream.\n- **Direct Artifact Sharing Links (`artifact_id`):**\n  - Added optional `artifact_id` to MCP `notebook_share_status`, `notebook_share_public`, `notebook_share_invite`, and `notebook_share_batch`, and `--artifact-id` / `--id` to CLI `nlm share status`, `public`, `private`, `invite`, and `batch` (plus `--json` on `public` and `private`).\n  - Returns the direct artifact link (`{base_url}/notebook/{notebook_id}/artifact/{artifact_id}`, matching Gemini Notebook's \"Share\" / \"Open in new tab\" route) along with the access note that only people who can view the notebook can view the shared artifact.\n- **Full \"View prompt and sources\" & Immersive Audio Metadata in `studio_status`:**\n  - Exposed `artifact_url`, `audio_video_url`, `show_description`, `speaker_descriptions`, and `sound_direction` in `studio_status(include_details=True)` and CLI `nlm studio status --full --json`.\n\n### Fixed\n\n- **Immersive Audio duration parsing:** Fixed `duration_seconds` extraction in `StudioMixin._parse_studio_artifact` to fall back to `audio_options[6][0]` (`[seconds, nanos]`) used by Immersive Audio artifacts (classic audio uses `audio_options[9][0]`).\n\n**Full Changelog**: https://github.com/jacob-bd/gemini-notebook-mcp-cli/compare/v0.20.0...v0.20.1"}
+{"id":488582817,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4dHy6h","tag_name":"v0.20.3","target_commitish":"main","name":"v0.20.3 — Universal Skill Upload Zip for Claude & Gemini","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-18T23:12:00Z","updated_at":"2026-12-18T23:14:10Z","published_at":"2026-12-18T23:12:03Z","assets":[{"id":903474147,"node_id":"RA_kwDOQtfMFM412evj","name":"notebooklm-mcp-0.20.3.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2616,"digest":"sha256:6c06fd9f14abbf3c054426038418df879537296c762f494d22cd71e672cd1617","download_count":1,"created_at":"2026-12-18T23:14:10Z","updated_at":"2026-12-18T23:14:10Z"}],"body":"## Fixed\n\n- **Universal skill zip compatibility for Gemini app and Claude:** Fixed two validation failures that caused the Gemini Mac app to reject `nlm-skill-v<version>.zip` (`SkillValidationError code=4` and `saveSkill() INVALID_ARGUMENT code=3`) while staying compatible with Claude Desktop and claude.ai:\n  - Shortened the `SKILL.md` frontmatter description to a clean 211-character plain-text summary (no backticks or nested quotes).\n  - Replaced six invalid `https://...` / `https://youtube.com/...` placeholder URLs in `SKILL.md` with valid example URLs (`https://example.com/page` and `https://www.youtube.com/watch?v=VIDEO_ID`).\n  - Fixed a stray 4-backtick code fence around CLI Authentication in `SKILL.md`.\n  - Wrote explicit Unix directory (`0755`) and regular-file (`0644`) zip entry metadata in `nlm skill package` (and set `0644` permissions on the generated zip archive).\n\n## Changed\n\n- **Unified upload option in `nlm setup` and docs:** Renamed the single upload-zip row from **Claude Desktop / claude.ai** to **Claude Desktop / claude.ai / Gemini app** across `nlm setup`, `nlm skill list/update/package`, upload instructions, `README.md`, and guides — one `nlm-skill-v0.20.3.zip` works across all three."}
