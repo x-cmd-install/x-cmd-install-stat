@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.14.0"
   latestRelease: "v2.14.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-19T06:23:16Z
+  collectedAt: 2026-12-20T05:52:29Z
 timeline:
   created: 2026-03-21
   lastCommit: 2026-12-18
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-15
   lastPrerelease: 
 popularity:
-  star: 30022
-  watcher: 107
-  fork: 2756
+  star: 30078
+  watcher: 108
+  fork: 2769
   release: 28
   contributor: 139
-  pullRequest: 923
-  issue: 533
+  pullRequest: 935
+  issue: 541
 language:
   Python: 12800438
   TypeScript: 76126
@@ -33,63 +33,63 @@ language:
 totalBytes: 12942323
 recent:
   last30d:
-    since: 2026-11-19
+    since: 2026-11-20
     release: 4
-    mergedPR: 95
-    openPR: 107
-    closedIssue: 23
-    openIssue: 97
+    mergedPR: 94
+    openPR: 118
+    closedIssue: 22
+    openIssue: 104
     commit: 232
   last60d:
-    since: 2026-10-20
+    since: 2026-10-21
     release: 10
-    mergedPR: 233
-    openPR: 131
-    closedIssue: 85
-    openIssue: 128
+    mergedPR: 227
+    openPR: 142
+    closedIssue: 84
+    openIssue: 136
     commit: 838
   last90d:
-    since: 2026-09-20
+    since: 2026-09-21
     release: 12
-    mergedPR: 395
-    openPR: 145
+    mergedPR: 391
+    openPR: 157
     closedIssue: 172
-    openIssue: 146
+    openIssue: 154
     commit: 1271
   last180d:
-    since: 2026-06-22
+    since: 2026-06-23
     release: 28
-    mergedPR: 611
-    openPR: 161
-    closedIssue: 299
-    openIssue: 159
+    mergedPR: 601
+    openPR: 172
+    closedIssue: 290
+    openIssue: 166
     commit: 1559
   last360d:
-    since: 2025-12-24
+    since: 2025-12-25
     release: 28
     mergedPR: 679
-    openPR: 163
+    openPR: 175
     closedIssue: 367
-    openIssue: 166
+    openIssue: 174
     commit: 1644
   last720d:
-    since: 2024-12-29
+    since: 2024-12-30
     release: 28
     mergedPR: 679
-    openPR: 163
+    openPR: 175
     closedIssue: 367
-    openIssue: 166
+    openIssue: 174
     commit: 3618
 total:
   release: 28
   mergedPR: 685
-  openPR: 163
+  openPR: 175
   closedIssue: 367
-  openIssue: 166
+  openIssue: 174
   commit: 3618
 ---
 path: /home/runner/.x-repo/github.com/nvidia/skillspector
-collectedAt: 2026-12-19T06:23:24Z
+collectedAt: 2026-12-20T05:52:35Z
 loc:
   Python:
     code: 274243
@@ -154,4 +154,4 @@ total:
 ---
 
 ---
-{"id":483685701,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORsnMJ84c1HVF","tag_name":"v2.14.0","target_commitish":"main","name":"SkillSpector v2.14.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-15T18:17:51Z","updated_at":"2026-12-15T18:20:47Z","published_at":"2026-12-15T18:20:47Z","assets":[{"id":886506549,"node_id":"RA_kwDORsnMJ8401wQ1","name":"skillspector-2.14.0-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1405274,"digest":"sha256:c3e5b68d1094562676cfaf2b12c15935cac06f7b9e9916498cec6b61419109af","download_count":761,"created_at":"2026-12-15T18:20:46Z","updated_at":"2026-12-15T18:20:46Z"},{"id":886506548,"node_id":"RA_kwDORsnMJ8401wQ0","name":"skillspector-2.14.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":1294124,"digest":"sha256:5485cd90f3ffac49a696134611a3e7b031e6af78dde01ac54fd226b5f7a482b8","download_count":64,"created_at":"2026-12-15T18:20:46Z","updated_at":"2026-12-15T18:20:46Z"}],"body":"# SkillSpector 2.14.0\n\nThis release brings the 2.13 maintenance fixes onto the same release line as the current scanner. Earlier release notes are available alongside the [2.13.9 release notes](skillspector-2.13.9.md).\n\n## Scanning skills\n\n- Detect commands in closed Markdown examples and nested lists while treating table header labels as documentation. Preserve the location of a security finding when a quoted command follows an opening brace.\n- Follow literal command names and arguments passed through shell wrappers, including when a background job changes its own copy of an array. The scan reports incomplete inspection when the parent shell can change the command at runtime.\n- Inspect extensionless Python scripts and distinguish literal Markdown examples from commands. The scanner also handles long quoted fences, shell output, and PowerShell expressions with bounded processing.\n- Report when content inside an archive could not be inspected. CLI gates that require complete inspection account for limits reached during the scan.\n- Installation checks consider active critical findings. Dependency analysis distinguishes pinned packages and container images and prioritizes findings from transitive dependencies.\n\n## Running the scanner\n\n- YARA rule loading accounts for CPU time, time waiting for the rules lock, and the overall workflow deadline separately. Brief scheduling delays can now clear without losing findings.\n- The scanner container runs as an unprivileged user. Git access during transitive dependency inspection is isolated, and proxy connections require TLS verification.\n- Windows path resolution applies the scan's authorization checks. The Pi integration redacts sensitive output and checks the selected report directory when publishing a report.\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":483685701,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDORsnMJ84c1HVF","tag_name":"v2.14.0","target_commitish":"main","name":"SkillSpector v2.14.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-15T18:17:51Z","updated_at":"2026-12-15T18:20:47Z","published_at":"2026-12-15T18:20:47Z","assets":[{"id":886506549,"node_id":"RA_kwDORsnMJ8401wQ1","name":"skillspector-2.14.0-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1405274,"digest":"sha256:c3e5b68d1094562676cfaf2b12c15935cac06f7b9e9916498cec6b61419109af","download_count":900,"created_at":"2026-12-15T18:20:46Z","updated_at":"2026-12-15T18:20:46Z"},{"id":886506548,"node_id":"RA_kwDORsnMJ8401wQ0","name":"skillspector-2.14.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":1294124,"digest":"sha256:5485cd90f3ffac49a696134611a3e7b031e6af78dde01ac54fd226b5f7a482b8","download_count":83,"created_at":"2026-12-15T18:20:46Z","updated_at":"2026-12-15T18:20:46Z"}],"body":"# SkillSpector 2.14.0\n\nThis release brings the 2.13 maintenance fixes onto the same release line as the current scanner. Earlier release notes are available alongside the [2.13.9 release notes](skillspector-2.13.9.md).\n\n## Scanning skills\n\n- Detect commands in closed Markdown examples and nested lists while treating table header labels as documentation. Preserve the location of a security finding when a quoted command follows an opening brace.\n- Follow literal command names and arguments passed through shell wrappers, including when a background job changes its own copy of an array. The scan reports incomplete inspection when the parent shell can change the command at runtime.\n- Inspect extensionless Python scripts and distinguish literal Markdown examples from commands. The scanner also handles long quoted fences, shell output, and PowerShell expressions with bounded processing.\n- Report when content inside an archive could not be inspected. CLI gates that require complete inspection account for limits reached during the scan.\n- Installation checks consider active critical findings. Dependency analysis distinguishes pinned packages and container images and prioritizes findings from transitive dependencies.\n\n## Running the scanner\n\n- YARA rule loading accounts for CPU time, time waiting for the rules lock, and the overall workflow deadline separately. Brief scheduling delays can now clear without losing findings.\n- The scanner container runs as an unprivileged user. Git access during transitive dependency inspection is isolated, and proxy connections require TLS verification.\n- Windows path resolution applies the scan's authorization checks. The Pi integration redacts sensitive output and checks the selected report directory when publishing a report.\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":1,"confused":0,"heart":0,"rocket":0,"eyes":0}}

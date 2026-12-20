@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.7.5"
   latestRelease: "v3.7.5"
   latestPrerelease: "v3.7.0-rc.0"
-  collectedAt: 2026-12-19T05:09:47Z
+  collectedAt: 2026-12-20T04:56:11Z
 timeline:
   created: 2013-07-06
   lastCommit: 2026-12-18
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 2026-06-01
 popularity:
-  star: 52759
-  watcher: 1276
-  fork: 10673
+  star: 52771
+  watcher: 1277
+  fork: 10678
   release: 304
   contributor: 1020
-  pullRequest: 15106
+  pullRequest: 15113
   issue: 7440
 language:
   Go: 5913290
@@ -32,63 +32,63 @@ language:
 totalBytes: 6173277
 recent:
   last30d:
-    since: 2026-11-19
-    release: 4
-    mergedPR: 84
-    openPR: 125
+    since: 2026-11-20
+    release: 3
+    mergedPR: 82
+    openPR: 127
     closedIssue: 6
-    openIssue: 53
-    commit: 112
+    openIssue: 49
+    commit: 82
   last60d:
-    since: 2026-10-20
+    since: 2026-10-21
     release: 9
-    mergedPR: 165
-    openPR: 175
+    mergedPR: 161
+    openPR: 181
     closedIssue: 42
-    openIssue: 90
-    commit: 237
+    openIssue: 88
+    commit: 206
   last90d:
-    since: 2026-09-20
+    since: 2026-09-21
     release: 12
-    mergedPR: 225
-    openPR: 214
+    mergedPR: 219
+    openPR: 220
     closedIssue: 58
     openIssue: 105
-    commit: 312
+    commit: 300
   last180d:
-    since: 2026-06-22
+    since: 2026-06-23
     release: 18
     mergedPR: 402
-    openPR: 295
+    openPR: 301
     closedIssue: 88
     openIssue: 149
-    commit: 592
+    commit: 572
   last360d:
-    since: 2025-12-24
+    since: 2025-12-25
     release: 35
     mergedPR: 839
-    openPR: 371
-    closedIssue: 190
+    openPR: 377
+    closedIssue: 188
     openIssue: 165
-    commit: 1386
+    commit: 1378
   last720d:
-    since: 2024-12-29
+    since: 2024-12-30
     release: 63
     mergedPR: 1880
-    openPR: 391
-    closedIssue: 509
+    openPR: 397
+    closedIssue: 508
     openIssue: 191
     commit: 3283
 total:
   release: 304
   mergedPR: 10901
-  openPR: 402
+  openPR: 408
   closedIssue: 7224
   openIssue: 216
   commit: 25553
 ---
 path: /home/runner/.x-repo/github.com/etcd-io/etcd
-collectedAt: 2026-12-19T05:10:00Z
+collectedAt: 2026-12-20T04:56:22Z
 loc:
   Go:
     code: 169615
@@ -161,7 +161,7 @@ total:
   blanks: 31501
   files: 1305
 ---
-date: "2026-12-18T14:08:52Z"
+date: "2026-12-20T01:47:23Z"
 repo:
   name: github.com/etcd-io/etcd
   commit: 2288f7472b9cc2380ca54c5f57b0aa3635e4bdb1
@@ -170,11 +170,27 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 7
 checks:
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
   - name: Dangerous-Workflow
     score: 0
     reason: dangerous workflow patterns detected
     details:
       - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 11 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Security-Policy
+    score: 9
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: .github/SECURITY.md:1'
+      - 'Info: Found linked content: .github/SECURITY.md:1'
+      - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
+      - 'Info: Found text in security policy: .github/SECURITY.md:1'
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
@@ -198,49 +214,20 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/measure-testgrid-flakiness.yaml:8'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards.yml:12'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/verify-released-assets.yaml:3'
-  - name: Security-Policy
-    score: 9
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: .github/SECURITY.md:1'
-      - 'Info: Found linked content: .github/SECURITY.md:1'
-      - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
-      - 'Info: Found text in security policy: .github/SECURITY.md:1'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Maintained
+  - name: License
     score: 10
-    reason: 30 commit(s) and 11 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Code-Review
-    score: 10
-    reason: all changesets reviewed
-    details: null
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: CII-Best-Practices
     score: 5
     reason: 'badge detected: Passing'
     details: null
-  - name: Signed-Releases
-    score: 0
-    reason: Project has not signed or included provenance with any releases.
-    details:
-      - 'Warn: release artifact v3.7.5 not signed: https://api.github.com/repos/etcd-io/etcd/releases/484086645'
-      - 'Warn: release artifact v3.6.18 not signed: https://api.github.com/repos/etcd-io/etcd/releases/484070408'
-      - 'Warn: release artifact v3.5.37 not signed: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
-      - 'Warn: release artifact v3.7.4 not signed: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
-      - 'Warn: release artifact v3.6.17 not signed: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
-      - 'Warn: release artifact v3.7.5 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/484086645'
-      - 'Warn: release artifact v3.6.18 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/484070408'
-      - 'Warn: release artifact v3.5.37 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
-      - 'Warn: release artifact v3.7.4 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
-      - 'Warn: release artifact v3.6.17 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
-      - 'Warn: release artifact v3.7.5 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484086645'
-      - 'Warn: release artifact v3.6.18 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484070408'
-      - 'Warn: release artifact v3.5.37 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
-      - 'Warn: release artifact v3.7.4 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
-      - 'Warn: release artifact v3.6.17 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
   - name: Pinned-Dependencies
     score: 6
     reason: dependency not pinned by hash detected -- score normalized to 6
@@ -262,27 +249,11 @@ checks:
     reason: 1 existing vulnerabilities detected
     details:
       - 'Warn: Project is vulnerable to: https://osv.dev/GO-2026-6222'
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/antithesis-test.yml:40'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed
@@ -291,6 +262,35 @@ checks:
       - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:30'
       - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:76'
       - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:121'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact v3.7.5 not signed: https://api.github.com/repos/etcd-io/etcd/releases/484086645'
+      - 'Warn: release artifact v3.6.18 not signed: https://api.github.com/repos/etcd-io/etcd/releases/484070408'
+      - 'Warn: release artifact v3.5.37 not signed: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
+      - 'Warn: release artifact v3.7.4 not signed: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
+      - 'Warn: release artifact v3.6.17 not signed: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
+      - 'Warn: release artifact v3.7.5 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/484086645'
+      - 'Warn: release artifact v3.6.18 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/484070408'
+      - 'Warn: release artifact v3.5.37 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
+      - 'Warn: release artifact v3.7.4 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
+      - 'Warn: release artifact v3.6.17 is not immutable: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
+      - 'Warn: release artifact v3.7.5 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484086645'
+      - 'Warn: release artifact v3.6.18 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484070408'
+      - 'Warn: release artifact v3.5.37 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
+      - 'Warn: release artifact v3.7.4 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
+      - 'Warn: release artifact v3.6.17 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: CI-Tests
     score: 10
     reason: 15 out of 15 merged PRs checked by a CI test -- score normalized to 10
@@ -301,4 +301,4 @@ checks:
     details:
       - 'Info: found contributions from: MicrosoftCopilot, NVIDIA, akiunlocks, authzed, bethanygovernment, boltdb, broadcom, cayleygraph, clouddragons, cncf-maintainers, cockroach labs, containerd, edgebit, etcd-io, fly.io, google, goraft, huawei, hyscale-lab, ibm, inmar intelligence, kubernetes, kubernetes-sigs, leptonai, microsoft, middlemost, nvidia, opencontainers, rclone, red hat, sequoia, sinatra, snowflake (@ex-googler), vmware, vmware by broadcom'
 ---
-{"id":484086645,"author":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAKtHts4c2pN1","tag_name":"v3.7.5","target_commitish":"main","name":"v3.7.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-16T00:28:19Z","updated_at":"2026-12-16T00:38:52Z","published_at":"2026-12-16T00:38:52Z","assets":[{"id":887891324,"node_id":"RA_kwDOAKtHts407CV8","name":"etcd-v3.7.5-darwin-amd64.zip","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24534365,"digest":"sha256:ad1349e367ea960e42d8a13921bec96ed6295024f57a4c287a2a27a73c38495a","download_count":256,"created_at":"2026-12-16T00:37:18Z","updated_at":"2026-12-16T00:37:20Z"},{"id":887891113,"node_id":"RA_kwDOAKtHts407CSp","name":"etcd-v3.7.5-darwin-arm64.zip","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22931492,"digest":"sha256:a081a6600666139ead6de9b0bc60e05781d59735f910e48c1bd447a4e530f7e1","download_count":313,"created_at":"2026-12-16T00:37:14Z","updated_at":"2026-12-16T00:37:17Z"},{"id":887890750,"node_id":"RA_kwDOAKtHts407CM-","name":"etcd-v3.7.5-linux-amd64.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":23996548,"digest":"sha256:c94423a71b2fd7ce4f291968ae7d7bc76194ee16b99d2d8a83001f25f64712b4","download_count":4539,"created_at":"2026-12-16T00:37:07Z","updated_at":"2026-12-16T00:37:09Z"},{"id":887890501,"node_id":"RA_kwDOAKtHts407CJF","name":"etcd-v3.7.5-linux-arm64.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":21970947,"digest":"sha256:f213bf7cad661ff125d07dae8f9453425861a214e27946eab7d71babba20b9db","download_count":717,"created_at":"2026-12-16T00:37:04Z","updated_at":"2026-12-16T00:37:06Z"},{"id":887890303,"node_id":"RA_kwDOAKtHts407CF_","name":"etcd-v3.7.5-linux-ppc64le.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":22147639,"digest":"sha256:037bda0ae81dee584a65c874f4176a3566d24eb1d3468ad7c903888d559940fb","download_count":110,"created_at":"2026-12-16T00:37:01Z","updated_at":"2026-12-16T00:37:02Z"},{"id":887890032,"node_id":"RA_kwDOAKtHts407CBw","name":"etcd-v3.7.5-linux-s390x.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":23685005,"digest":"sha256:8eebdce12179928e4fd5264c2a3ae59c41da9366de10ce52459abb5fc5dd56ce","download_count":109,"created_at":"2026-12-16T00:36:57Z","updated_at":"2026-12-16T00:36:59Z"},{"id":887890911,"node_id":"RA_kwDOAKtHts407CPf","name":"etcd-v3.7.5-windows-amd64.zip","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24518734,"digest":"sha256:48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b","download_count":563,"created_at":"2026-12-16T00:37:10Z","updated_at":"2026-12-16T00:37:13Z"},{"id":887891512,"node_id":"RA_kwDOAKtHts407CY4","name":"SHA256SUMS","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":676,"digest":"sha256:8b0a7b01cb6d03b7a47ce1e001c011de91791465afe235546206e2e70a4cfbe3","download_count":893,"created_at":"2026-12-16T00:37:22Z","updated_at":"2026-12-16T00:37:22Z"}],"body":"Please check out [CHANGELOG](https://github.com/etcd-io/etcd/blob/main/CHANGELOG/CHANGELOG-3.7.md) for a full list of changes. And make sure to read [upgrade guide](https://etcd.io/docs/v3.7/upgrades/upgrade_3_7/) before upgrading etcd (there may be breaking changes).\r\n\r\nFor installation guides, please check out [play.etcd.io](http://play.etcd.io) and [operating etcd](https://etcd.io/docs/v3.7/op-guide/). Latest support status for common architectures and operating systems can be found at [supported platforms](https://etcd.io/docs/v3.7/op-guide/supported-platform/).\r\n\r\n###### Linux\r\n\r\n```sh\r\nETCD_VER=v3.7.5\r\n\r\n# choose either URL\r\nGOOGLE_URL=https://storage.googleapis.com/etcd\r\nGITHUB_URL=https://github.com/etcd-io/etcd/releases/download\r\nDOWNLOAD_URL=${GOOGLE_URL}\r\n\r\nrm -f /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz\r\nrm -rf /tmp/etcd-download-test && mkdir -p /tmp/etcd-download-test\r\n\r\ncurl -L ${DOWNLOAD_URL}/${ETCD_VER}/etcd-${ETCD_VER}-linux-amd64.tar.gz -o /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz\r\ntar xzvf /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz -C /tmp/etcd-download-test --strip-components=1 --no-same-owner\r\nrm -f /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz\r\n\r\n/tmp/etcd-download-test/etcd --version\r\n/tmp/etcd-download-test/etcdctl version\r\n/tmp/etcd-download-test/etcdutl version\r\n\r\n# start a local etcd server\r\n/tmp/etcd-download-test/etcd\r\n\r\n# write,read to etcd\r\n/tmp/etcd-download-test/etcdctl --endpoints=localhost:2379 put foo bar\r\n/tmp/etcd-download-test/etcdctl --endpoints=localhost:2379 get foo\r\n```\r\n\r\n###### macOS (Darwin)\r\n\r\n```sh\r\nETCD_VER=v3.7.5\r\n\r\n# choose either URL\r\nGOOGLE_URL=https://storage.googleapis.com/etcd\r\nGITHUB_URL=https://github.com/etcd-io/etcd/releases/download\r\nDOWNLOAD_URL=${GOOGLE_URL}\r\n\r\nrm -f /tmp/etcd-${ETCD_VER}-darwin-amd64.zip\r\nrm -rf /tmp/etcd-download-test && mkdir -p /tmp/etcd-download-test\r\n\r\ncurl -L ${DOWNLOAD_URL}/${ETCD_VER}/etcd-${ETCD_VER}-darwin-amd64.zip -o /tmp/etcd-${ETCD_VER}-darwin-amd64.zip\r\nunzip /tmp/etcd-${ETCD_VER}-darwin-amd64.zip -d /tmp && rm -f /tmp/etcd-${ETCD_VER}-darwin-amd64.zip\r\nmv /tmp/etcd-${ETCD_VER}-darwin-amd64/* /tmp/etcd-download-test && rm -rf mv /tmp/etcd-${ETCD_VER}-darwin-amd64\r\n\r\n/tmp/etcd-download-test/etcd --version\r\n/tmp/etcd-download-test/etcdctl version\r\n/tmp/etcd-download-test/etcdutl version\r\n```\r\n\r\n###### Docker\r\n\r\netcd uses [`gcr.io/etcd-development/etcd`](https://gcr.io/etcd-development/etcd) as a primary container registry, and [`quay.io/coreos/etcd`](https://quay.io/coreos/etcd) as secondary.\r\n\r\n```sh\r\nETCD_VER=v3.7.5\r\n\r\nrm -rf /tmp/etcd-data.tmp && mkdir -p /tmp/etcd-data.tmp && \\\r\n  docker rmi gcr.io/etcd-development/etcd:${ETCD_VER} || true && \\\r\n  docker run \\\r\n  -p 2379:2379 \\\r\n  -p 2380:2380 \\\r\n  --mount type=bind,source=/tmp/etcd-data.tmp,destination=/etcd-data \\\r\n  --name etcd-gcr-${ETCD_VER} \\\r\n  gcr.io/etcd-development/etcd:${ETCD_VER} \\\r\n  /usr/local/bin/etcd \\\r\n  --name s1 \\\r\n  --data-dir /etcd-data \\\r\n  --listen-client-urls http://0.0.0.0:2379 \\\r\n  --advertise-client-urls http://0.0.0.0:2379 \\\r\n  --listen-peer-urls http://0.0.0.0:2380 \\\r\n  --initial-advertise-peer-urls http://0.0.0.0:2380 \\\r\n  --initial-cluster s1=http://0.0.0.0:2380 \\\r\n  --initial-cluster-token tkn \\\r\n  --initial-cluster-state new \\\r\n  --log-level info \\\r\n  --logger zap \\\r\n  --log-outputs stderr\r\n\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcd --version\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl version\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdutl version\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl endpoint health\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl put foo bar\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl get foo\r\n```\r\n"}
+{"id":484086645,"author":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAKtHts4c2pN1","tag_name":"v3.7.5","target_commitish":"main","name":"v3.7.5","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-16T00:28:19Z","updated_at":"2026-12-16T00:38:52Z","published_at":"2026-12-16T00:38:52Z","assets":[{"id":887891324,"node_id":"RA_kwDOAKtHts407CV8","name":"etcd-v3.7.5-darwin-amd64.zip","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24534365,"digest":"sha256:ad1349e367ea960e42d8a13921bec96ed6295024f57a4c287a2a27a73c38495a","download_count":356,"created_at":"2026-12-16T00:37:18Z","updated_at":"2026-12-16T00:37:20Z"},{"id":887891113,"node_id":"RA_kwDOAKtHts407CSp","name":"etcd-v3.7.5-darwin-arm64.zip","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":22931492,"digest":"sha256:a081a6600666139ead6de9b0bc60e05781d59735f910e48c1bd447a4e530f7e1","download_count":440,"created_at":"2026-12-16T00:37:14Z","updated_at":"2026-12-16T00:37:17Z"},{"id":887890750,"node_id":"RA_kwDOAKtHts407CM-","name":"etcd-v3.7.5-linux-amd64.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":23996548,"digest":"sha256:c94423a71b2fd7ce4f291968ae7d7bc76194ee16b99d2d8a83001f25f64712b4","download_count":6033,"created_at":"2026-12-16T00:37:07Z","updated_at":"2026-12-16T00:37:09Z"},{"id":887890501,"node_id":"RA_kwDOAKtHts407CJF","name":"etcd-v3.7.5-linux-arm64.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":21970947,"digest":"sha256:f213bf7cad661ff125d07dae8f9453425861a214e27946eab7d71babba20b9db","download_count":920,"created_at":"2026-12-16T00:37:04Z","updated_at":"2026-12-16T00:37:06Z"},{"id":887890303,"node_id":"RA_kwDOAKtHts407CF_","name":"etcd-v3.7.5-linux-ppc64le.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":22147639,"digest":"sha256:037bda0ae81dee584a65c874f4176a3566d24eb1d3468ad7c903888d559940fb","download_count":145,"created_at":"2026-12-16T00:37:01Z","updated_at":"2026-12-16T00:37:02Z"},{"id":887890032,"node_id":"RA_kwDOAKtHts407CBw","name":"etcd-v3.7.5-linux-s390x.tar.gz","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":23685005,"digest":"sha256:8eebdce12179928e4fd5264c2a3ae59c41da9366de10ce52459abb5fc5dd56ce","download_count":144,"created_at":"2026-12-16T00:36:57Z","updated_at":"2026-12-16T00:36:59Z"},{"id":887890911,"node_id":"RA_kwDOAKtHts407CPf","name":"etcd-v3.7.5-windows-amd64.zip","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24518734,"digest":"sha256:48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b","download_count":733,"created_at":"2026-12-16T00:37:10Z","updated_at":"2026-12-16T00:37:13Z"},{"id":887891512,"node_id":"RA_kwDOAKtHts407CY4","name":"SHA256SUMS","label":"","uploader":{"login":"ivanvc","id":27286,"node_id":"MDQ6VXNlcjI3Mjg2","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":676,"digest":"sha256:8b0a7b01cb6d03b7a47ce1e001c011de91791465afe235546206e2e70a4cfbe3","download_count":1147,"created_at":"2026-12-16T00:37:22Z","updated_at":"2026-12-16T00:37:22Z"}],"body":"Please check out [CHANGELOG](https://github.com/etcd-io/etcd/blob/main/CHANGELOG/CHANGELOG-3.7.md) for a full list of changes. And make sure to read [upgrade guide](https://etcd.io/docs/v3.7/upgrades/upgrade_3_7/) before upgrading etcd (there may be breaking changes).\r\n\r\nFor installation guides, please check out [play.etcd.io](http://play.etcd.io) and [operating etcd](https://etcd.io/docs/v3.7/op-guide/). Latest support status for common architectures and operating systems can be found at [supported platforms](https://etcd.io/docs/v3.7/op-guide/supported-platform/).\r\n\r\n###### Linux\r\n\r\n```sh\r\nETCD_VER=v3.7.5\r\n\r\n# choose either URL\r\nGOOGLE_URL=https://storage.googleapis.com/etcd\r\nGITHUB_URL=https://github.com/etcd-io/etcd/releases/download\r\nDOWNLOAD_URL=${GOOGLE_URL}\r\n\r\nrm -f /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz\r\nrm -rf /tmp/etcd-download-test && mkdir -p /tmp/etcd-download-test\r\n\r\ncurl -L ${DOWNLOAD_URL}/${ETCD_VER}/etcd-${ETCD_VER}-linux-amd64.tar.gz -o /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz\r\ntar xzvf /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz -C /tmp/etcd-download-test --strip-components=1 --no-same-owner\r\nrm -f /tmp/etcd-${ETCD_VER}-linux-amd64.tar.gz\r\n\r\n/tmp/etcd-download-test/etcd --version\r\n/tmp/etcd-download-test/etcdctl version\r\n/tmp/etcd-download-test/etcdutl version\r\n\r\n# start a local etcd server\r\n/tmp/etcd-download-test/etcd\r\n\r\n# write,read to etcd\r\n/tmp/etcd-download-test/etcdctl --endpoints=localhost:2379 put foo bar\r\n/tmp/etcd-download-test/etcdctl --endpoints=localhost:2379 get foo\r\n```\r\n\r\n###### macOS (Darwin)\r\n\r\n```sh\r\nETCD_VER=v3.7.5\r\n\r\n# choose either URL\r\nGOOGLE_URL=https://storage.googleapis.com/etcd\r\nGITHUB_URL=https://github.com/etcd-io/etcd/releases/download\r\nDOWNLOAD_URL=${GOOGLE_URL}\r\n\r\nrm -f /tmp/etcd-${ETCD_VER}-darwin-amd64.zip\r\nrm -rf /tmp/etcd-download-test && mkdir -p /tmp/etcd-download-test\r\n\r\ncurl -L ${DOWNLOAD_URL}/${ETCD_VER}/etcd-${ETCD_VER}-darwin-amd64.zip -o /tmp/etcd-${ETCD_VER}-darwin-amd64.zip\r\nunzip /tmp/etcd-${ETCD_VER}-darwin-amd64.zip -d /tmp && rm -f /tmp/etcd-${ETCD_VER}-darwin-amd64.zip\r\nmv /tmp/etcd-${ETCD_VER}-darwin-amd64/* /tmp/etcd-download-test && rm -rf mv /tmp/etcd-${ETCD_VER}-darwin-amd64\r\n\r\n/tmp/etcd-download-test/etcd --version\r\n/tmp/etcd-download-test/etcdctl version\r\n/tmp/etcd-download-test/etcdutl version\r\n```\r\n\r\n###### Docker\r\n\r\netcd uses [`gcr.io/etcd-development/etcd`](https://gcr.io/etcd-development/etcd) as a primary container registry, and [`quay.io/coreos/etcd`](https://quay.io/coreos/etcd) as secondary.\r\n\r\n```sh\r\nETCD_VER=v3.7.5\r\n\r\nrm -rf /tmp/etcd-data.tmp && mkdir -p /tmp/etcd-data.tmp && \\\r\n  docker rmi gcr.io/etcd-development/etcd:${ETCD_VER} || true && \\\r\n  docker run \\\r\n  -p 2379:2379 \\\r\n  -p 2380:2380 \\\r\n  --mount type=bind,source=/tmp/etcd-data.tmp,destination=/etcd-data \\\r\n  --name etcd-gcr-${ETCD_VER} \\\r\n  gcr.io/etcd-development/etcd:${ETCD_VER} \\\r\n  /usr/local/bin/etcd \\\r\n  --name s1 \\\r\n  --data-dir /etcd-data \\\r\n  --listen-client-urls http://0.0.0.0:2379 \\\r\n  --advertise-client-urls http://0.0.0.0:2379 \\\r\n  --listen-peer-urls http://0.0.0.0:2380 \\\r\n  --initial-advertise-peer-urls http://0.0.0.0:2380 \\\r\n  --initial-cluster s1=http://0.0.0.0:2380 \\\r\n  --initial-cluster-token tkn \\\r\n  --initial-cluster-state new \\\r\n  --log-level info \\\r\n  --logger zap \\\r\n  --log-outputs stderr\r\n\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcd --version\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl version\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdutl version\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl endpoint health\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl put foo bar\r\ndocker exec etcd-gcr-${ETCD_VER} /usr/local/bin/etcdctl get foo\r\n```\r\n"}
