@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.25.0"
   latestRelease: "v0.25.0"
   latestPrerelease: "v0.10.0rc3"
-  collectedAt: 2026-12-20T05:43:27Z
+  collectedAt: 2026-12-21T06:24:54Z
 timeline:
   created: 2024-09-19
   lastCommit: 2026-12-16
@@ -17,7 +17,7 @@ timeline:
 popularity:
   star: 683
   watcher: 8
-  fork: 114
+  fork: 115
   release: 79
   contributor: 28
   pullRequest: 498
@@ -30,23 +30,23 @@ language:
 totalBytes: 1483987
 recent:
   last30d:
-    since: 2026-11-20
-    release: 4
+    since: 2026-11-21
+    release: 3
     mergedPR: 11
     openPR: 0
     closedIssue: 0
     openIssue: 4
     commit: 11
   last60d:
-    since: 2026-10-21
-    release: 8
-    mergedPR: 26
+    since: 2026-10-22
+    release: 7
+    mergedPR: 23
     openPR: 1
     closedIssue: 2
     openIssue: 4
     commit: 24
   last90d:
-    since: 2026-09-21
+    since: 2026-09-22
     release: 10
     mergedPR: 46
     openPR: 4
@@ -54,23 +54,23 @@ recent:
     openIssue: 7
     commit: 49
   last180d:
-    since: 2026-06-23
+    since: 2026-06-24
     release: 16
-    mergedPR: 128
+    mergedPR: 123
     openPR: 4
     closedIssue: 7
     openIssue: 10
     commit: 118
   last360d:
-    since: 2025-12-25
+    since: 2025-12-26
     release: 38
-    mergedPR: 230
+    mergedPR: 225
     openPR: 4
     closedIssue: 19
     openIssue: 12
     commit: 229
   last720d:
-    since: 2024-12-30
+    since: 2024-12-31
     release: 74
     mergedPR: 420
     openPR: 4
@@ -86,7 +86,7 @@ total:
   commit: 528
 ---
 path: /home/runner/.x-repo/github.com/Azure/co-op-translator
-collectedAt: 2026-12-20T05:43:37Z
+collectedAt: 2026-12-21T06:25:10Z
 loc:
   Python:
     code: 34372
@@ -154,7 +154,7 @@ total:
   blanks: 55742
   files: 1161
 ---
-date: "2026-12-16T05:35:25Z"
+date: "2026-12-21T04:47:59Z"
 repo:
   name: github.com/Azure/co-op-translator
   commit: a81c9b6fd5029ee971bc3f1d5b69b45070d1eed3
@@ -163,10 +163,6 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.2
 checks:
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10
-    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -174,10 +170,6 @@ checks:
   - name: Code-Review
     score: 0
     reason: Found 2/23 approved changesets -- score normalized to 0
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
     details: null
   - name: Security-Policy
     score: 10
@@ -207,6 +199,14 @@ checks:
       - 'Info: found token with ''none'' permissions: .github/workflows/python-publish.yml:1'
       - 'Info: found token with ''none'' permissions: .github/workflows/scorecard.yml:1'
       - 'Info: no jobLevel write permissions found'
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 7 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: Pinned-Dependencies
     score: 10
     reason: all dependencies are pinned
@@ -219,20 +219,9 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: all commits (30) are checked with a SAST tool'
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: PythonAtherisFuzzer integration found: tests/fuzz/fuzz_metadata.py:5'
-  - name: Vulnerabilities
-    score: 10
-    reason: 0 existing vulnerabilities detected
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
     details: null
   - name: Dependency-Update-Tool
     score: 10
@@ -245,20 +234,31 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
-  - name: Branch-Protection
-    score: 0
-    reason: branch protection not enabled on development/release branches
-    details:
-      - 'Warn: branch protection not enabled for branch ''main'''
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
+  - name: Vulnerabilities
+    score: 10
+    reason: 0 existing vulnerabilities detected
     details: null
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/docker-publish.yml:18'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: PythonAtherisFuzzer integration found: tests/fuzz/fuzz_metadata.py:5'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
+  - name: Branch-Protection
+    score: 0
+    reason: branch protection not enabled on development/release branches
+    details:
+      - 'Warn: branch protection not enabled for branch ''main'''
   - name: CI-Tests
     score: 10
     reason: 30 out of 30 merged PRs checked by a CI test -- score normalized to 10

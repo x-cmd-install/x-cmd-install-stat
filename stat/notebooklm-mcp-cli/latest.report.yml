@@ -2,64 +2,64 @@ about:
   description: "Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills."
   license: MIT
   homepage: 
-  head: 1306f19
+  head: 6bdd27e
   archived: false
-  latestVersion: "v0.20.3"
-  latestRelease: "v0.20.3"
+  latestVersion: "v0.21.0"
+  latestRelease: "v0.21.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-20T05:22:48Z
+  collectedAt: 2026-12-21T05:58:07Z
 timeline:
   created: 2025-12-23
-  lastCommit: 2026-12-18
-  lastVersion: 2026-12-18
-  lastRelease: 2026-12-18
+  lastCommit: 2026-12-21
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-21
   lastPrerelease: 
 popularity:
-  star: 6757
+  star: 6760
   watcher: 45
   fork: 1008
-  release: 185
-  contributor: 71
-  pullRequest: 249
+  release: 186
+  contributor: 72
+  pullRequest: 250
   issue: 196
 language:
-  Python: 3918306
-totalBytes: 3918306
+  Python: 3938435
+totalBytes: 3938435
 recent:
   last30d:
-    since: 2026-11-20
-    release: 17
+    since: 2026-11-21
+    release: 18
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-21
-    release: 25
+    since: 2026-10-22
+    release: 26
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-21
-    release: 36
+    since: 2026-09-22
+    release: 37
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-23
-    release: 70
+    since: 2026-06-24
+    release: 71
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-25
+    since: 2025-12-26
     release: 100
     mergedPR: 0
     openPR: 0
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-30
+    since: 2024-12-31
     release: 100
     mergedPR: 0
     openPR: 0
@@ -75,20 +75,20 @@ recent:
     openIssue: 0
     commit: 0
 total:
-  release: 185
-  mergedPR: 197
+  release: 186
+  mergedPR: 198
   openPR: 0
   closedIssue: 196
   openIssue: 0
-  commit: 1081
+  commit: 1084
 ---
 path: /home/runner/.x-repo/github.com/jacob-bd/notebooklm-mcp-cli
-collectedAt: 2026-12-20T05:22:50Z
+collectedAt: 2026-12-21T05:58:09Z
 loc:
   Python:
-    code: 84913
-    comments: 3038
-    blanks: 16383
+    code: 85360
+    comments: 3039
+    blanks: 16446
     files: 345
   Json:
     code: 84
@@ -102,15 +102,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 10627
-    blanks: 4494
+    comments: 10766
+    blanks: 4543
     files: 45
 total:
-  code: 87568
-  comments: 14308
-  blanks: 21272
+  code: 88032
+  comments: 14451
+  blanks: 21384
   files: 393
 ---
 
 ---
-{"id":488582817,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4dHy6h","tag_name":"v0.20.3","target_commitish":"main","name":"v0.20.3 — Universal Skill Upload Zip for Claude & Gemini","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-18T23:12:00Z","updated_at":"2026-12-18T23:14:10Z","published_at":"2026-12-18T23:12:03Z","assets":[{"id":903474147,"node_id":"RA_kwDOQtfMFM412evj","name":"notebooklm-mcp-0.20.3.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2616,"digest":"sha256:6c06fd9f14abbf3c054426038418df879537296c762f494d22cd71e672cd1617","download_count":7,"created_at":"2026-12-18T23:14:10Z","updated_at":"2026-12-18T23:14:10Z"}],"body":"## Fixed\n\n- **Universal skill zip compatibility for Gemini app and Claude:** Fixed two validation failures that caused the Gemini Mac app to reject `nlm-skill-v<version>.zip` (`SkillValidationError code=4` and `saveSkill() INVALID_ARGUMENT code=3`) while staying compatible with Claude Desktop and claude.ai:\n  - Shortened the `SKILL.md` frontmatter description to a clean 211-character plain-text summary (no backticks or nested quotes).\n  - Replaced six invalid `https://...` / `https://youtube.com/...` placeholder URLs in `SKILL.md` with valid example URLs (`https://example.com/page` and `https://www.youtube.com/watch?v=VIDEO_ID`).\n  - Fixed a stray 4-backtick code fence around CLI Authentication in `SKILL.md`.\n  - Wrote explicit Unix directory (`0755`) and regular-file (`0644`) zip entry metadata in `nlm skill package` (and set `0644` permissions on the generated zip archive).\n\n## Changed\n\n- **Unified upload option in `nlm setup` and docs:** Renamed the single upload-zip row from **Claude Desktop / claude.ai** to **Claude Desktop / claude.ai / Gemini app** across `nlm setup`, `nlm skill list/update/package`, upload instructions, `README.md`, and guides — one `nlm-skill-v0.20.3.zip` works across all three."}
+{"id":490526109,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4dPNWd","tag_name":"v0.21.0","target_commitish":"main","name":"v0.21.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-21T00:02:14Z","updated_at":"2026-12-21T00:04:33Z","published_at":"2026-12-21T00:02:17Z","assets":[{"id":913135005,"node_id":"RA_kwDOQtfMFM42bVWd","name":"notebooklm-mcp-0.21.0.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2617,"digest":"sha256:bc989d5f72c561b4ed47011196293bb579165d94a95fc3edb120745d0c9bfb27","download_count":5,"created_at":"2026-12-21T00:04:33Z","updated_at":"2026-12-21T00:04:33Z"}],"body":"## Added\n\n- **Native Sites Studio artifact alignment (`site`):**\n  - **Optional prompt support:** Removed the required-prompt gate in `services/studio.py`, `nlm site create`, `nlm create site`, and MCP `studio_create(artifact_type=\"site\")` so Sites match Gemini Notebook's native **Sites** Studio tile (`aria-required=\"false\"`). Leave `--focus` / `focus_prompt` empty for an auto-designed Site, or pass a creative brief for custom interactive apps.\n  - **Full \"View prompt and sources\" details (`site_language` + terminal Details block):** Extracted `site_language` (`artifact[24][5][2]`) into `studio_status`, `ArtifactInfo`, and `JsonFormatter`. Updated `TableFormatter` (`nlm studio status --full`) to fall back to `artifact_url` in the URL column and print a clean, Rich-escaped **Details** block with untruncated `URL`, `Prompt`, `Sources`, `Language`, and `Filename`.\n  - **Full Studio lifecycle parity & documentation:** Verified and documented Sites creation (with and without prompt), inspecting prompt/sources/language/filename/direct link, renaming (`nlm studio rename` / `studio_status(action=\"rename\")`), downloading (`nlm download site` and `nlm download all --types site`), sharing direct `artifact_url` links (`nlm share ... --artifact-id`), and deleting across CLI docs, MCP guides, `API_REFERENCE.md`, `MCP_CLI_TEST_PLAN.md`, and bundled `SKILL.md` / reference guides.\n\n## Fixed\n\n- **Clean errors for bad cookie files in `nlm login --manual --file`:** Directories, non-UTF-8/binary files, and unreadable files now raise clean `AuthenticationError` messages with hints instead of raw tracebacks, and UTF-8 BOM files (such as Windows Notepad exports) parse cleanly while preserving pipe input (`--file <(pbpaste)`, `/dev/stdin`). Thanks to [@vinilpolepalli](https://github.com/vinilpolepalli) for contributing the fix ([#454](https://github.com/jacob-bd/gemini-notebook-mcp-cli/pull/454)).\n- **Type-10 metadata guard & Rich markup safety:** Restricted type-10 `site_options` parsing strictly to `site` artifacts (preventing non-site Excel/file exports from reading bogus prompt/language fields) and escaped all `TableFormatter` cells and `None` fields cleanly."}

@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-20T05:33:02Z
+  collectedAt: 2026-12-21T06:15:50Z
 timeline:
   created: 2015-05-16
   lastCommit: 2026-12-20
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 11381
   watcher: 289
-  fork: 1976
+  fork: 1978
   release: 0
   contributor: 623
-  pullRequest: 1494
-  issue: 63026
+  pullRequest: 1495
+  issue: 63028
 language:
   Dart: 185828807
   C++: 24941959
@@ -47,63 +47,63 @@ language:
 totalBytes: 216259574
 recent:
   last30d:
-    since: 2026-11-20
+    since: 2026-11-21
     release: 0
     mergedPR: 0
     openPR: 1
-    closedIssue: 110
-    openIssue: 196
+    closedIssue: 105
+    openIssue: 193
     commit: 753
   last60d:
-    since: 2026-10-21
+    since: 2026-10-22
     release: 0
     mergedPR: 0
     openPR: 1
-    closedIssue: 233
-    openIssue: 344
+    closedIssue: 230
+    openIssue: 342
     commit: 1306
   last90d:
-    since: 2026-09-21
+    since: 2026-09-22
     release: 0
     mergedPR: 0
     openPR: 3
-    closedIssue: 415
-    openIssue: 466
+    closedIssue: 413
+    openIssue: 464
     commit: 2124
   last180d:
-    since: 2026-06-23
+    since: 2026-06-24
     release: 0
     mergedPR: 0
     openPR: 4
-    closedIssue: 793
-    openIssue: 681
+    closedIssue: 783
+    openIssue: 678
     commit: 3620
   last360d:
-    since: 2025-12-25
+    since: 2025-12-26
     release: 0
     mergedPR: 0
     openPR: 5
-    closedIssue: 1625
-    openIssue: 1038
+    closedIssue: 1622
+    openIssue: 1039
     commit: 6574
   last720d:
-    since: 2024-12-30
+    since: 2024-12-31
     release: 0
     mergedPR: 1
     openPR: 5
     closedIssue: 3116
-    openIssue: 1888
-    commit: 12982
+    openIssue: 1889
+    commit: 12977
 total:
   release: 0
   mergedPR: 184
   openPR: 5
   closedIssue: 54439
-  openIssue: 8587
+  openIssue: 8589
   commit: 117904
 ---
 path: /home/runner/.x-repo/github.com/dart-lang/sdk
-collectedAt: 2026-12-20T05:37:10Z
+collectedAt: 2026-12-21T06:21:21Z
 loc:
   Dart:
     code: 5089073
@@ -261,36 +261,55 @@ total:
   blanks: 682697
   files: 29784
 ---
-date: "2026-12-20T00:04:07Z"
+date: "2026-12-21T00:04:04Z"
 repo:
   name: github.com/dart-lang/sdk
-  commit: 56ddc83257e119566140cd6f5f61904624371154
+  commit: 24d809390211d757498624e6af8db7d356dc5f2b
 scorecard:
   version: v5.5.0
   commit: c395761df6afe1a69e476bc60a013a94bcbc153f
 score: 8.6
 checks:
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 22 issue activity found in the last 90 days -- score normalized to 10
-    details: null
   - name: CI-Tests
     score: -1
     reason: no pull request found
+    details: null
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 20 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Code-Review
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Token-Permissions
     score: 10
-    reason: all changesets reviewed
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:29'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecards-analysis.yml:20'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/scorecards-analysis.yml:21'
+      - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/third-party-deps-scan.yml:55'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:56'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:57'
+      - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/third-party-deps-scan.yml:21'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:22'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/publish.yml:19'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards-analysis.yml:11'
+      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/third-party-deps-scan.yml:12'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Security-Policy
     score: 10
@@ -300,29 +319,16 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
-  - name: Token-Permissions
-    score: 10
-    reason: GitHub workflow tokens follow principle of least privilege
-    details:
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:29'
-      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecards-analysis.yml:20'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/scorecards-analysis.yml:21'
-      - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/third-party-deps-scan.yml:21'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:22'
-      - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/third-party-deps-scan.yml:55'
-      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:56'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:57'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/publish.yml:19'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecards-analysis.yml:11'
-      - 'Info: topLevel permissions set to ''read-all'': .github/workflows/third-party-deps-scan.yml:12'
   - name: CII-Best-Practices
     score: 2
     reason: 'badge detected: InProgress'
     details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
   - name: Signed-Releases
     score: -1
     reason: no releases found
@@ -334,6 +340,11 @@ checks:
       - 'Info: OSSFuzz integration found'
       - 'Info: CppLibFuzzer integration found: runtime/vm/libfuzzer/dart_libfuzzer.cc:85'
       - 'Info: CppLibFuzzer integration found: runtime/vm/libfuzzer/dart_libfuzzer.cc:85'
+  - name: SAST
+    score: 0
+    reason: no SAST tool detected
+    details:
+      - 'Warn: no pull requests merged into dev branch'
   - name: Branch-Protection
     score: 3
     reason: branch protection is not maximal on development and all release branches
@@ -347,17 +358,6 @@ checks:
       - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
       - 'Warn: no status checks found to merge onto branch ''main'''
       - 'Warn: PRs are not required to make changes on branch ''main''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
-  - name: SAST
-    score: 0
-    reason: no SAST tool detected
-    details:
-      - 'Warn: no pull requests merged into dev branch'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
