@@ -7,7 +7,7 @@ about:
   latestVersion: "0.12.0"
   latestRelease: "0.12.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T06:37:31Z
+  collectedAt: 2026-12-23T05:53:55Z
 timeline:
   created: 2013-04-06
   lastCommit: 2026-12-19
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-19
   lastPrerelease: 
 popularity:
-  star: 15376
+  star: 15377
   watcher: 133
-  fork: 939
+  fork: 938
   release: 42
   contributor: 461
   pullRequest: 1455
@@ -28,7 +28,7 @@ language:
 totalBytes: 167260
 recent:
   last30d:
-    since: 2026-11-22
+    since: 2026-11-23
     release: 2
     mergedPR: 5
     openPR: 2
@@ -36,7 +36,7 @@ recent:
     openIssue: 0
     commit: 7
   last60d:
-    since: 2026-10-23
+    since: 2026-10-24
     release: 3
     mergedPR: 8
     openPR: 2
@@ -44,7 +44,7 @@ recent:
     openIssue: 0
     commit: 11
   last90d:
-    since: 2026-09-23
+    since: 2026-09-24
     release: 3
     mergedPR: 8
     openPR: 2
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 11
   last180d:
-    since: 2026-06-25
+    since: 2026-06-26
     release: 4
     mergedPR: 9
     openPR: 2
@@ -60,7 +60,7 @@ recent:
     openIssue: 1
     commit: 13
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 9
     mergedPR: 43
     openPR: 4
@@ -68,9 +68,9 @@ recent:
     openIssue: 9
     commit: 52
   last720d:
-    since: 2025-01-01
+    since: 2025-01-02
     release: 20
-    mergedPR: 109
+    mergedPR: 107
     openPR: 4
     closedIssue: 11
     openIssue: 15
@@ -84,7 +84,7 @@ total:
   commit: 2481
 ---
 path: /home/runner/.x-repo/github.com/lra/mackup
-collectedAt: 2026-12-22T06:37:32Z
+collectedAt: 2026-12-23T05:53:58Z
 loc:
   ForgeConfig:
     code: 3612
@@ -254,4 +254,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 24 are checked with a SAST tool'
 ---
-{"id":489325341,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAI1gjs4dKoMd","tag_name":"0.12.0","target_commitish":"master","name":"0.12.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-19T18:10:29Z","updated_at":"2026-12-19T18:13:51Z","published_at":"2026-12-19T18:11:17Z","assets":[{"id":907115921,"node_id":"RA_kwDOAI1gjs42EX2R","name":"default.gitignore","label":".gitignore","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1,"digest":"sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1","download_count":2,"created_at":"2026-12-19T18:11:16Z","updated_at":"2026-12-19T18:11:17Z"},{"id":907115922,"node_id":"RA_kwDOAI1gjs42EX2S","name":"mackup-0.12.0-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":210849,"digest":"sha256:6690f839bb8871dc7fc7e853a619455777ddf230e2127c0d6eded1c44c3259eb","download_count":3,"created_at":"2026-12-19T18:11:16Z","updated_at":"2026-12-19T18:11:17Z"},{"id":907115924,"node_id":"RA_kwDOAI1gjs42EX2U","name":"mackup-0.12.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":178376,"digest":"sha256:0d9b35ef61bdee2cdc8971f3e577eac9dfa8526e4fbba2c469a15cfb522f1171","download_count":5,"created_at":"2026-12-19T18:11:17Z","updated_at":"2026-12-19T18:11:17Z"}],"body":"## What's Changed\r\n\r\n* Restrict app file names, allow any text in display names by @lra in https://github.com/lra/mackup/pull/2212\r\n* Don't hang on macOS when deleting a folder with a named pipe by @lra in https://github.com/lra/mackup/pull/2213\r\n\r\n## Breaking changes\r\n\r\n- The file name of a custom app can only contain lowercase letters (`a-z`), digits and dashes. Rename files like `MyApp.cfg` or `my_app.cfg`, in your Mackup folder too, and update their name in `.mackup.cfg`.\r\n- `telegram_macos` is now `telegram-macos`, and `b-ryan_powerline-shell` is now `b-ryan-powerline-shell`. Update them in `.mackup.cfg`, and upgrade machines that share it together.\r\n- An unsupported name in `applications_to_ignore` now stops Mackup, like in `applications_to_sync`.\r\n- If you rename a custom app to the name of a bundled one, like `vim.cfg`, it replaces the bundled app.\r\n- The display name of an app is now plain text, so `100%% Local` is displayed with both percent signs.\r\n\r\n**Full Changelog**: https://github.com/lra/mackup/compare/0.11.4...0.12.0","mentions_count":1}
+{"id":489325341,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAI1gjs4dKoMd","tag_name":"0.12.0","target_commitish":"master","name":"0.12.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-19T18:10:29Z","updated_at":"2026-12-19T18:13:51Z","published_at":"2026-12-19T18:11:17Z","assets":[{"id":907115921,"node_id":"RA_kwDOAI1gjs42EX2R","name":"default.gitignore","label":".gitignore","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":1,"digest":"sha256:684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1","download_count":2,"created_at":"2026-12-19T18:11:16Z","updated_at":"2026-12-19T18:11:17Z"},{"id":907115922,"node_id":"RA_kwDOAI1gjs42EX2S","name":"mackup-0.12.0-py3-none-any.whl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":210849,"digest":"sha256:6690f839bb8871dc7fc7e853a619455777ddf230e2127c0d6eded1c44c3259eb","download_count":4,"created_at":"2026-12-19T18:11:16Z","updated_at":"2026-12-19T18:11:17Z"},{"id":907115924,"node_id":"RA_kwDOAI1gjs42EX2U","name":"mackup-0.12.0.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":178376,"digest":"sha256:0d9b35ef61bdee2cdc8971f3e577eac9dfa8526e4fbba2c469a15cfb522f1171","download_count":5,"created_at":"2026-12-19T18:11:17Z","updated_at":"2026-12-19T18:11:17Z"}],"body":"## What's Changed\r\n\r\n* Restrict app file names, allow any text in display names by @lra in https://github.com/lra/mackup/pull/2212\r\n* Don't hang on macOS when deleting a folder with a named pipe by @lra in https://github.com/lra/mackup/pull/2213\r\n\r\n## Breaking changes\r\n\r\n- The file name of a custom app can only contain lowercase letters (`a-z`), digits and dashes. Rename files like `MyApp.cfg` or `my_app.cfg`, in your Mackup folder too, and update their name in `.mackup.cfg`.\r\n- `telegram_macos` is now `telegram-macos`, and `b-ryan_powerline-shell` is now `b-ryan-powerline-shell`. Update them in `.mackup.cfg`, and upgrade machines that share it together.\r\n- An unsupported name in `applications_to_ignore` now stops Mackup, like in `applications_to_sync`.\r\n- If you rename a custom app to the name of a bundled one, like `vim.cfg`, it replaces the bundled app.\r\n- The display name of an app is now plain text, so `100%% Local` is displayed with both percent signs.\r\n\r\n**Full Changelog**: https://github.com/lra/mackup/compare/0.11.4...0.12.0","mentions_count":1}

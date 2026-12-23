@@ -2,15 +2,15 @@ about:
   description: "Easily find roles and cluster roles attached to any user, service account, or group name in your Kubernetes cluster"
   license: Apache-2.0
   homepage: https://fairwinds.com
-  head: 5f209e2
+  head: a6acbc3
   archived: false
   latestVersion: "v0.10.3"
   latestRelease: "v0.10.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T07:03:09Z
+  collectedAt: 2026-12-23T06:37:00Z
 timeline:
   created: 2018-08-02
-  lastCommit: 2026-12-17
+  lastCommit: 2026-12-22
   lastVersion: 2025-08-01
   lastRelease: 2025-08-01
   lastPrerelease: 
@@ -29,63 +29,63 @@ language:
 totalBytes: 32656
 recent:
   last30d:
-    since: 2026-11-22
+    since: 2026-11-23
     release: 0
     mergedPR: 2
     openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 9
+    commit: 10
   last60d:
-    since: 2026-10-23
+    since: 2026-10-24
     release: 0
     mergedPR: 3
     openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 10
+    commit: 11
   last90d:
-    since: 2026-09-23
+    since: 2026-09-24
     release: 0
     mergedPR: 3
     openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 10
+    commit: 11
   last180d:
-    since: 2026-06-25
+    since: 2026-06-26
     release: 0
     mergedPR: 3
     openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 10
+    commit: 11
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 0
     mergedPR: 3
     openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 10
+    commit: 11
   last720d:
-    since: 2025-01-01
+    since: 2025-01-02
     release: 1
     mergedPR: 4
     openPR: 1
     closedIssue: 0
     openIssue: 1
-    commit: 11
+    commit: 12
 total:
   release: 30
   mergedPR: 163
   openPR: 1
   closedIssue: 33
   openIssue: 3
-  commit: 268
+  commit: 269
 ---
 path: /home/runner/.x-repo/github.com/FairwindsOps/rbac-lookup
-collectedAt: 2026-12-22T07:03:12Z
+collectedAt: 2026-12-23T06:37:01Z
 loc:
   Json:
     code: 2820
@@ -133,18 +133,22 @@ total:
   blanks: 273
   files: 32
 ---
-date: "2026-12-14"
+date: "2026-12-21"
 repo:
   name: github.com/FairwindsOps/rbac-lookup
-  commit: eb5ad2af32f9b6a4549f5d4a9b42f242518ca64b
+  commit: a6acbc3cd021594480c3f5ce7aaeaa396136e84e
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 5.4
+score: 5.7
 checks:
   - name: Code-Review
-    score: 2
-    reason: Found 5/19 approved changesets -- score normalized to 2
+    score: 1
+    reason: Found 3/20 approved changesets -- score normalized to 1
+    details: null
+  - name: Maintained
+    score: 9
+    reason: 11 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 9
     details: null
   - name: Packaging
     score: -1
@@ -154,10 +158,6 @@ checks:
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
-    details: null
-  - name: Maintained
-    score: 6
-    reason: 8 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 6
     details: null
   - name: Binary-Artifacts
     score: 10
@@ -178,17 +178,21 @@ checks:
     details:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/stale.yml:14: update your workflow using https://app.stepsecurity.io/secureworkflow/FairwindsOps/rbac-lookup/stale.yml/master?enable=pin'
       - 'Info:   0 out of   1 GitHub-owned GitHubAction dependencies pinned'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Signed-Releases
     score: 8
     reason: 5 out of the last 5 releases have a total of 5 signed artifacts.
@@ -203,10 +207,6 @@ checks:
       - 'Warn: release artifact v0.10.1 does not have provenance: https://api.github.com/repos/FairwindsOps/rbac-lookup/releases/97680721'
       - 'Warn: release artifact v0.10.0 does not have provenance: https://api.github.com/repos/FairwindsOps/rbac-lookup/releases/85337000'
       - 'Warn: release artifact v0.9.1 does not have provenance: https://api.github.com/repos/FairwindsOps/rbac-lookup/releases/74658025'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Security-Policy
     score: 0
     reason: security policy file not detected
@@ -219,5 +219,5 @@ checks:
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
-      - 'Warn: 0 commits out of 17 are checked with a SAST tool'
+      - 'Warn: 0 commits out of 14 are checked with a SAST tool'
 ---

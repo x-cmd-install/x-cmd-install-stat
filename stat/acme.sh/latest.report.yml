@@ -7,7 +7,7 @@ about:
   latestVersion: "3.1.8"
   latestRelease: "3.1.8"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T07:58:34Z
+  collectedAt: 2026-12-23T07:12:47Z
 timeline:
   created: 2015-12-26
   lastCommit: 2026-12-19
@@ -15,76 +15,76 @@ timeline:
   lastRelease: 2026-12-10
   lastPrerelease: 
 popularity:
-  star: 48076
+  star: 48077
   watcher: 468
-  fork: 5725
+  fork: 5730
   release: 52
   contributor: 706
-  pullRequest: 2659
-  issue: 3885
+  pullRequest: 2662
+  issue: 3890
 language:
   Shell: 2259253
   Dockerfile: 2548
 totalBytes: 2261801
 recent:
   last30d:
-    since: 2026-11-22
+    since: 2026-11-23
     release: 1
-    mergedPR: 21
-    openPR: 6
-    closedIssue: 36
-    openIssue: 7
+    mergedPR: 23
+    openPR: 7
+    closedIssue: 40
+    openIssue: 8
     commit: 55
   last60d:
-    since: 2026-10-23
+    since: 2026-10-24
     release: 2
-    mergedPR: 45
-    openPR: 11
-    closedIssue: 81
-    openIssue: 11
+    mergedPR: 47
+    openPR: 12
+    closedIssue: 85
+    openIssue: 12
     commit: 86
   last90d:
-    since: 2026-09-23
+    since: 2026-09-24
     release: 2
-    mergedPR: 64
-    openPR: 17
-    closedIssue: 123
-    openIssue: 12
+    mergedPR: 66
+    openPR: 18
+    closedIssue: 126
+    openIssue: 13
     commit: 116
   last180d:
-    since: 2026-06-25
+    since: 2026-06-26
     release: 5
-    mergedPR: 131
-    openPR: 25
-    closedIssue: 244
-    openIssue: 17
+    mergedPR: 133
+    openPR: 26
+    closedIssue: 248
+    openIssue: 18
     commit: 356
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 6
-    mergedPR: 213
-    openPR: 41
-    closedIssue: 406
-    openIssue: 27
+    mergedPR: 215
+    openPR: 42
+    closedIssue: 409
+    openIssue: 28
     commit: 509
   last720d:
-    since: 2025-01-01
+    since: 2025-01-02
     release: 8
-    mergedPR: 344
-    openPR: 49
-    closedIssue: 692
-    openIssue: 38
-    commit: 1153
+    mergedPR: 346
+    openPR: 50
+    closedIssue: 695
+    openIssue: 39
+    commit: 1146
 total:
   release: 52
-  mergedPR: 1724
-  openPR: 61
-  closedIssue: 3835
-  openIssue: 50
+  mergedPR: 1726
+  openPR: 62
+  closedIssue: 3839
+  openIssue: 51
   commit: 7029
 ---
 path: /home/runner/.x-repo/github.com/acmesh-official/acme.sh
-collectedAt: 2026-12-22T07:58:37Z
+collectedAt: 2026-12-23T07:12:49Z
 loc:
   Sh:
     code: 55083
@@ -330,4 +330,4 @@ checks:
       - 'Info:   0 out of   1 containerImage dependencies pinned'
       - 'Info:   0 out of   1 downloadThenRun dependencies pinned'
 ---
-{"id":476084796,"author":{"login":"neilpang","id":8305679,"node_id":"MDQ6VXNlcjgzMDU2Nzk=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAuW9Zs4cYHo8","tag_name":"3.1.8","target_commitish":"master","name":"3.1.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T02:22:58Z","updated_at":"2026-12-10T02:23:13Z","published_at":"2026-12-10T02:23:13Z","assets":[],"body":"1. The default domain and account key length is now `ec-384`, as Let's Encrypt recommends ([#7469](https://github.com/acmesh-official/acme.sh/pull/7469), [#7473](https://github.com/acmesh-official/acme.sh/pull/7473)).\n   New `ec-256` keys are refused unless `--force` is given. A renewal moves an `ec-256` cert to a new `ec-384` key by itself; a cert issued with `--keylength ec-256 --force` keeps `ec-256`. Certs from your own CSR and existing account keys are not changed.\n   See: https://github.com/acmesh-official/acme.sh/wiki/Change-the-key-length-or-other-settings\n2. Security hardening: only complete certificate blocks of the CA response are stored; the haproxy, lighttpd and openmediavault deploy hooks no longer pass certificate data through `eval`, and openmediavault no longer logs the private key.\n3. `--deactivate` now really deactivates the pending authorizations.\n4. `--to-pkcs12` and `--to-pkcs8` now return an error when openssl fails.\n5. Standalone mode: a server that ignores SIGTERM is now killed.\n6. Windows: the bash path in the scheduled task is quoted ([#7424](https://github.com/acmesh-official/acme.sh/pull/7424)).\n7. New DNS APIs: Alibaba Cloud ESA ([#7358](https://github.com/acmesh-official/acme.sh/pull/7358)), MatchDNS ([#7376](https://github.com/acmesh-official/acme.sh/pull/7376)), N24DNS ([#7433](https://github.com/acmesh-official/acme.sh/pull/7433)), acme-dns with one account per domain `dns_acmedns_multi` ([#7445](https://github.com/acmesh-official/acme.sh/pull/7445)), NodeRings ([#7450](https://github.com/acmesh-official/acme.sh/pull/7450)).\n8. DNS API updates: DreamHost API v1 ([#7459](https://github.com/acmesh-official/acme.sh/pull/7459)), acme-dns JSON storage ([#6622](https://github.com/acmesh-official/acme.sh/pull/6622)), nsupdate `NSUPDATE_FOLLOW_CNAME` ([#7390](https://github.com/acmesh-official/acme.sh/pull/7390)), OVH ([#7396](https://github.com/acmesh-official/acme.sh/pull/7396)), easyDNS ([#7468](https://github.com/acmesh-official/acme.sh/pull/7468)), Azure ([#7454](https://github.com/acmesh-official/acme.sh/pull/7454)), WebSupport ([#7483](https://github.com/acmesh-official/acme.sh/pull/7483)), AlwaysData on busybox/Docker ([#7449](https://github.com/acmesh-official/acme.sh/issues/7449)).\n9. Deploy hooks: TrueNAS (`truenas_ws`, [#7455](https://github.com/acmesh-official/acme.sh/pull/7455)), Peplink newer firmware ([#7466](https://github.com/acmesh-official/acme.sh/pull/7466)).\n10. A lot of bug fixes.\n","reactions":{"total_count":17,"+1":12,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":0,"rocket":2,"eyes":0}}
+{"id":476084796,"author":{"login":"neilpang","id":8305679,"node_id":"MDQ6VXNlcjgzMDU2Nzk=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAuW9Zs4cYHo8","tag_name":"3.1.8","target_commitish":"master","name":"3.1.8","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T02:22:58Z","updated_at":"2026-12-10T02:23:13Z","published_at":"2026-12-10T02:23:13Z","assets":[],"body":"1. The default domain and account key length is now `ec-384`, as Let's Encrypt recommends ([#7469](https://github.com/acmesh-official/acme.sh/pull/7469), [#7473](https://github.com/acmesh-official/acme.sh/pull/7473)).\n   New `ec-256` keys are refused unless `--force` is given. A renewal moves an `ec-256` cert to a new `ec-384` key by itself; a cert issued with `--keylength ec-256 --force` keeps `ec-256`. Certs from your own CSR and existing account keys are not changed.\n   See: https://github.com/acmesh-official/acme.sh/wiki/Change-the-key-length-or-other-settings\n2. Security hardening: only complete certificate blocks of the CA response are stored; the haproxy, lighttpd and openmediavault deploy hooks no longer pass certificate data through `eval`, and openmediavault no longer logs the private key.\n3. `--deactivate` now really deactivates the pending authorizations.\n4. `--to-pkcs12` and `--to-pkcs8` now return an error when openssl fails.\n5. Standalone mode: a server that ignores SIGTERM is now killed.\n6. Windows: the bash path in the scheduled task is quoted ([#7424](https://github.com/acmesh-official/acme.sh/pull/7424)).\n7. New DNS APIs: Alibaba Cloud ESA ([#7358](https://github.com/acmesh-official/acme.sh/pull/7358)), MatchDNS ([#7376](https://github.com/acmesh-official/acme.sh/pull/7376)), N24DNS ([#7433](https://github.com/acmesh-official/acme.sh/pull/7433)), acme-dns with one account per domain `dns_acmedns_multi` ([#7445](https://github.com/acmesh-official/acme.sh/pull/7445)), NodeRings ([#7450](https://github.com/acmesh-official/acme.sh/pull/7450)).\n8. DNS API updates: DreamHost API v1 ([#7459](https://github.com/acmesh-official/acme.sh/pull/7459)), acme-dns JSON storage ([#6622](https://github.com/acmesh-official/acme.sh/pull/6622)), nsupdate `NSUPDATE_FOLLOW_CNAME` ([#7390](https://github.com/acmesh-official/acme.sh/pull/7390)), OVH ([#7396](https://github.com/acmesh-official/acme.sh/pull/7396)), easyDNS ([#7468](https://github.com/acmesh-official/acme.sh/pull/7468)), Azure ([#7454](https://github.com/acmesh-official/acme.sh/pull/7454)), WebSupport ([#7483](https://github.com/acmesh-official/acme.sh/pull/7483)), AlwaysData on busybox/Docker ([#7449](https://github.com/acmesh-official/acme.sh/issues/7449)).\n9. Deploy hooks: TrueNAS (`truenas_ws`, [#7455](https://github.com/acmesh-official/acme.sh/pull/7455)), Peplink newer firmware ([#7466](https://github.com/acmesh-official/acme.sh/pull/7466)).\n10. A lot of bug fixes.\n","reactions":{"total_count":18,"+1":13,"-1":0,"laugh":0,"hooray":3,"confused":0,"heart":0,"rocket":2,"eyes":0}}

@@ -2,12 +2,12 @@ about:
   description: "Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem."
   license: BSD-3-Clause
   homepage: https://pixi.sh
-  head: 701c70d
+  head: 238b456
   archived: false
   latestVersion: "v0.87.0"
   latestRelease: "v0.87.0"
   latestPrerelease: "v0.39.2-prerelease.2"
-  collectedAt: 2026-12-22T06:58:28Z
+  collectedAt: 2026-12-23T06:23:19Z
 timeline:
   created: 2023-04-28
   lastCommit: 2026-12-22
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-14
   lastPrerelease: 2024-12-11
 popularity:
-  star: 8079
+  star: 8084
   watcher: 29
   fork: 614
   release: 157
   contributor: 312
-  pullRequest: 4475
+  pullRequest: 4477
   issue: 2845
 language:
   Rust: 10638451
@@ -38,63 +38,63 @@ language:
 totalBytes: 12027094
 recent:
   last30d:
-    since: 2026-11-22
+    since: 2026-11-23
     release: 3
-    mergedPR: 113
+    mergedPR: 114
     openPR: 21
-    closedIssue: 9
-    openIssue: 22
-    commit: 108
+    closedIssue: 11
+    openIssue: 20
+    commit: 110
   last60d:
-    since: 2026-10-23
+    since: 2026-10-24
     release: 6
-    mergedPR: 243
+    mergedPR: 245
     openPR: 26
     closedIssue: 38
-    openIssue: 51
-    commit: 245
+    openIssue: 48
+    commit: 247
   last90d:
-    since: 2026-09-23
+    since: 2026-09-24
     release: 9
-    mergedPR: 386
+    mergedPR: 388
     openPR: 28
-    closedIssue: 67
-    openIssue: 83
-    commit: 394
+    closedIssue: 69
+    openIssue: 80
+    commit: 396
   last180d:
-    since: 2026-06-25
-    release: 27
-    mergedPR: 685
+    since: 2026-06-26
+    release: 26
+    mergedPR: 682
     openPR: 34
     closedIssue: 174
-    openIssue: 157
-    commit: 699
+    openIssue: 155
+    commit: 701
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 43
-    mergedPR: 1294
+    mergedPR: 1296
     openPR: 36
-    closedIssue: 455
-    openIssue: 252
-    commit: 1289
+    closedIssue: 456
+    openIssue: 249
+    commit: 1291
   last720d:
-    since: 2025-01-01
+    since: 2025-01-02
     release: 86
-    mergedPR: 2382
+    mergedPR: 2383
     openPR: 36
-    closedIssue: 1248
-    openIssue: 458
-    commit: 2383
+    closedIssue: 1236
+    openIssue: 455
+    commit: 2385
 total:
   release: 157
-  mergedPR: 3723
+  mergedPR: 3725
   openPR: 36
-  closedIssue: 2273
-  openIssue: 572
-  commit: 4039
+  closedIssue: 2275
+  openIssue: 570
+  commit: 4041
 ---
 path: /home/runner/.x-repo/github.com/prefix-dev/pixi
-collectedAt: 2026-12-22T06:59:04Z
+collectedAt: 2026-12-23T06:23:59Z
 loc:
   Rust:
     code: 239040
@@ -262,10 +262,10 @@ total:
   blanks: 47576
   files: 2018
 ---
-date: "2026-12-22T04:22:38Z"
+date: "2026-12-22T09:30:15Z"
 repo:
   name: github.com/prefix-dev/pixi
-  commit: 701c70d8253fb6fa767b0d2f8b150dcbbf507d3e
+  commit: 238b4560485385fa6e295b8222365157c67192d5
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -273,13 +273,23 @@ score: 6
 checks:
   - name: Code-Review
     score: 9
-    reason: Found 27/29 approved changesets -- score normalized to 9
+    reason: Found 26/27 approved changesets -- score normalized to 9
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 23 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: RenovateBot: .github/renovate.json5:1'
+  - name: Dangerous-Workflow
+    score: 0
+    reason: dangerous workflow patterns detected
+    details:
+      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:68'
+      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:144'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -288,16 +298,6 @@ checks:
       - 'Info: Found linked content: .github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1'
       - 'Info: Found text in security policy: .github/SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 0
-    reason: dangerous workflow patterns detected
-    details:
-      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:68'
-      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:144'
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 23 issue activity found in the last 90 days -- score normalized to 10
-    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
@@ -307,19 +307,19 @@ checks:
     score: 9
     reason: detected GitHub workflow tokens with excessive permissions
     details:
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/backends-release.yml:38'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/backends-release.yml:117'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/backends-release.yml:180'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/dev-release.yml:138'
-      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/dev-release.yml:140'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/backends-release.yml:38'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/dev-release.yml:38'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/dev-release.yml:40'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/dev-release.yml:138'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/dev-release.yml:140'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/docs.yml:67'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/docs.yml:115'
+      - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/release.yml:233'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:231'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:58'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:215'
-      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:231'
-      - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/release.yml:233'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/trampoline.yaml:15'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/trampoline.yaml:113'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/upgrade-pixi.yml:19'
@@ -357,6 +357,21 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
+  - name: Signed-Releases
+    score: 10
+    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+    details:
+      - 'Info: immutable release: v0.87.0: https://api.github.com/repos/prefix-dev/pixi/releases/481948534'
+      - 'Info: immutable release: v0.86.0: https://api.github.com/repos/prefix-dev/pixi/releases/468345412'
+      - 'Info: immutable release: v0.85.0: https://api.github.com/repos/prefix-dev/pixi/releases/458008140'
+      - 'Info: immutable release: v0.84.2: https://api.github.com/repos/prefix-dev/pixi/releases/440432069'
+      - 'Info: immutable release: v0.84.1: https://api.github.com/repos/prefix-dev/pixi/releases/434205326'
   - name: Pinned-Dependencies
     score: 9
     reason: dependency not pinned by hash detected -- score normalized to 9
@@ -367,14 +382,6 @@ checks:
       - 'Info:  91 out of  91 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:  65 out of  65 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   3 containerImage dependencies pinned'
-  - name: SAST
-    score: -1
-    reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
-    details: null
-  - name: CI-Tests
-    score: -1
-    reason: 'internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
-    details: null
   - name: Vulnerabilities
     score: 0
     reason: 50 existing vulnerabilities detected
@@ -429,21 +436,14 @@ checks:
       - 'Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0649'
       - 'Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0650'
       - 'Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0659'
-  - name: Signed-Releases
-    score: 10
-    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
-    details:
-      - 'Info: immutable release: v0.87.0: https://api.github.com/repos/prefix-dev/pixi/releases/481948534'
-      - 'Info: immutable release: v0.86.0: https://api.github.com/repos/prefix-dev/pixi/releases/468345412'
-      - 'Info: immutable release: v0.85.0: https://api.github.com/repos/prefix-dev/pixi/releases/458008140'
-      - 'Info: immutable release: v0.84.2: https://api.github.com/repos/prefix-dev/pixi/releases/440432069'
-      - 'Info: immutable release: v0.84.1: https://api.github.com/repos/prefix-dev/pixi/releases/434205326'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
+  - name: SAST
+    score: -1
+    reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
+    details: null
+  - name: CI-Tests
+    score: -1
+    reason: 'internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
+    details: null
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed

@@ -2,98 +2,98 @@ about:
   description: "Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs."
   license: Apache-2.0
   homepage: 
-  head: 29ec553
+  head: d2fd930
   archived: false
-  latestVersion: "v0.2.28"
-  latestRelease: "v0.2.28"
+  latestVersion: "v0.2.29"
+  latestRelease: "v0.2.29"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T07:18:10Z
+  collectedAt: 2026-12-23T07:12:48Z
 timeline:
   created: 2024-12-19
-  lastCommit: 2026-12-21
-  lastVersion: 2026-11-22
-  lastRelease: 2026-11-22
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 11481
+  star: 11487
   watcher: 59
   fork: 1185
-  release: 35
-  contributor: 54
-  pullRequest: 239
-  issue: 265
+  release: 36
+  contributor: 55
+  pullRequest: 243
+  issue: 266
 language:
-  Python: 2135619
+  Python: 2137492
   Swift: 60142
   JavaScript: 38604
   CSS: 11055
   HTML: 3335
   Dockerfile: 2213
-totalBytes: 2250968
+totalBytes: 2252841
 recent:
   last30d:
-    since: 2026-11-22
+    since: 2026-11-23
     release: 1
-    mergedPR: 50
-    openPR: 3
+    mergedPR: 53
+    openPR: 4
     closedIssue: 2
-    openIssue: 0
-    commit: 66
+    openIssue: 1
+    commit: 70
   last60d:
-    since: 2026-10-23
-    release: 2
-    mergedPR: 62
-    openPR: 3
+    since: 2026-10-24
+    release: 3
+    mergedPR: 65
+    openPR: 4
     closedIssue: 5
-    openIssue: 0
-    commit: 115
+    openIssue: 1
+    commit: 119
   last90d:
-    since: 2026-09-23
-    release: 2
-    mergedPR: 67
-    openPR: 3
+    since: 2026-09-24
+    release: 3
+    mergedPR: 70
+    openPR: 4
     closedIssue: 7
-    openIssue: 0
-    commit: 120
+    openIssue: 1
+    commit: 124
   last180d:
-    since: 2026-06-25
-    release: 6
-    mergedPR: 114
-    openPR: 3
+    since: 2026-06-26
+    release: 7
+    mergedPR: 117
+    openPR: 4
     closedIssue: 18
-    openIssue: 0
-    commit: 241
+    openIssue: 1
+    commit: 245
   last360d:
-    since: 2025-12-27
-    release: 11
-    mergedPR: 119
-    openPR: 3
+    since: 2025-12-28
+    release: 12
+    mergedPR: 122
+    openPR: 4
     closedIssue: 63
-    openIssue: 0
-    commit: 353
+    openIssue: 1
+    commit: 357
   last720d:
-    since: 2025-01-01
-    release: 35
-    mergedPR: 169
-    openPR: 3
-    closedIssue: 258
-    openIssue: 0
-    commit: 666
+    since: 2025-01-02
+    release: 36
+    mergedPR: 172
+    openPR: 4
+    closedIssue: 257
+    openIssue: 1
+    commit: 674
 total:
-  release: 35
-  mergedPR: 170
-  openPR: 3
+  release: 36
+  mergedPR: 173
+  openPR: 4
   closedIssue: 265
-  openIssue: 0
-  commit: 1178
+  openIssue: 1
+  commit: 1186
 ---
 path: /home/runner/.x-repo/github.com/QuentinFuxa/WhisperLiveKit
-collectedAt: 2026-12-22T07:18:26Z
+collectedAt: 2026-12-23T07:13:05Z
 loc:
   Python:
-    code: 43833
-    comments: 2224
-    blanks: 7890
+    code: 43884
+    comments: 2230
+    blanks: 7901
     files: 183
   Json:
     code: 15590
@@ -151,11 +151,11 @@ loc:
     blanks: 2
     files: 1
 total:
-  code: 62390
-  comments: 5537
-  blanks: 9149
+  code: 62441
+  comments: 5543
+  blanks: 9160
   files: 264
 ---
 
 ---
-{"id":454105594,"author":{"login":"QuentinFuxa","id":38427957,"node_id":"MDQ6VXNlcjM4NDI3OTU3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONfvYSs4bERn6","tag_name":"v0.2.28","target_commitish":"edcbaef02f386d4774f978e4a87e59029337d045","name":"v0.2.28","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-22T01:11:26Z","updated_at":"2026-11-22T01:13:06Z","published_at":"2026-11-22T01:13:06Z","assets":[],"body":"Nemotron streaming on Apple Silicon, safer API token handling, and a lock fix that unblocks Dependabot.\n\n**0.2.27 was not published to PyPI.** Its publish job expired before approval, so this is the first PyPI release since 0.2.26 and it includes everything in [0.2.27](https://github.com/QuentinFuxa/WhisperLiveKit/releases/tag/v0.2.27) (local MLX translation, bounded WebSocket sessions, per-session decoder context, the October security refresh and its fixes).\n\n## Added\n- Nemotron streaming ASR through MLX (`nemotron-mlx-asr` extra, `--backend nemotron-mlx-asr`), using mlx-audio's incremental frontend and cached encoder with the converted `mlx-community/nemotron-3.5-asr-streaming-0.6b` checkpoint. Sessions have independent caches and language prompts; model loading and decoding stay on one dedicated thread. (#426, thanks @clkao)\n\n## Fixed\n- A non-ASCII API token now gets 401 (REST) or the 4401 close (WebSocket) instead of HTTP 500, and a non-ASCII configured token matches itself. (#479, fixes #478, thanks @goranai)\n\n## Maintenance and security\n- Rejected requests log the client address (`client=ADDRESS`), including REST token failures and refused WebSocket upgrades, so repeated attempts can be traced or fed to fail2ban. The token is never logged. (#476, following discussion #463)\n- Locked dependencies refreshed for November (Accelerate 1.16.0 in the Voxtral HF graph, Torch 2.11.0 for the `cpu` extra on macOS arm64), and the lock now covers only the platforms Torch ships wheels for (Linux x86_64 and aarch64, macOS arm64, Windows AMD64). This fixes the Dependabot update failures. Advisories still held by upstream pins (mostly `qwen-asr==0.0.6`, NeMo and Diart) are listed in `docs/dependency-audit.md`. PyPI installs are unaffected by the lock. (#480)\n- Reproducible M5 backend evaluation recorded under `benchmarks/evaluations/m5-20261107/`. (#444)\n\n## New contributors\n- @goranai made their first contribution in #479.\n\n**Full changelog**: https://github.com/QuentinFuxa/WhisperLiveKit/compare/v0.2.27...v0.2.28\n","mentions_count":2}
+{"id":492469634,"author":{"login":"QuentinFuxa","id":38427957,"node_id":"MDQ6VXNlcjM4NDI3OTU3","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONfvYSs4dWn2C","tag_name":"v0.2.29","target_commitish":"cf6918662fa237ad1fbbcf9bc430bf308998073e","name":"v0.2.29","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-22T08:21:28Z","updated_at":"2026-12-22T08:21:32Z","published_at":"2026-12-22T08:21:32Z","assets":[],"body":"OpenAI Realtime, Wyoming (Home Assistant) and MCP interfaces, a Deepgram endpoint that works with stock voice-agent plugins, Cohere Transcribe 2, and Qwen3 and Sortformer running natively in MLX.\n\n## Upgrade notes\n- **API token in logs.** Up to 0.2.28, a token sent as `?token=` was written to the server log by Uvicorn. It is now masked. Rotate the token if those logs were shared or shipped elsewhere. (#527)\n- **WebSocket refusals.** An invalid token now gets HTTP 401 and a full worker 503. Both used to be 403. A client over the new per-client limit gets 429. (#526)\n- **Backend names are checked.** An unknown ASR backend used to load Whisper silently. The CLIs now reject it, and `WhisperLiveKitConfig` and `TranscriptionEngine` raise a `ValueError` that lists the valid names. Unknown translation backends are rejected too. (#540, #483)\n- **Diff mode clients.** The reconstruction algorithm in `docs/API.md` kept the old copy of a line that changed. Clients written from it need the same small fix. The server messages did not change. (#515, thanks @imeerkhurram)\n- **MLX and NeMo extras.** `nemotron-mlx-asr` now needs mlx-audio 0.6.10, which cannot share an environment with `canary` or `diarization-sortformer`. Use `diarization-mlx-sortformer` next to it. (#517, thanks @clkao)\n- The Diart diarization backend is deprecated and emits a warning. Use Sortformer. (#499)\n\n## Added\n\n**Protocols and integrations**\n- `WS /v1/realtime`, compatible with OpenAI Realtime transcription sessions, so existing clients can point at a local server. (#507)\n- `--wyoming-uri` serves the Wyoming speech-to-text protocol for Home Assistant. It is tested with the `wyoming` client library, not yet with a Home Assistant install. (#508)\n- `wlk mcp` lets LLM agents transcribe files and follow live audio (`mcp` extra). (#509, #538; #532, thanks @alialrikabi313)\n- `/v1/listen` works with the stock Deepgram plugins of Pipecat and LiveKit Agents: region-tagged and `multi` languages, `Finalize` without closing the session, whole words, word confidence and detected languages. See `docs/integrations.md`. (#493, #494, #495, #496, #497)\n- 8 kHz telephony audio on `/v1/listen`: mu-law (#504, thanks @joenarvaez) and A-law (#507).\n\n**Models**\n- Cohere Transcribe 2 and Nano through Transformers (`cohere` extra). (#514, thanks @marcelfromdeployhouse)\n- Qwen3-ASR streaming in MLX on Apple Silicon (`mlx-qwen3-asr` extra). (#425, thanks @clkao)\n- One `mlx-audio-asr` backend for the mlx-audio models, Nemotron and Cohere included. `nemotron-mlx-asr` keeps working as an alias, and `cohere-mlx` selects Cohere. (#529, thanks @clkao)\n- Sortformer diarization in MLX, without NeMo (`diarization-mlx-sortformer` extra). (#511, building on #450, thanks @clkao)\n\n**Server and display**\n- `--max-sessions-per-client` limits the WebSocket sessions of one address. (#505)\n- `--event-log` records typed caption events, and `CaptionDisplay` turns them into stable captions, with a terminal view in the `tui` extra. (#449, #533, thanks @clkao)\n- `transcribe`, `listen` and `diagnose` accept `--diarization-backend` and `--sortformer-model-path`. (#500, #511)\n\n## Fixed\n- SimulStreaming keeps the last word when the audio stops without a pause. (#510, #512)\n- Diarization assigns whole words to speakers instead of cutting them. (#525)\n- Translations into Japanese, Chinese and other languages written without spaces no longer contain extra spaces. (#506)\n- Norwegian works as a source language with NLLW. (#485, thanks @serpro69)\n- `wlk pull` downloads the weights the Whisper backends load, and every backend is listed in the CLI tables. (#491, #492)\n- `wlk run --lan fr` no longer reads `fr` as a model name. (#535, thanks @nurlanmnn)\n- SRT and VTT output keeps text that was still buffered at the end. (#519, thanks @Chorispora)\n- The Python client keeps the error detail in diff mode. (#523, thanks @Chorispora)\n- The `mlx-llm-mt` translation backend accepts the dotted Hy-MT2 model names. (#528, thanks @clkao)\n\n## Benchmarks\n- Translation runs report chrF and latency. (#483, thanks @clkao; #531, thanks @Chorispora)\n- WER treats straight and curly apostrophes alike (#536, thanks @huarunkai) and needs far less memory on long texts (#518, thanks @Chorispora).\n\n## Maintenance\n- The MLX stack moves to mlx 0.32, mlx-lm 0.32 and mlx-audio 0.6, and MLX ASR backends can be installed together. (#516, #517, thanks @clkao; #522)\n- The lock uses Pillow 13 in every environment. Most remaining advisories are held by the `qwen-asr==0.0.6` pins. PyPI installs are unaffected by the lock. (#524)\n\n## Known limitation\n- On some macOS versions, `qwen3-streaming` with the published `qwen3-asr-causal` 0.1.0 can repeat a single token. Pass `--qwen3-streaming-dtype float32`. The fix is in the repository's submodule (#530) and will reach PyPI with the next `qwen3-asr-causal` release.\n\n## New contributors\n@serpro69 (#485), @joenarvaez (#504), @marcelfromdeployhouse (#514), @imeerkhurram (#515), @Chorispora (#518), @alialrikabi313 (#532), @nurlanmnn (#535) and @huarunkai (#536) made their first contributions.\n\n**Full changelog**: https://github.com/QuentinFuxa/WhisperLiveKit/compare/v0.2.28...v0.2.29\n","mentions_count":9}
