@@ -2,28 +2,28 @@ about:
   description: "Fast ASGI web framework for Python"
   license: MIT
   homepage: https://www.neoteroi.dev/blacksheep/
-  head: 4c13952
+  head: f109e64
   archived: false
-  latestVersion: "v2.6.4"
-  latestRelease: "v2.6.4"
+  latestVersion: "v2.7.0"
+  latestRelease: "v2.7.0"
   latestPrerelease: "v2.3.1a1"
-  collectedAt: 2026-12-23T06:14:12Z
+  collectedAt: 2026-12-24T05:59:33Z
 timeline:
   created: 2018-11-22
-  lastCommit: 2026-10-12
-  lastVersion: 2026-10-11
-  lastRelease: 2026-10-11
+  lastCommit: 2026-12-23
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
   lastPrerelease: 2025-05-20
 popularity:
-  star: 2362
+  star: 2361
   watcher: 30
   fork: 107
-  release: 81
+  release: 82
   contributor: 33
-  pullRequest: 304
+  pullRequest: 305
   issue: 310
 language:
-  Python: 1922648
+  Python: 1941760
   Cython: 95153
   HTML: 5078
   Jinja: 2201
@@ -31,71 +31,71 @@ language:
   CSS: 1481
   Shell: 178
   JavaScript: 44
-totalBytes: 2028762
+totalBytes: 2047874
 recent:
   last30d:
-    since: 2026-11-23
-    release: 0
-    mergedPR: 0
+    since: 2026-11-24
+    release: 1
+    mergedPR: 1
     openPR: 2
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 1
   last60d:
-    since: 2026-10-24
-    release: 0
-    mergedPR: 0
+    since: 2026-10-25
+    release: 1
+    mergedPR: 1
     openPR: 4
     closedIssue: 0
     openIssue: 1
-    commit: 0
+    commit: 1
   last90d:
-    since: 2026-09-24
-    release: 1
-    mergedPR: 4
+    since: 2026-09-25
+    release: 2
+    mergedPR: 5
     openPR: 4
     closedIssue: 0
     openIssue: 2
-    commit: 4
+    commit: 5
   last180d:
-    since: 2026-06-26
-    release: 1
-    mergedPR: 11
+    since: 2026-06-27
+    release: 2
+    mergedPR: 12
     openPR: 5
     closedIssue: 0
     openIssue: 3
-    commit: 12
+    commit: 13
   last360d:
-    since: 2025-12-28
-    release: 8
-    mergedPR: 37
+    since: 2025-12-29
+    release: 9
+    mergedPR: 38
     openPR: 7
     closedIssue: 7
     openIssue: 3
-    commit: 40
+    commit: 41
   last720d:
-    since: 2025-01-02
-    release: 21
-    mergedPR: 92
+    since: 2025-01-03
+    release: 22
+    mergedPR: 93
     openPR: 8
     closedIssue: 64
     openIssue: 4
-    commit: 113
+    commit: 114
 total:
-  release: 81
-  mergedPR: 247
+  release: 82
+  mergedPR: 248
   openPR: 8
   closedIssue: 305
   openIssue: 5
-  commit: 392
+  commit: 393
 ---
 path: /home/runner/.x-repo/github.com/Neoteroi/BlackSheep
-collectedAt: 2026-12-23T06:14:14Z
+collectedAt: 2026-12-24T05:59:35Z
 loc:
   Python:
-    code: 48042
-    comments: 1516
-    blanks: 11935
+    code: 48435
+    comments: 1524
+    blanks: 12001
     files: 188
   Cython:
     code: 2366
@@ -159,7 +159,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1461
+    comments: 1483
     blanks: 245
     files: 8
   Text:
@@ -168,9 +168,9 @@ loc:
     blanks: 27
     files: 9
 total:
-  code: 51110
-  comments: 3314
-  blanks: 12983
+  code: 51503
+  comments: 3344
+  blanks: 13049
   files: 240
 ---
 date: "2026-11-30"
@@ -312,4 +312,4 @@ checks:
       - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of  21 pipCommand dependencies pinned'
 ---
-{"id":409750105,"author":{"login":"RobertoPrevato","id":2576032,"node_id":"MDQ6VXNlcjI1NzYwMzI=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCXZn8M4YbEpZ","tag_name":"v2.6.4","target_commitish":"main","name":"v2.6.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-10-11T15:06:39Z","updated_at":"2026-10-11T15:24:49Z","published_at":"2026-10-11T15:24:49Z","assets":[],"body":"- Add a `vary` parameter to the `cache_control` decorator and to\r\n  `CacheControlMiddleware`, to add field names to the `Vary` response header\r\n  (e.g. `@cache_control(max_age=60, vary=[\"Accept-Language\"])`). Names already\r\n  listed in the response `Vary` header are not repeated (case-insensitive), and\r\n  nothing is added when the response has `Vary: *`.\r\n- Fix `GzipMiddleware` to add `Vary: Accept-Encoding` to responses that are\r\n  eligible for compression (also when not compressed for a given request), so\r\n  that shared caches and CDNs do not serve a compressed response to clients that\r\n  don't support it, or vice versa.\r\n- Fix [#688](https://github.com/Neoteroi/BlackSheep/issues/688): `import_child_modules`\r\n  derived the dotted import path for auto-imported routes/controllers from\r\n  `os.path.relpath`, which resolves relative to the process's current working\r\n  directory. When an app is installed as a package (e.g. via `uv tool install`)\r\n  and started from an unrelated working directory, this produced a bogus dotted\r\n  path and raised `ModuleNotFoundError` instead of importing the routes. The\r\n  dotted path is now built from the folder's own location, walking up its\r\n  parent directories while they contain `__init__.py`, so it reflects the\r\n  actual package structure and no longer depends on the cwd. By @pctablet505.\r\n- Fix CORS middleware never emitting a wildcard `Access-Control-Allow-Origin`\r\n  alongside `Access-Control-Allow-Credentials: true`. Per the Fetch spec this\r\n  combination is invalid and browsers reject the response outright, so\r\n  credentialed requests against a wildcard-origin, credentials-enabled policy\r\n  would fail in the browser even though the server responded `200`. The\r\n  specific request `Origin` is now echoed back instead of `*` whenever\r\n  credentials are allowed, matching the existing behaviour for non-wildcard\r\n  origins. By @sridhar-3009.\r\n- Fix `ForwardedHeadersMiddleware.should_validate_client_ip()` (used by\r\n  `accept_only_proxied_requests`) so that setting\r\n  `accept_only_proxied_requests=False` is honored even when `known_networks`\r\n  is also configured. Due to Python operator precedence (`and` binds tighter\r\n  than `or`), the previous condition always validated the client IP whenever\r\n  `known_networks` was non-empty, regardless of\r\n  `accept_only_proxied_requests`,   contradicting the documented behaviour. By @sridhar-3009.\r\n- Clarify docstrings of `CookieAuthentication.set_cookie`, `CookiesTokensStore`,\r\n  and the OIDC cookie result-handlers: the `id_token`/`access_token`/\r\n  `refresh_token` cookies are only **signed** (tamper-proof) via\r\n  `itsdangerous.URLSafeSerializer`, not encrypted, so their contents remain\r\n  readable to anyone with access to the cookie. By @sridhar-3009.\r\n- Fix OpenAPI generation for Pydantic discriminated unions: `discriminator.mapping`\r\n  values were left pointing at `#/$defs/Name` (JSON Schema) instead of\r\n  `#/components/schemas/Name` (OpenAPI), because the reference rewriter only handled\r\n  `$ref` keys and mapping values are plain strings. Pydantic is now asked for\r\n  OpenAPI-shaped references via `ref_template`, and the rewriter also normalizes\r\n  plain string pointers (including inside lists), so hand-written `#/$defs/...`\r\n  pointers in `json_schema_extra` are covered too. Applies to both `BaseModel`\r\n  subclasses and Pydantic dataclasses. By @martinmkhitaryan.\r\n- Add `FromFile` to bind a single named multipart file as `FormPart`. Unlike\r\n  `FromFiles` (every uploaded file as `list[FormPart]`), `FromFile` reads only\r\n  the parts matching the parameter name and expects exactly one. A missing\r\n  required file raises `MissingParameterError`; `FromFile | None` is optional.\r\n  Several `FromFile` parameters, or `FromFile` next to `FromFiles` / a body\r\n  binder, are supported. OpenAPI documents it as a named `format: binary`\r\n  property (not an array). By @martinmkhitaryan.\r\n\r\n- Fix OpenAPI documentation of file uploads, so that Swagger UI renders an\r\n  **Upload** control for every file field, whatever its name, with or without a\r\n  DTO body on the same handler:\r\n  - `FromFiles` is now documented as a `multipart/form-data` **object** schema with\r\n    one `type: array` property named after the handler parameter (the specification\r\n    requires an object with named parts; the previous top-level array produced no\r\n    upload button). `required` is derived from the binder: `FromFiles | None` is\r\n    documented as optional.\r\n  - Handlers combining a body binder (`FromJSON[T]`, `FromForm[T]`, …) with\r\n    `FromFiles` no longer silently drop the files: a single `multipart/form-data`\r\n    media type is emitted, composing the DTO `$ref` with the file properties using\r\n    `allOf` (inline object schemas are merged instead). Other content types, which\r\n    cannot carry files, are dropped for these operations.\r\n  - `FileBuffer` and `bytes` are documented with both the OpenAPI 3.0 marker\r\n    (`format: binary`) and the OpenAPI 3.1 / JSON Schema 2020-12 marker\r\n    (`contentMediaType: application/octet-stream`).\r\n  - `FileBuffer` / `list[FileBuffer]` used directly as request body are documented\r\n    as an object with a property named after the parameter.\r\n\r\n  By @martinmkhitaryan.\r\n- Add `BinderBodyDocs` and `OpenAPIHandler.set_binder_body_docs()`, so custom binders\r\n  can be documented as named parts of the `multipart/form-data` request body instead\r\n  of parameters (`set_binder_docs()` also accepts a `BinderBodyDocs`). A Parameter\r\n  Object can only be in `path`, `query`, `header` or `cookie`, so this is the only\r\n  valid way to document a custom file binder; such docs are never moved to\r\n  `components/parameters`. By @martinmkhitaryan.\r\n- Never emit a binary schema for a `query`, `path`, `header` or `cookie` parameter:\r\n  a `UserWarning` is issued and the parameter is documented as a plain string.\r\n  `set_binder_docs()` also warns when given a `Parameter` with a binary schema.\r\n  By @martinmkhitaryan.\r\n- Add `get_binary_schema()` and `is_binary_schema()` helpers in\r\n  `blacksheep.server.openapi.v3`. By @martinmkhitaryan.\r\n","reactions":{"total_count":2,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":2,"eyes":0},"mentions_count":3}
+{"id":494234811,"author":{"login":"RobertoPrevato","id":2576032,"node_id":"MDQ6VXNlcjI1NzYwMzI=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOCXZn8M4ddWy7","tag_name":"v2.7.0","target_commitish":"main","name":"v2.7.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-23T07:56:44Z","updated_at":"2026-12-23T08:18:28Z","published_at":"2026-12-23T08:18:28Z","assets":[],"body":"- Improve header ergonomics: dictionary-style assignment and `Headers.update()`\r\n  accept strings or bytes, so `response.headers[\"X-Example\"] = \"value\"` is\r\n  supported while headers remain stored internally as bytes. String names use\r\n  ASCII and string values use Latin-1; unrepresentable characters raise\r\n  `UnicodeEncodeError`. Assignment still replaces all case-insensitive matches.\r\n- Add `Headers.get_text_values(name, encoding=\"latin-1\")` to decode matching\r\n  values on demand as a tuple, preserving repeated header entries.\r\n  `get_first_text()` returns the first value as a string, or `None` when absent;\r\n  `get_single_text()` returns a string and requires exactly one matching entry,\r\n  raising `ValueError` otherwise. Both also accept an explicit encoding.\r\n  Existing byte-valued reads and low-level byte-based methods remain unchanged.\r\n- Complete header dictionary symmetry: lookup, membership, and deletion accept\r\n  string or byte names; lookup always returns byte values. Add `Headers.add_text()`\r\n  to append without replacing matches, and `Headers.from_values()` to build a\r\n  byte-backed collection from mappings or iterables while preserving duplicates.\r\n- Use the same ASCII-name/Latin-1-value policy for HTTP client `headers=` and\r\n  `default_headers=`, route header filters, and testing-client iterable headers.\r\n  Previously, HTTP client string values required ASCII. Testing-client dictionaries\r\n  retain their historical UTF-8 encoding for backward compatibility.\r\n  Pass explicitly encoded bytes for field-specific encodings.\r\n- Preserve raw header values when sending HTTP/2 requests, without decoding them\r\n  as UTF-8, so Latin-1 values and explicitly encoded bytes reach the wire unchanged.\r\n- Improve the security of the OpenID Connect integration. Upgrading is\r\n  recommended for all applications using `use_openid_connect`.\r\n  - Sign-in flow data is now stored in a short-lived, per-flow, signed `HttpOnly`\r\n    cookie, and the OAuth `state` parameter is an opaque value. The callback\r\n    responds with `400 Invalid state` when the `state` parameter or its cookie is\r\n    missing, invalid, or expired.\r\n  - New `OpenIDSettings.state_max_age` (default `900` seconds), to control how\r\n    long a user can take to complete a sign-in flow.\r\n  - `ParametersBuilder.build_signin_parameters` and\r\n    `OpenIDConnectHandler.get_redirect_uri` accept an optional `state` dictionary,\r\n    updated in place with the data the caller must persist.\r\n    `OpenIDConnectHandler` adds `set_state_cookie`, `unset_state_cookie`, and\r\n    `restore_state`. Custom code that called `build_signin_parameters` directly to\r\n    redirect users must now persist the state, or use `redirect_to_sign_in`.\r\n  - Sign-in flows in progress during the upgrade fail once. With `form_post`, the\r\n    state cookie is always `Secure`: serve the application over HTTPS (browsers\r\n    accept `Secure` cookies on `http://localhost`, except Safari).\r\n  - Improve the validation of the path used to redirect users after sign-in.\r\n  - Improve the output of the HTML page returned by `JWTOpenIDTokensHandler`.\r\n- `CookieAuthentication` now rejects cookies whose `exp` claim is in the past,\r\n  or is not a number.\r\n- Add `blacksheep.server.dataprotection.get_timed_serializer`."}

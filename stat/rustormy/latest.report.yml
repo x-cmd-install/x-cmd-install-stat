@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.6.0"
   latestRelease: "v0.6.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-23T06:32:22Z
+  collectedAt: 2026-12-24T06:41:14Z
 timeline:
   created: 2025-08-25
   lastCommit: 2026-12-23
@@ -29,23 +29,23 @@ language:
 totalBytes: 370255
 recent:
   last30d:
-    since: 2026-11-23
+    since: 2026-11-24
     release: 2
-    mergedPR: 7
+    mergedPR: 6
     openPR: 0
     closedIssue: 1
     openIssue: 0
     commit: 27
   last60d:
-    since: 2026-10-24
+    since: 2026-10-25
     release: 3
     mergedPR: 9
     openPR: 0
-    closedIssue: 2
+    closedIssue: 1
     openIssue: 0
     commit: 31
   last90d:
-    since: 2026-09-24
+    since: 2026-09-25
     release: 3
     mergedPR: 14
     openPR: 0
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 43
   last180d:
-    since: 2026-06-26
+    since: 2026-06-27
     release: 3
     mergedPR: 30
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 59
   last360d:
-    since: 2025-12-28
+    since: 2025-12-29
     release: 9
     mergedPR: 50
     openPR: 0
@@ -69,7 +69,7 @@ recent:
     openIssue: 0
     commit: 122
   last720d:
-    since: 2025-01-02
+    since: 2025-01-03
     release: 25
     mergedPR: 56
     openPR: 0
@@ -85,7 +85,7 @@ total:
   commit: 242
 ---
 path: /home/runner/.x-repo/github.com/Tairesh/rustormy
-collectedAt: 2026-12-23T06:32:23Z
+collectedAt: 2026-12-24T06:41:15Z
 loc:
   Rust:
     code: 9841
@@ -115,4 +115,4 @@ total:
 ---
 
 ---
-{"id":494038524,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPjxnxs4dcm38","tag_name":"v0.6.0","target_commitish":"main","name":"v0.6.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-23T04:59:41Z","updated_at":"2026-12-23T05:08:35Z","published_at":"2026-12-23T05:03:01Z","assets":[{"id":925888237,"node_id":"RA_kwDOPjxnxs43L-7t","name":"rustormy-v0.6.0-Linux.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3810350,"digest":"sha256:bb8a78b0c7a9ad709daffc9fc283aa95b6042807ac92412bbea72284f4b18c42","download_count":1,"created_at":"2026-12-23T05:03:12Z","updated_at":"2026-12-23T05:03:13Z"},{"id":925911659,"node_id":"RA_kwDOPjxnxs43MEpr","name":"rustormy-v0.6.0-Windows.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":2924040,"digest":"sha256:40422a2ac6efb069eba02838c93bbeacc73057489a61f06632a1e99b72d90193","download_count":1,"created_at":"2026-12-23T05:08:34Z","updated_at":"2026-12-23T05:08:35Z"}],"body":"### Added\n\n- `--state` / `-s` and the config option `state` say which state or region a city is in, as in\n  `rustormy -c Springfield --state CA`. A US state code or name means that state; any other value, such as `Ontario`,\n  is a region. `-c \"Springfield, CA, US\"` and `-c \"Springfield, CA\" --state US` name the US state too.\n- Traditional Chinese: `--lang zh-tw` or `language = \"zh-tw\"` in the config.\n\n### Changed\n\n- **Breaking:** rustormy no longer starts if `[format]`, `[format.color_theme]` or `[api_keys]` in the config file\n  contains an unknown option. It used to ignore such options, so a typo went unnoticed. The error names the option and\n  lists the valid ones.\n- **Breaking:** rustormy no longer starts if the config file mixes top-level options from v0.3.4 or older, such as\n  `units`, with a `[format]` or `[api_keys]` section. It used to drop some of those options without a warning. The\n  error says where to move them.\n- The `[api_keys]` section of the config file is optional.\n- If a provider can't find the city, rustormy asks the next one. It used to stop with `City not found`.\n- A provider without an API key is skipped with a warning (`-v`). Startup fails only if every configured provider lacks\n  its key; one missing key used to be enough.\n- When all providers fail, the error lists each of them with its reason. It used to show only the last one.\n\n### Fixed\n\n- Fixed missing and incorrect translations of weather conditions, mostly Korean.\n- OpenWeatherMap, Yr, WeatherAPI and World Weather Online show the pressure at ground level, like the other providers,\n  instead of sea level. For the last two, rustormy requests the elevation from Open-Meteo.\n- Tomorrow.io finds two-part city queries such as `Paris, France` instead of failing with HTTP 400.\n- OpenWeatherMap labels a city lookup with the city it found, translated when its geocoder has the output language,\n  not the nearest place in its weather data (`Columbia` for Springfield, California).\n- A config file without `providers` uses `open_meteo`, as the README says. rustormy used to stop with\n  `At least one provider must be specified`.\n- A misspelled top-level option in the config file could make rustormy rewrite the file without it. rustormy now\n  reports the error and leaves the file unchanged.\n- When rustormy migrates a config file from v0.3.4 or older, it saves the original as `config.toml.bak` and replaces\n  the file atomically. If it cannot replace the file, it prints a warning, leaves the original in place and still uses\n  its settings.\n- A config file error shows the line number and the option with the problem. It used to print the whole file, including\n  API keys.\n- Startup errors, such as an invalid configuration, are printed as readable text instead of Rust debug output,\n  or as `{\"error\": \"...\"}` with JSON output.\n- With `--units imperial`, pressure is shown in inches of mercury (`29.92 inHg`). WeatherAPI and Tomorrow.io used to\n  show the inHg value with an `hPa` label (`30 hPa`); the other providers showed hPa. In JSON output, `pressure` is\n  now a decimal number in the selected unit system: hPa (`1013.0`) or inHg (`29.92`).\n- `--city` replaces the whole saved location. With coordinates in the config file, rustormy kept querying them and\n  labeled the result with the new city name. `--lat`/`--lon` replace a saved city the same way, so with\n  `show_city_name = true` they need `-c <label>` too.\n- With both `city` and coordinates in the config file, WeatherAPI, WorldWeatherOnline and Tomorrow.io query the\n  coordinates, like the other providers. They used to query the city name.\n- A `lat` without `lon`, or a `lon` without `lat`, is a configuration error. It used to be ignored when `city` was set.\n- The geocoding cache can no longer fail the weather request. With a corrupted cache entry or an unwritable cache\n  directory, rustormy logs a warning and asks the geocoder instead. A city name containing `/` used to fail the\n  request and is now cached like any other. Two rustormy processes writing the same entry at once can't leave it\n  half-written. Entries are also keyed by the geocoding provider, so cities cached by older versions are looked up\n  once more."}
+{"id":494038524,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPjxnxs4dcm38","tag_name":"v0.6.0","target_commitish":"main","name":"v0.6.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-23T04:59:41Z","updated_at":"2026-12-23T05:08:35Z","published_at":"2026-12-23T05:03:01Z","assets":[{"id":925888237,"node_id":"RA_kwDOPjxnxs43L-7t","name":"rustormy-v0.6.0-Linux.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":3810350,"digest":"sha256:bb8a78b0c7a9ad709daffc9fc283aa95b6042807ac92412bbea72284f4b18c42","download_count":6,"created_at":"2026-12-23T05:03:12Z","updated_at":"2026-12-23T05:03:13Z"},{"id":925911659,"node_id":"RA_kwDOPjxnxs43MEpr","name":"rustormy-v0.6.0-Windows.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":2924040,"digest":"sha256:40422a2ac6efb069eba02838c93bbeacc73057489a61f06632a1e99b72d90193","download_count":2,"created_at":"2026-12-23T05:08:34Z","updated_at":"2026-12-23T05:08:35Z"}],"body":"### Added\n\n- `--state` / `-s` and the config option `state` say which state or region a city is in, as in\n  `rustormy -c Springfield --state CA`. A US state code or name means that state; any other value, such as `Ontario`,\n  is a region. `-c \"Springfield, CA, US\"` and `-c \"Springfield, CA\" --state US` name the US state too.\n- Traditional Chinese: `--lang zh-tw` or `language = \"zh-tw\"` in the config.\n\n### Changed\n\n- **Breaking:** rustormy no longer starts if `[format]`, `[format.color_theme]` or `[api_keys]` in the config file\n  contains an unknown option. It used to ignore such options, so a typo went unnoticed. The error names the option and\n  lists the valid ones.\n- **Breaking:** rustormy no longer starts if the config file mixes top-level options from v0.3.4 or older, such as\n  `units`, with a `[format]` or `[api_keys]` section. It used to drop some of those options without a warning. The\n  error says where to move them.\n- The `[api_keys]` section of the config file is optional.\n- If a provider can't find the city, rustormy asks the next one. It used to stop with `City not found`.\n- A provider without an API key is skipped with a warning (`-v`). Startup fails only if every configured provider lacks\n  its key; one missing key used to be enough.\n- When all providers fail, the error lists each of them with its reason. It used to show only the last one.\n\n### Fixed\n\n- Fixed missing and incorrect translations of weather conditions, mostly Korean.\n- OpenWeatherMap, Yr, WeatherAPI and World Weather Online show the pressure at ground level, like the other providers,\n  instead of sea level. For the last two, rustormy requests the elevation from Open-Meteo.\n- Tomorrow.io finds two-part city queries such as `Paris, France` instead of failing with HTTP 400.\n- OpenWeatherMap labels a city lookup with the city it found, translated when its geocoder has the output language,\n  not the nearest place in its weather data (`Columbia` for Springfield, California).\n- A config file without `providers` uses `open_meteo`, as the README says. rustormy used to stop with\n  `At least one provider must be specified`.\n- A misspelled top-level option in the config file could make rustormy rewrite the file without it. rustormy now\n  reports the error and leaves the file unchanged.\n- When rustormy migrates a config file from v0.3.4 or older, it saves the original as `config.toml.bak` and replaces\n  the file atomically. If it cannot replace the file, it prints a warning, leaves the original in place and still uses\n  its settings.\n- A config file error shows the line number and the option with the problem. It used to print the whole file, including\n  API keys.\n- Startup errors, such as an invalid configuration, are printed as readable text instead of Rust debug output,\n  or as `{\"error\": \"...\"}` with JSON output.\n- With `--units imperial`, pressure is shown in inches of mercury (`29.92 inHg`). WeatherAPI and Tomorrow.io used to\n  show the inHg value with an `hPa` label (`30 hPa`); the other providers showed hPa. In JSON output, `pressure` is\n  now a decimal number in the selected unit system: hPa (`1013.0`) or inHg (`29.92`).\n- `--city` replaces the whole saved location. With coordinates in the config file, rustormy kept querying them and\n  labeled the result with the new city name. `--lat`/`--lon` replace a saved city the same way, so with\n  `show_city_name = true` they need `-c <label>` too.\n- With both `city` and coordinates in the config file, WeatherAPI, WorldWeatherOnline and Tomorrow.io query the\n  coordinates, like the other providers. They used to query the city name.\n- A `lat` without `lon`, or a `lon` without `lat`, is a configuration error. It used to be ignored when `city` was set.\n- The geocoding cache can no longer fail the weather request. With a corrupted cache entry or an unwritable cache\n  directory, rustormy logs a warning and asks the geocoder instead. A city name containing `/` used to fail the\n  request and is now cached like any other. Two rustormy processes writing the same entry at once can't leave it\n  half-written. Entries are also keyed by the geocoding provider, so cities cached by older versions are looked up\n  once more."}
