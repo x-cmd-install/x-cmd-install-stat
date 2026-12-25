@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.7.1"
   latestRelease: "v2.7.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-24T06:10:19Z
+  collectedAt: 2026-12-25T06:05:06Z
 timeline:
   created: 2013-07-14
   lastCommit: 2026-03-04
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-03-04
   lastPrerelease: 
 popularity:
-  star: 25202
+  star: 25201
   watcher: 220
-  fork: 2317
+  fork: 2316
   release: 31
   contributor: 291
   pullRequest: 1338
@@ -32,7 +32,7 @@ language:
 totalBytes: 323856
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 0
     mergedPR: 0
     openPR: 13
@@ -40,7 +40,7 @@ recent:
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 0
     mergedPR: 0
     openPR: 22
@@ -48,7 +48,7 @@ recent:
     openIssue: 2
     commit: 0
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 0
     mergedPR: 0
     openPR: 32
@@ -56,7 +56,7 @@ recent:
     openIssue: 3
     commit: 0
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 0
     mergedPR: 0
     openPR: 49
@@ -64,7 +64,7 @@ recent:
     openIssue: 5
     commit: 0
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 2
     mergedPR: 2
     openPR: 73
@@ -72,7 +72,7 @@ recent:
     openIssue: 15
     commit: 36
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 2
     mergedPR: 14
     openPR: 87
@@ -88,7 +88,7 @@ total:
   commit: 3143
 ---
 path: /home/runner/.x-repo/github.com/cookiecutter/cookiecutter
-collectedAt: 2026-12-24T06:10:19Z
+collectedAt: 2026-12-25T06:05:07Z
 loc:
   Python:
     code: 7607
@@ -246,4 +246,3 @@ checks:
     details:
       - 'Warn: 0 commits out of 3 are checked with a SAST tool'
 ---
-{"id":292813615,"author":{"login":"audreyfeldroy","id":74739,"node_id":"MDQ6VXNlcjc0NzM5","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAK4Pis4Rc_sv","tag_name":"v2.7.1","target_commitish":"main","name":"Cookiecutter 2.7.1: The One Where It Knows Its Own Name","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-03-04T04:05:14Z","updated_at":"2026-03-04T04:16:14Z","published_at":"2026-03-04T04:16:14Z","assets":[],"body":"You know that thing where you release an album, it's on the shelves, people are buying it, and then someone points out the spine says it's your previous album? That's what happened with Cookiecutter 2.7.0. We put out the long-awaited release with 27 improvements and 17 contributors, and `cookiecutter -V` proudly announced: **2.6.0**.\n\n```\n$ cookiecutter -V\nCookiecutter 2.6.0\n\n$ # narrator voice: it was not 2.6.0\n```\n\nGo on, run this and see for yourself that the 2.7.1 release knows its own version number now:\n\n```bash\nuv tool upgrade cookiecutter\n```\n\n### What's fixed\n\n**`cookiecutter -V` now reports the real version.** Rather than patch `VERSION.txt`, this release removes it entirely. The version is now read from package metadata at runtime, so `pyproject.toml` is the single source of truth and there's nothing left to drift. Thanks [@bollwyvl](https://github.com/bollwyvl) for the bug report PR and for suggesting the `importlib.metadata` approach, and thanks [@tranzystorekk](https://github.com/tranzystorekk) for filing [#2195](https://github.com/cookiecutter/cookiecutter/issues/2195)!\n\n### What's better\n\n**CI runs each Python version as its own job.** Tests for 3.10 through 3.14 used to run sequentially inside a single job per OS, which pushed Windows past 30 minutes. Each version now runs in parallel with a 15-minute timeout. Windows tests focus on the boundary versions (3.10 and 3.14) since intermediate versions add little signal beyond Ubuntu and macOS.\n\n### Contributors\n\n[@audreyfeldroy](https://audrey.feldroy.com) (Audrey M. Roy Greenfeld) and [@pydanny](https://daniel.feldroy.com) (Daniel Roy Greenfeld) built this release, with help from Claude roleplaying as David Bowie.\n\nThanks to [@bollwyvl](https://github.com/bollwyvl) (Nicholas Bollweg) for the version fix PR and the `importlib.metadata` suggestion, and [@tranzystorekk](https://github.com/tranzystorekk) for reporting the version mismatch.\n","reactions":{"total_count":11,"+1":0,"-1":0,"laugh":7,"hooray":0,"confused":0,"heart":4,"rocket":0,"eyes":0}}
