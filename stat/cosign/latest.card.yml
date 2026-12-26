@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.1.7"
   latestRelease: "v3.1.7"
   latestPrerelease: "v2.0.0-rc.3"
-  collectedAt: 2026-12-25T07:20:51Z
+  collectedAt: 2026-12-26T07:05:29Z
 timeline:
   created: 2021-02-04
   lastCommit: 2026-12-21
@@ -31,15 +31,15 @@ language:
 totalBytes: 1646938
 recent:
   last30d:
-    since: 2026-11-25
-    release: 3
+    since: 2026-11-26
+    release: 2
     mergedPR: 45
     openPR: 20
     closedIssue: 7
     openIssue: 14
     commit: 43
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 4
     mergedPR: 84
     openPR: 21
@@ -47,7 +47,7 @@ recent:
     openIssue: 19
     commit: 90
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 5
     mergedPR: 109
     openPR: 22
@@ -55,7 +55,7 @@ recent:
     openIssue: 25
     commit: 110
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 9
     mergedPR: 199
     openPR: 29
@@ -63,7 +63,7 @@ recent:
     openIssue: 29
     commit: 197
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 15
     mergedPR: 372
     openPR: 40
@@ -71,13 +71,13 @@ recent:
     openIssue: 46
     commit: 363
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 26
     mergedPR: 727
     openPR: 45
     closedIssue: 180
     openIssue: 67
-    commit: 718
+    commit: 717
 total:
   release: 80
   mergedPR: 3316
@@ -87,7 +87,7 @@ total:
   commit: 3356
 ---
 path: /home/runner/.x-repo/github.com/sigstore/cosign
-collectedAt: 2026-12-25T07:20:58Z
+collectedAt: 2026-12-26T07:05:33Z
 loc:
   Go:
     code: 39139
@@ -145,7 +145,7 @@ total:
   blanks: 7800
   files: 404
 ---
-date: "2026-12-21T21:13:26Z"
+date: "2026-12-26T01:30:37Z"
 repo:
   name: github.com/sigstore/cosign
   commit: f3f035b91096657a55e06b250a0c60218b92c76d
@@ -154,11 +154,10 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.8
 checks:
-  - name: Dependency-Update-Tool
+  - name: Code-Review
     score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+    reason: all changesets reviewed
+    details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 6 issue activity found in the last 90 days -- score normalized to 10
@@ -167,10 +166,11 @@ checks:
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
-  - name: Code-Review
+  - name: Dependency-Update-Tool
     score: 10
-    reason: all changesets reviewed
-    details: null
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -183,17 +183,17 @@ checks:
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/donotsubmit.yaml:34'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/e2e-with-binary.yml:45'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/github-oidc.yaml:41'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/golangci-lint.yml:31'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/golangci-lint.yml:62'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/golangci-lint.yml:31'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/kind-verify-attestation.yaml:43'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/scorecard-action.yml:38'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecard-action.yml:37'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yaml:35'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/scorecard-action.yml:38'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yaml:91'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yaml:197'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yaml:233'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validate-release.yml:31'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/tests.yaml:35'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validate-release.yml:51'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validate-release.yml:31'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/verify-docgen.yaml:34'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/whitespace.yaml:33'
       - 'Info: found token with ''none'' permissions: .github/workflows/build.yaml:1'
@@ -224,14 +224,28 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
-  - name: Vulnerabilities
-    score: 10
-    reason: 0 existing vulnerabilities detected
-    details: null
   - name: CII-Best-Practices
     score: 2
     reason: 'badge detected: InProgress'
     details: null
+  - name: Vulnerabilities
+    score: 10
+    reason: 0 existing vulnerabilities detected
+    details: null
+  - name: Signed-Releases
+    score: 10
+    reason: 5 out of the last 5 releases have a total of 5 signed artifacts and 5 immutable releases.
+    details:
+      - 'Info: signed release artifact: cosign-3.1.7-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.7'
+      - 'Info: signed release artifact: cosign-2.6.6-1.aarch64.rpm-keyless.sig: https://github.com/sigstore/cosign/releases/tag/v2.6.6'
+      - 'Info: signed release artifact: cosign-3.1.6-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.6'
+      - 'Info: signed release artifact: cosign-3.1.5-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.5'
+      - 'Info: signed release artifact: cosign-3.1.4-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.4'
+      - 'Info: immutable release: v3.1.7: https://api.github.com/repos/sigstore/cosign/releases/486746755'
+      - 'Info: immutable release: v2.6.6: https://api.github.com/repos/sigstore/cosign/releases/467892489'
+      - 'Info: immutable release: v3.1.6: https://api.github.com/repos/sigstore/cosign/releases/458690002'
+      - 'Info: immutable release: v3.1.5: https://api.github.com/repos/sigstore/cosign/releases/456966842'
+      - 'Info: immutable release: v3.1.4: https://api.github.com/repos/sigstore/cosign/releases/418705647'
   - name: SAST
     score: 7
     reason: SAST tool detected but not run on all commits
@@ -252,20 +266,6 @@ checks:
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/build.yaml:35'
-  - name: Signed-Releases
-    score: 10
-    reason: 5 out of the last 5 releases have a total of 5 signed artifacts and 5 immutable releases.
-    details:
-      - 'Info: signed release artifact: cosign-3.1.7-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.7'
-      - 'Info: signed release artifact: cosign-2.6.6-1.aarch64.rpm-keyless.sig: https://github.com/sigstore/cosign/releases/tag/v2.6.6'
-      - 'Info: signed release artifact: cosign-3.1.6-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.6'
-      - 'Info: signed release artifact: cosign-3.1.5-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.5'
-      - 'Info: signed release artifact: cosign-3.1.4-1.aarch64.rpm.sigstore.json: https://github.com/sigstore/cosign/releases/tag/v3.1.4'
-      - 'Info: immutable release: v3.1.7: https://api.github.com/repos/sigstore/cosign/releases/486746755'
-      - 'Info: immutable release: v2.6.6: https://api.github.com/repos/sigstore/cosign/releases/467892489'
-      - 'Info: immutable release: v3.1.6: https://api.github.com/repos/sigstore/cosign/releases/458690002'
-      - 'Info: immutable release: v3.1.5: https://api.github.com/repos/sigstore/cosign/releases/456966842'
-      - 'Info: immutable release: v3.1.4: https://api.github.com/repos/sigstore/cosign/releases/418705647'
   - name: Branch-Protection
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'

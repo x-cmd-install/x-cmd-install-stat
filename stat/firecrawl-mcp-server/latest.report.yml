@@ -2,95 +2,95 @@ about:
   description: "Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client."
   license: MIT
   homepage: https://firecrawl.dev
-  head: ac93a3c
+  head: 1b5e224
   archived: false
   latestVersion: "v3.36.1"
   latestRelease: "v3.36.1"
   latestPrerelease: ""
-  collectedAt: 2026-12-24T07:14:38Z
+  collectedAt: 2026-12-26T06:55:37Z
 timeline:
   created: 2024-12-06
-  lastCommit: 2026-12-22
+  lastCommit: 2026-12-25
   lastVersion: 2026-11-03
   lastRelease: 2026-11-03
   lastPrerelease: 
 popularity:
-  star: 8135
+  star: 8139
   watcher: 44
-  fork: 982
+  fork: 984
   release: 17
   contributor: 42
-  pullRequest: 696
-  issue: 135
+  pullRequest: 700
+  issue: 137
 language:
-  JavaScript: 1074010
-  TypeScript: 757237
+  JavaScript: 1076387
+  TypeScript: 758348
   Dockerfile: 1203
-totalBytes: 1832450
+totalBytes: 1835938
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-26
     release: 0
-    mergedPR: 92
-    openPR: 33
+    mergedPR: 85
+    openPR: 36
     closedIssue: 1
-    openIssue: 4
-    commit: 88
+    openIssue: 6
+    commit: 90
   last60d:
-    since: 2026-10-25
+    since: 2026-10-27
     release: 1
-    mergedPR: 166
-    openPR: 52
+    mergedPR: 158
+    openPR: 55
     closedIssue: 1
     openIssue: 11
-    commit: 182
+    commit: 184
   last90d:
-    since: 2026-09-25
+    since: 2026-09-27
     release: 1
-    mergedPR: 263
-    openPR: 67
+    mergedPR: 260
+    openPR: 69
     closedIssue: 2
-    openIssue: 22
-    commit: 351
+    openIssue: 24
+    commit: 353
   last180d:
-    since: 2026-06-27
+    since: 2026-06-29
     release: 1
     mergedPR: 340
-    openPR: 93
+    openPR: 96
     closedIssue: 4
-    openIssue: 39
-    commit: 534
+    openIssue: 41
+    commit: 536
   last360d:
-    since: 2025-12-29
+    since: 2025-12-31
     release: 1
-    mergedPR: 388
-    openPR: 108
+    mergedPR: 389
+    openPR: 111
     closedIssue: 9
-    openIssue: 60
-    commit: 623
+    openIssue: 62
+    commit: 625
   last720d:
-    since: 2025-01-03
-    release: 14
-    mergedPR: 420
-    openPR: 117
+    since: 2025-01-05
+    release: 13
+    mergedPR: 419
+    openPR: 120
     closedIssue: 30
-    openIssue: 104
-    commit: 998
+    openIssue: 106
+    commit: 988
 total:
   release: 17
-  mergedPR: 423
-  openPR: 117
+  mergedPR: 424
+  openPR: 120
   closedIssue: 31
-  openIssue: 104
-  commit: 1010
+  openIssue: 106
+  commit: 1013
 ---
 path: /home/runner/.x-repo/github.com/firecrawl/firecrawl-mcp-server
-collectedAt: 2026-12-24T07:14:44Z
+collectedAt: 2026-12-26T06:55:40Z
 loc:
   JavaScript:
-    code: 22627
+    code: 22683
     comments: 659
-    blanks: 1724
+    blanks: 1727
     files: 82
   Json:
     code: 15295
@@ -98,9 +98,9 @@ loc:
     blanks: 0
     files: 19
   TypeScript:
-    code: 14912
-    comments: 1599
-    blanks: 1052
+    code: 14932
+    comments: 1601
+    blanks: 1053
     files: 43
   Yaml:
     code: 2086
@@ -114,14 +114,15 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 1133
+    comments: 1134
     blanks: 570
     files: 5
 total:
-  code: 55328
-  comments: 3414
-  blanks: 3954
+  code: 55404
+  comments: 3417
+  blanks: 3958
   files: 153
 ---
 
 ---
+{"id":433116127,"author":{"login":"capy-ai[bot]","id":230910855,"node_id":"BOT_kgDODcNrhw","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDONZvgO84Z0NPf","tag_name":"v3.36.1","target_commitish":"6bd077c69a0143f03de93687f5f8bb8477944845","name":"v3.36.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-03T18:49:07Z","updated_at":"2026-11-03T19:15:58Z","published_at":"2026-11-03T19:15:58Z","assets":[],"body":"\n### Changed\n\n- The `firecrawl` JS SDK dependency moves from 4.50.0 to 4.51.0. That release adds the Government Index filters (`jurisdiction`, `court`, `courtType`, `cites`, `domain`) to the SDK's `govSearch`, `location` and `zeroDataRetention` to agent requests, and `insufficient_credits` and `zeroDataRetention` to the agent trace types. The server uses none of them: `firecrawl_gov_search` already sends its filters through the SDK's HTTP client, and `firecrawl_agent` offers neither `location` nor `zeroDataRetention`, so tools, schemas and results are unchanged.\n\n### Fixed\n\n- The Gemini CLI extension starts the firecrawl-mcp release it ships, `npx -y firecrawl-mcp@3.36.1`, instead of `npx -y firecrawl-mcp`. Without a version, npm picks the newest release whose `engines` accepts the running Node, so on Node 20, which Gemini CLI supports, the extension ran firecrawl-mcp 3.22.2. npm installs an exact version as asked, and 3.36.1 starts on Node 20 with an engine warning. The pin moves with each release: a test checks that it matches the package version.\n\n"}

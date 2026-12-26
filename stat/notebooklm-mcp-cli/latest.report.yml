@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.21.3"
   latestRelease: "v0.21.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-25T06:34:38Z
+  collectedAt: 2026-12-26T06:18:55Z
 timeline:
   created: 2025-12-23
   lastCommit: 2026-12-25
@@ -15,19 +15,19 @@ timeline:
   lastRelease: 2026-12-25
   lastPrerelease: 
 popularity:
-  star: 6782
+  star: 6784
   watcher: 45
-  fork: 1013
+  fork: 1016
   release: 189
   contributor: 73
-  pullRequest: 252
+  pullRequest: 254
   issue: 197
 language:
   Python: 4019254
 totalBytes: 4019254
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 20
     mergedPR: 0
     openPR: 0
@@ -35,7 +35,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 27
     mergedPR: 0
     openPR: 0
@@ -43,7 +43,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 38
     mergedPR: 0
     openPR: 0
@@ -51,7 +51,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 74
     mergedPR: 0
     openPR: 0
@@ -59,7 +59,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 100
     mergedPR: 0
     openPR: 0
@@ -67,7 +67,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 100
     mergedPR: 0
     openPR: 0
@@ -77,13 +77,13 @@ recent:
 total:
   release: 189
   mergedPR: 199
-  openPR: 1
+  openPR: 3
   closedIssue: 197
   openIssue: 0
   commit: 1093
 ---
 path: /home/runner/.x-repo/github.com/jacob-bd/notebooklm-mcp-cli
-collectedAt: 2026-12-25T06:34:40Z
+collectedAt: 2026-12-26T06:18:57Z
 loc:
   Python:
     code: 87085
@@ -113,4 +113,4 @@ total:
 ---
 
 ---
-{"id":496909043,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4dnjrz","tag_name":"v0.21.3","target_commitish":"main","name":"v0.21.3 — Gemini desktop app setup, CDP login metadata fix & wizard UX","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T03:58:35Z","updated_at":"2026-12-25T04:00:49Z","published_at":"2026-12-25T03:58:38Z","assets":[{"id":938408273,"node_id":"RA_kwDOQtfMFM437vlR","name":"notebooklm-mcp-0.21.3.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2616,"digest":"sha256:3a0a1e558d50ec1f856d30a95174b7f3d47c06f43c6a2f57940bdac81153f8ac","download_count":1,"created_at":"2026-12-25T04:00:48Z","updated_at":"2026-12-25T04:00:49Z"}],"body":"# v0.21.3 • Gemini desktop app setup, CDP login metadata fix & wizard UX\n\nUpgrade to **0.21.3** and restart any running MCP servers. For a uv tool installation, run `uv tool upgrade notebooklm-mcp-cli`.\n\n### Added\n\n- **Gemini desktop app guided Local MCP setup:** Added **Gemini desktop app** under **Manual setup** in `nlm setup` → **Add the MCP** (and directly via `nlm setup add gemini-app`, `gemini-desktop`, or `gemini`). Prints step-by-step instructions (`Customize > Connectors > click \"+ Custom\"` → `Local MCP`), lets you choose any connector name (`GeminiNotebookMCP` suggested), resolves and copies your full Mac or Windows `notebooklm-mcp` path to the clipboard, reminds you to check **Allow full file access**, and offers one-click generation of the universal Gemini skill zip (`Customize > Skills > Add`) without extra prompts.\n- **Wizard UX improvements:** Moved **Already connected** tools to the bottom of the connect picker in green text so actionable tools and **Manual setup** appear first.\n- **README demos:** Added the Comic Overviews video as the first entry in the demo section.\n\n### Removed\n\n- **Gemini CLI support:** Removed Gemini CLI from `nlm setup`, `nlm skill`, `nlm doctor`, and documentation to avoid confusion with the Gemini desktop app and drop maintenance for the retired CLI.\n\n### Fixed\n\n- **CDP login streamed metadata extraction (#456, #457):** `extract_cookies_from_page()` now waits briefly (up to a 10-second grace period or `document.readyState == \"complete\"`) for streamed account email (`oPEP7c`) and build label (`cfb2h`) chunks to arrive after the CSRF token and valid cookies, re-validates on page completion, bounds the CDP readiness check timeout, and preserves the valid authenticated snapshot on timeout or disconnect.\n\n### Credits\n\nThanks to [@Nihiliaan](https://github.com/Nihiliaan) for reporting, implementing, and live-verifying the CDP login metadata fix (#456, #457).\n"}
+{"id":496909043,"author":{"login":"jacob-bd","id":47641890,"node_id":"MDQ6VXNlcjQ3NjQxODkw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQtfMFM4dnjrz","tag_name":"v0.21.3","target_commitish":"main","name":"v0.21.3 — Gemini desktop app setup, CDP login metadata fix & wizard UX","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-25T03:58:35Z","updated_at":"2026-12-25T04:00:49Z","published_at":"2026-12-25T03:58:38Z","assets":[{"id":938408273,"node_id":"RA_kwDOQtfMFM437vlR","name":"notebooklm-mcp-0.21.3.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2616,"digest":"sha256:3a0a1e558d50ec1f856d30a95174b7f3d47c06f43c6a2f57940bdac81153f8ac","download_count":11,"created_at":"2026-12-25T04:00:48Z","updated_at":"2026-12-25T04:00:49Z"}],"body":"# v0.21.3 • Gemini desktop app setup, CDP login metadata fix & wizard UX\n\nUpgrade to **0.21.3** and restart any running MCP servers. For a uv tool installation, run `uv tool upgrade notebooklm-mcp-cli`.\n\n### Added\n\n- **Gemini desktop app guided Local MCP setup:** Added **Gemini desktop app** under **Manual setup** in `nlm setup` → **Add the MCP** (and directly via `nlm setup add gemini-app`, `gemini-desktop`, or `gemini`). Prints step-by-step instructions (`Customize > Connectors > click \"+ Custom\"` → `Local MCP`), lets you choose any connector name (`GeminiNotebookMCP` suggested), resolves and copies your full Mac or Windows `notebooklm-mcp` path to the clipboard, reminds you to check **Allow full file access**, and offers one-click generation of the universal Gemini skill zip (`Customize > Skills > Add`) without extra prompts.\n- **Wizard UX improvements:** Moved **Already connected** tools to the bottom of the connect picker in green text so actionable tools and **Manual setup** appear first.\n- **README demos:** Added the Comic Overviews video as the first entry in the demo section.\n\n### Removed\n\n- **Gemini CLI support:** Removed Gemini CLI from `nlm setup`, `nlm skill`, `nlm doctor`, and documentation to avoid confusion with the Gemini desktop app and drop maintenance for the retired CLI.\n\n### Fixed\n\n- **CDP login streamed metadata extraction (#456, #457):** `extract_cookies_from_page()` now waits briefly (up to a 10-second grace period or `document.readyState == \"complete\"`) for streamed account email (`oPEP7c`) and build label (`cfb2h`) chunks to arrive after the CSRF token and valid cookies, re-validates on page completion, bounds the CDP readiness check timeout, and preserves the valid authenticated snapshot on timeout or disconnect.\n\n### Credits\n\nThanks to [@Nihiliaan](https://github.com/Nihiliaan) for reporting, implementing, and live-verifying the CDP login metadata fix (#456, #457).\n"}
