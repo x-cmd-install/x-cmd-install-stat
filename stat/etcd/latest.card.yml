@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.7.5"
   latestRelease: "v3.7.5"
   latestPrerelease: "v3.7.0-rc.0"
-  collectedAt: 2026-12-26T05:47:18Z
+  collectedAt: 2026-12-27T05:34:22Z
 timeline:
   created: 2013-07-06
   lastCommit: 2026-12-22
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 2026-06-01
 popularity:
-  star: 52860
-  watcher: 1306
+  star: 52878
+  watcher: 1314
   fork: 10710
   release: 304
   contributor: 1020
-  pullRequest: 15138
-  issue: 7449
+  pullRequest: 15144
+  issue: 7454
 language:
   Go: 5913290
   Shell: 160302
@@ -32,63 +32,63 @@ language:
 totalBytes: 6173277
 recent:
   last30d:
-    since: 2026-11-26
+    since: 2026-11-27
     release: 3
     mergedPR: 71
-    openPR: 82
+    openPR: 86
     closedIssue: 6
-    openIssue: 39
-    commit: 87
+    openIssue: 44
+    commit: 71
   last60d:
-    since: 2026-10-27
+    since: 2026-10-28
     release: 6
-    mergedPR: 153
-    openPR: 192
+    mergedPR: 148
+    openPR: 198
     closedIssue: 39
-    openIssue: 95
-    commit: 211
+    openIssue: 100
+    commit: 201
   last90d:
-    since: 2026-09-27
+    since: 2026-09-28
     release: 9
-    mergedPR: 216
-    openPR: 234
-    closedIssue: 58
-    openIssue: 113
-    commit: 305
+    mergedPR: 214
+    openPR: 236
+    closedIssue: 56
+    openIssue: 117
+    commit: 292
   last180d:
-    since: 2026-06-29
+    since: 2026-06-30
     release: 18
-    mergedPR: 400
-    openPR: 316
-    closedIssue: 87
-    openIssue: 158
-    commit: 577
+    mergedPR: 399
+    openPR: 322
+    closedIssue: 84
+    openIssue: 162
+    commit: 561
   last360d:
-    since: 2025-12-31
+    since: 2026-01-01
     release: 35
     mergedPR: 838
-    openPR: 392
+    openPR: 398
     closedIssue: 188
-    openIssue: 174
-    commit: 1383
+    openIssue: 179
+    commit: 1357
   last720d:
-    since: 2025-01-05
+    since: 2025-01-06
     release: 63
-    mergedPR: 1878
-    openPR: 413
+    mergedPR: 1877
+    openPR: 419
     closedIssue: 507
-    openIssue: 200
+    openIssue: 205
     commit: 3285
 total:
   release: 304
   mergedPR: 10903
-  openPR: 424
+  openPR: 430
   closedIssue: 7224
-  openIssue: 225
+  openIssue: 230
   commit: 25558
 ---
 path: /home/runner/.x-repo/github.com/etcd-io/etcd
-collectedAt: 2026-12-26T05:47:32Z
+collectedAt: 2026-12-27T05:34:32Z
 loc:
   Go:
     code: 169615
@@ -161,7 +161,7 @@ total:
   blanks: 31501
   files: 1305
 ---
-date: "2026-12-22T17:13:08Z"
+date: "2026-12-27T01:47:25Z"
 repo:
   name: github.com/etcd-io/etcd
   commit: f85a0b355cd1fc7a80dd6bc58e0ecde7e41262c1
@@ -177,12 +177,13 @@ checks:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
   - name: Maintained
     score: 10
-    reason: 30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10
+    reason: 30 commit(s) and 6 issue activity found in the last 90 days -- score normalized to 10
     details: null
-  - name: Code-Review
-    score: 10
-    reason: all changesets reviewed
-    details: null
+  - name: Dangerous-Workflow
+    score: 0
+    reason: dangerous workflow patterns detected
+    details:
+      - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
   - name: Security-Policy
     score: 9
     reason: security policy file detected
@@ -191,11 +192,10 @@ checks:
       - 'Info: Found linked content: .github/SECURITY.md:1'
       - 'Warn: One or no descriptive hints of disclosure, vulnerability, and/or timelines in security policy'
       - 'Info: Found text in security policy: .github/SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 0
-    reason: dangerous workflow patterns detected
-    details:
-      - 'Warn: script injection with untrusted input ''github.event.pull_request.head.ref'': .github/workflows/bump-devcontainer-version.yml:32'
+  - name: Code-Review
+    score: 10
+    reason: all changesets reviewed
+    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -238,6 +238,36 @@ checks:
       - 'Info:   5 out of   5 third-party GitHubAction dependencies pinned'
       - 'Info:   2 out of   7 containerImage dependencies pinned'
       - 'Info:   5 out of   8 goCommand dependencies pinned'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
+      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:30'
+      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:76'
+      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:121'
+  - name: Vulnerabilities
+    score: 9
+    reason: 1 existing vulnerabilities detected
+    details:
+      - 'Warn: Project is vulnerable to: https://osv.dev/GO-2026-6222'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/antithesis-test.yml:40'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -257,40 +287,10 @@ checks:
       - 'Warn: release artifact v3.5.37 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/484060136'
       - 'Warn: release artifact v3.7.4 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450707348'
       - 'Warn: release artifact v3.6.17 does not have provenance: https://api.github.com/repos/etcd-io/etcd/releases/450655032'
-  - name: Vulnerabilities
-    score: 9
-    reason: 1 existing vulnerabilities detected
-    details:
-      - 'Warn: Project is vulnerable to: https://osv.dev/GO-2026-6222'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/antithesis-test.yml:40'
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: all commits (30) are checked with a SAST tool'
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: OSSFuzz integration found'
-      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:30'
-      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:76'
-      - 'Info: GoBuiltInFuzzer integration found: server/etcdserver/api/v3rpc/validationfuzz_test.go:121'
   - name: Branch-Protection
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: CI-Tests
     score: 10
     reason: 14 out of 14 merged PRs checked by a CI test -- score normalized to 10

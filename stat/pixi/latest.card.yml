@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.87.0"
   latestRelease: "v0.87.0"
   latestPrerelease: "v0.39.2-prerelease.2"
-  collectedAt: 2026-12-26T06:22:59Z
+  collectedAt: 2026-12-27T06:13:40Z
 timeline:
   created: 2023-04-28
   lastCommit: 2026-12-25
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-14
   lastPrerelease: 2024-12-11
 popularity:
-  star: 8091
+  star: 8094
   watcher: 29
   fork: 617
   release: 157
@@ -38,39 +38,39 @@ language:
 totalBytes: 12027094
 recent:
   last30d:
-    since: 2026-11-26
+    since: 2026-11-27
     release: 2
-    mergedPR: 99
+    mergedPR: 97
     openPR: 21
     closedIssue: 9
     openIssue: 17
     commit: 111
   last60d:
-    since: 2026-10-27
+    since: 2026-10-28
     release: 6
-    mergedPR: 226
+    mergedPR: 220
     openPR: 27
-    closedIssue: 34
+    closedIssue: 33
     openIssue: 45
     commit: 248
   last90d:
-    since: 2026-09-27
+    since: 2026-09-28
     release: 9
-    mergedPR: 385
+    mergedPR: 384
     openPR: 29
-    closedIssue: 68
+    closedIssue: 67
     openIssue: 74
     commit: 397
   last180d:
-    since: 2026-06-29
-    release: 26
-    mergedPR: 678
+    since: 2026-06-30
+    release: 25
+    mergedPR: 667
     openPR: 33
-    closedIssue: 170
+    closedIssue: 168
     openIssue: 155
     commit: 702
   last360d:
-    since: 2025-12-31
+    since: 2026-01-01
     release: 43
     mergedPR: 1291
     openPR: 36
@@ -78,12 +78,12 @@ recent:
     openIssue: 246
     commit: 1292
   last720d:
-    since: 2025-01-05
+    since: 2025-01-06
     release: 86
-    mergedPR: 2374
+    mergedPR: 2369
     openPR: 36
-    closedIssue: 1221
-    openIssue: 448
+    closedIssue: 1218
+    openIssue: 447
     commit: 2371
 total:
   release: 157
@@ -94,7 +94,7 @@ total:
   commit: 4042
 ---
 path: /home/runner/.x-repo/github.com/prefix-dev/pixi
-collectedAt: 2026-12-26T06:23:32Z
+collectedAt: 2026-12-27T06:14:32Z
 loc:
   Rust:
     code: 239040
@@ -262,7 +262,7 @@ total:
   blanks: 47576
   files: 2018
 ---
-date: "2026-12-25T20:00:17Z"
+date: "2026-12-27T05:36:01Z"
 repo:
   name: github.com/prefix-dev/pixi
   commit: 369d88956fac25582b62d0e9d69c62b03e726bfc
@@ -271,14 +271,29 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 6
 checks:
+  - name: Code-Review
+    score: 9
+    reason: Found 26/27 approved changesets -- score normalized to 9
+    details: null
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: RenovateBot: .github/renovate.json5:1'
-  - name: Code-Review
-    score: 9
-    reason: Found 26/27 approved changesets -- score normalized to 9
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: Dangerous-Workflow
+    score: 0
+    reason: dangerous workflow patterns detected
+    details:
+      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:68'
+      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:144'
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 24 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Security-Policy
     score: 10
@@ -288,21 +303,6 @@ checks:
       - 'Info: Found linked content: .github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1'
       - 'Info: Found text in security policy: .github/SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 0
-    reason: dangerous workflow patterns detected
-    details:
-      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:144'
-      - 'Warn: untrusted code checkout ''${{ github.event.workflow_run.head_sha }}'': .github/workflows/dev-release.yml:68'
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 24 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Token-Permissions
     score: 9
     reason: detected GitHub workflow tokens with excessive permissions
@@ -314,12 +314,12 @@ checks:
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/dev-release.yml:40'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/dev-release.yml:138'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/dev-release.yml:140'
-      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/docs.yml:115'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/docs.yml:67'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/docs.yml:115'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:58'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:215'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:231'
       - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/release.yml:233'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:58'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/trampoline.yaml:113'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/trampoline.yaml:15'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/upgrade-pixi.yml:19'
@@ -357,24 +357,20 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Signed-Releases
-    score: 10
-    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
-    details:
-      - 'Info: immutable release: v0.87.0: https://api.github.com/repos/prefix-dev/pixi/releases/481948534'
-      - 'Info: immutable release: v0.86.0: https://api.github.com/repos/prefix-dev/pixi/releases/468345412'
-      - 'Info: immutable release: v0.85.0: https://api.github.com/repos/prefix-dev/pixi/releases/458008140'
-      - 'Info: immutable release: v0.84.2: https://api.github.com/repos/prefix-dev/pixi/releases/440432069'
-      - 'Info: immutable release: v0.84.1: https://api.github.com/repos/prefix-dev/pixi/releases/434205326'
-  - name: Branch-Protection
+  - name: SAST
     score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
+  - name: CI-Tests
+    score: -1
+    reason: 'internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
+    details: null
+  - name: License
+    score: 10
+    reason: license file detected
     details:
-      - 'Warn: no fuzzer integrations found'
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
   - name: Pinned-Dependencies
     score: 9
     reason: dependency not pinned by hash detected -- score normalized to 9
@@ -439,23 +435,27 @@ checks:
       - 'Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0649'
       - 'Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0650'
       - 'Warn: Project is vulnerable to: https://osv.dev/RUSTSEC-2026-0659'
-  - name: SAST
-    score: -1
-    reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
-    details: null
-  - name: CI-Tests
-    score: -1
-    reason: 'internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
-    details: null
-  - name: License
-    score: 10
-    reason: license file detected
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
     details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
+      - 'Warn: no fuzzer integrations found'
+  - name: Signed-Releases
+    score: 10
+    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+    details:
+      - 'Info: immutable release: v0.87.0: https://api.github.com/repos/prefix-dev/pixi/releases/481948534'
+      - 'Info: immutable release: v0.86.0: https://api.github.com/repos/prefix-dev/pixi/releases/468345412'
+      - 'Info: immutable release: v0.85.0: https://api.github.com/repos/prefix-dev/pixi/releases/458008140'
+      - 'Info: immutable release: v0.84.2: https://api.github.com/repos/prefix-dev/pixi/releases/440432069'
+      - 'Info: immutable release: v0.84.1: https://api.github.com/repos/prefix-dev/pixi/releases/434205326'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Contributors
     score: 10
-    reason: project has 71 contributing companies or organizations
+    reason: project has 72 contributing companies or organizations
     details:
-      - 'Info: found contributions from: #opentowork, AbbeyGames, AlgoManiacZ, ApostropheEditor, EpicGames, JetBrains, NixOS, OpenBrainInitiative, PyObfx, QuantStack, Quantco, RTLion-Framework, RoboStack, ScoopInstaller, aovim, archlinux, asl-beachbot, awesome-rust-cloud-native, ccsapp, cleanroom-team, conda, conda-forge, conda-incubator, dangit-rs, data-apis, encodable, fishfolk, generative bionics @gbionics, git-cliff, glattziehen, grapheneX, grindhousedev, jj-vcs, jupyter-xeus, jupyterday-atlanta-2016, jupyterlab, kubernetes, mamba-org, mastodon-twitter-sync, mathics, mediav, mercimekspace, muni-town, nobleo, numix gmbh, pico-8, prefix-dev, prefix.dev, prefix.dev gmbh, qtproject, quantco, quantity-dev, queensland university of technology, ratatui, ratatui | @jetbrains | @archlinux, ratatui-org, ratatui-rs, robotology, robotology-playground, rust-lang, scikit-geometry, scipy, spicylobstergames, swe @quantco, terminalcollective, tinted-theming, tue-robotics, turkiye-rust-community, virdx, voila-dashboards, xtensor-stack'
+      - 'Info: found contributions from: #opentowork, AbbeyGames, AlgoManiacZ, ApostropheEditor, EpicGames, JetBrains, NixOS, OpenBrainInitiative, PyObfx, QuantStack, Quantco, RTLion-Framework, RoboStack, ScoopInstaller, aovim, archlinux, asl-beachbot, awesome-rust-cloud-native, build-on-blood, ccsapp, cleanroom-team, conda, conda-forge, conda-incubator, dangit-rs, data-apis, encodable, fishfolk, generative bionics @gbionics, git-cliff, glattziehen, grapheneX, grindhousedev, jj-vcs, jupyter-xeus, jupyterday-atlanta-2016, jupyterlab, kubernetes, mamba-org, mastodon-twitter-sync, mathics, mediav, mercimekspace, muni-town, nobleo, numix gmbh, pico-8, prefix-dev, prefix.dev, prefix.dev gmbh, qtproject, quantco, quantity-dev, queensland university of technology, ratatui, ratatui | @jetbrains | @archlinux, ratatui-org, ratatui-rs, robotology, robotology-playground, rust-lang, scikit-geometry, scipy, spicylobstergames, swe @quantco, terminalcollective, tinted-theming, tue-robotics, turkiye-rust-community, virdx, voila-dashboards, xtensor-stack'
 ---

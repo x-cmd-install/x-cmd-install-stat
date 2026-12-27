@@ -4,10 +4,10 @@ about:
   homepage: https://jreleaser.org
   head: 19d1dcb
   archived: false
-  latestVersion: "early-access"
+  latestVersion: "2.0.0-SNAPSHOT"
   latestRelease: "v1.27.0"
-  latestPrerelease: "early-access"
-  collectedAt: 2026-12-26T05:36:45Z
+  latestPrerelease: "2.0.0-SNAPSHOT"
+  collectedAt: 2026-12-27T05:27:40Z
 timeline:
   created: 2020-11-28
   lastCommit: 2026-12-26
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 1251
   watcher: 12
-  fork: 163
+  fork: 164
   release: 49
   contributor: 116
-  pullRequest: 421
+  pullRequest: 422
   issue: 1345
 language:
   Java: 5542515
@@ -32,63 +32,63 @@ language:
 totalBytes: 6839070
 recent:
   last30d:
-    since: 2026-11-26
-    release: 1
+    since: 2026-11-27
+    release: 2
     mergedPR: 0
-    openPR: 2
+    openPR: 3
     closedIssue: 0
     openIssue: 3
     commit: 2
   last60d:
-    since: 2026-10-27
+    since: 2026-10-28
     release: 3
     mergedPR: 1
-    openPR: 3
+    openPR: 4
     closedIssue: 2
     openIssue: 6
     commit: 36
   last90d:
-    since: 2026-09-27
+    since: 2026-09-28
     release: 3
     mergedPR: 5
-    openPR: 3
+    openPR: 4
     closedIssue: 6
     openIssue: 7
     commit: 47
   last180d:
-    since: 2026-06-29
-    release: 5
+    since: 2026-06-30
+    release: 4
     mergedPR: 11
-    openPR: 4
+    openPR: 5
     closedIssue: 18
     openIssue: 9
     commit: 80
   last360d:
-    since: 2025-12-31
-    release: 8
+    since: 2026-01-01
+    release: 7
     mergedPR: 39
-    openPR: 4
+    openPR: 5
     closedIssue: 59
     openIssue: 22
     commit: 216
   last720d:
-    since: 2025-01-05
+    since: 2025-01-06
     release: 13
     mergedPR: 84
-    openPR: 5
+    openPR: 6
     closedIssue: 171
     openIssue: 49
     commit: 515
 total:
   release: 49
   mergedPR: 286
-  openPR: 6
+  openPR: 7
   closedIssue: 1218
   openIssue: 127
   commit: 3068
 ---
 path: /home/runner/.x-repo/github.com/jreleaser/jreleaser
-collectedAt: 2026-12-26T05:36:48Z
+collectedAt: 2026-12-27T05:27:43Z
 loc:
   Java:
     code: 107416
@@ -156,7 +156,7 @@ total:
   blanks: 29218
   files: 1880
 ---
-date: "2026-12-26T02:09:50Z"
+date: "2026-12-26T07:37:33Z"
 repo:
   name: github.com/jreleaser/jreleaser
   commit: 19d1dcbaaf05b97aa5ec76f06a30c1efc933c237
@@ -165,6 +165,15 @@ scorecard:
   commit: 61e84743356275f6ffca23b1b2f2cb945e19eb96
 score: 7.1
 checks:
+  - name: Dependency-Update-Tool
+    score: 10
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+  - name: CI-Tests
+    score: -1
+    reason: no pull request found
+    details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 17 issue activity found in the last 90 days -- score normalized to 10
@@ -173,15 +182,14 @@ checks:
     score: 0
     reason: Found 0/30 approved changesets -- score normalized to 0
     details: null
-  - name: CI-Tests
-    score: -1
-    reason: no pull request found
-    details: null
-  - name: Dependency-Update-Tool
+  - name: Dangerous-Workflow
     score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Pinned-Dependencies
+    score: -1
+    reason: 'internal error: internal error: invalid Dockerfile: LABEL must have two arguments'
+    details: null
   - name: Token-Permissions
     score: 0
     reason: detected GitHub workflow tokens with excessive permissions
@@ -191,15 +199,15 @@ checks:
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/openssf-scorecard.yml:33'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/build.yml:7'
       - 'Warn: no topLevel permission defined: .github/workflows/cache.yml:1'
+      - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yml:12'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/codeql.yml:13'
       - 'Warn: topLevel ''security-events'' permission set to ''write'': .github/workflows/codeql.yml:11'
-      - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yml:12'
-      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/early-access.yml:10'
       - 'Warn: topLevel ''actions'' permission set to ''write'': .github/workflows/early-access.yml:8'
+      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/early-access.yml:10'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/lint.yml:9'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/openssf-scorecard.yml:13'
-      - 'Warn: topLevel ''actions'' permission set to ''write'': .github/workflows/release.yml:7'
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:9'
+      - 'Warn: topLevel ''actions'' permission set to ''write'': .github/workflows/release.yml:7'
       - 'Warn: no topLevel permission defined: .github/workflows/smoke-tests.yml:1'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/step-jlink.yml:16'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/step-jpackage.yml:14'
@@ -207,18 +215,10 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/step-precheck.yml:14'
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/step-update-bach-info.yml:19'
       - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/step-update-bach-info.yml:17'
-      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/step-update-wiki.yml:26'
       - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/step-update-wiki.yml:24'
+      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/step-update-wiki.yml:26'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/trigger-early-access.yml:7'
       - 'Info: no jobLevel write permissions found'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
-  - name: Pinned-Dependencies
-    score: -1
-    reason: 'internal error: internal error: invalid Dockerfile: LABEL must have two arguments'
-    details: null
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -237,31 +237,30 @@ checks:
     score: 10
     reason: 0 existing vulnerabilities detected
     details: null
-  - name: Signed-Releases
-    score: 10
-    reason: 5 out of the last 5 releases have a total of 10 signed artifacts.
-    details:
-      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/2.0.0-SNAPSHOT'
-      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/v1.27.0'
-      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/early-access'
-      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/v1.26.0'
-      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/v1.25.0'
-      - 'Info: provenance for release artifact: jreleaser-all-2.0.0-SNAPSHOT.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/2.0.0-SNAPSHOT'
-      - 'Info: provenance for release artifact: jreleaser-all-1.27.0.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/v1.27.0'
-      - 'Info: provenance for release artifact: jreleaser-all-early-access.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/early-access'
-      - 'Info: provenance for release artifact: jreleaser-all-1.26.0.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/v1.26.0'
-      - 'Info: provenance for release artifact: jreleaser-all-1.25.0.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/v1.25.0'
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:81'
-  - name: License
+  - name: Signed-Releases
     score: 10
-    reason: license file detected
+    reason: 5 out of the last 5 releases have a total of 10 signed artifacts.
     details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/early-access'
+      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/2.0.0-SNAPSHOT'
+      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/v1.27.0'
+      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/v1.26.0'
+      - 'Info: signed release artifact: checksums_rmd160.txt.asc: https://github.com/jreleaser/jreleaser/releases/tag/v1.25.0'
+      - 'Info: provenance for release artifact: jreleaser-all-early-access.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/early-access'
+      - 'Info: provenance for release artifact: jreleaser-all-2.0.0-SNAPSHOT.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/2.0.0-SNAPSHOT'
+      - 'Info: provenance for release artifact: jreleaser-all-1.27.0.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/v1.27.0'
+      - 'Info: provenance for release artifact: jreleaser-all-1.26.0.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/v1.26.0'
+      - 'Info: provenance for release artifact: jreleaser-all-1.25.0.intoto.jsonl: https://github.com/jreleaser/jreleaser/releases/tag/v1.25.0'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -270,17 +269,18 @@ checks:
       - 'Info: Found linked content: github.com/jreleaser/.github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/jreleaser/.github/SECURITY.md:1'
       - 'Info: Found text in security policy: github.com/jreleaser/.github/SECURITY.md:1'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''main'''
       - 'Warn: branch protection not enabled for branch ''development-2.x'''
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Contributors
     score: 10
     reason: project has 27 contributing companies or organizations

@@ -7,7 +7,7 @@ about:
   latestVersion: "26.11.1"
   latestRelease: "26.11.1"
   latestPrerelease: "4.8.0rc0"
-  collectedAt: 2026-12-25T06:53:03Z
+  collectedAt: 2026-12-27T06:25:13Z
 timeline:
   created: 2012-10-15
   lastCommit: 2026-12-24
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 7567
   watcher: 179
-  fork: 2277
+  fork: 2278
   release: 206
   contributor: 486
-  pullRequest: 6087
-  issue: 10929
+  pullRequest: 6090
+  issue: 10930
 language:
   Python: 4866780
   Shell: 25689
@@ -33,63 +33,63 @@ language:
 totalBytes: 4937837
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-27
     release: 2
     mergedPR: 60
-    openPR: 17
-    closedIssue: 15
-    openIssue: 14
-    commit: 103
+    openPR: 20
+    closedIssue: 14
+    openIssue: 15
+    commit: 82
   last60d:
-    since: 2026-10-26
+    since: 2026-10-28
     release: 3
-    mergedPR: 116
-    openPR: 29
-    closedIssue: 54
-    openIssue: 27
-    commit: 183
+    mergedPR: 106
+    openPR: 32
+    closedIssue: 52
+    openIssue: 26
+    commit: 163
   last90d:
-    since: 2026-09-26
+    since: 2026-09-28
     release: 9
-    mergedPR: 190
-    openPR: 34
-    closedIssue: 108
+    mergedPR: 183
+    openPR: 37
+    closedIssue: 103
     openIssue: 36
-    commit: 285
+    commit: 253
   last180d:
-    since: 2026-06-28
+    since: 2026-06-30
     release: 12
-    mergedPR: 411
-    openPR: 58
-    closedIssue: 258
+    mergedPR: 401
+    openPR: 61
+    closedIssue: 252
     openIssue: 78
-    commit: 606
+    commit: 587
   last360d:
-    since: 2025-12-30
+    since: 2026-01-01
     release: 21
-    mergedPR: 737
-    openPR: 86
-    closedIssue: 497
-    openIssue: 150
-    commit: 1109
+    mergedPR: 736
+    openPR: 89
+    closedIssue: 496
+    openIssue: 151
+    commit: 1103
   last720d:
-    since: 2025-01-04
+    since: 2025-01-06
     release: 33
-    mergedPR: 1208
-    openPR: 99
-    closedIssue: 931
-    openIssue: 200
+    mergedPR: 1206
+    openPR: 102
+    closedIssue: 930
+    openIssue: 201
     commit: 1240
 total:
   release: 206
   mergedPR: 4796
-  openPR: 115
+  openPR: 118
   closedIssue: 10424
-  openIssue: 505
+  openIssue: 506
   commit: 18355
 ---
 path: /home/runner/.x-repo/github.com/conda/conda
-collectedAt: 2026-12-25T06:53:16Z
+collectedAt: 2026-12-27T06:25:24Z
 loc:
   Json:
     code: 2552124
@@ -448,4 +448,4 @@ checks:
       - 'Info: PRs are required in order to make changes on branch ''25.3.x'''
       - 'Info: PRs are required in order to make changes on branch ''25.1.x'''
 ---
-{"id":492912146,"author":{"login":"jezdez","id":1610,"node_id":"MDQ6VXNlcjE2MTA=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAF8kJs4dYT4S","tag_name":"26.11.1","target_commitish":"26.11.x","name":"26.11.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-22T13:33:54Z","updated_at":"2026-12-22T16:00:59Z","published_at":"2026-12-22T15:58:16Z","assets":[{"id":922525936,"node_id":"RA_kwDOAF8kJs42_KDw","name":"conda-26.11.1.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":26178879,"digest":"sha256:7ad69691baa10636a96d953b150d3dfff2c62c66448c2760af791164d26a6c59","download_count":172,"created_at":"2026-12-22T16:00:55Z","updated_at":"2026-12-22T16:00:58Z"},{"id":922525943,"node_id":"RA_kwDOAF8kJs42_KD3","name":"conda-26.11.1.tar.gz.sha256sum","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:360bb17af1c3e615104f32f3e9dff7e248eb2f8a0bcc2a7b575dd4e067479396","download_count":15,"created_at":"2026-12-22T16:00:55Z","updated_at":"2026-12-22T16:00:55Z"}],"body":"### Bug fixes\n\n* Treat an empty `md5` or `sha256` in package records as a missing checksum. conda-libmamba-solver 24.11 and later wrote `\"\"` to package caches and `conda-meta` for packages whose repodata has no checksums, and conda-rattler-solver rejected those records as invalid digests. (#17100 via #17131)\n* Show the CEP 22 freeze reason and offer a one-time override when updating plugins in frozen base interactively, as `conda plugins install` already does. Allow dry runs and cache-only downloads without a freeze override. (#17101 via #17102)\n* Fix package cache lookups for `@EXPLICIT` URLs with credentials, which broke offline installs from private channels in 26.11.0. URL matching now ignores credentials. (#17105 via #17109)\n* Read an anaconda.org token in a URL up to the next `/`, `?` or `#`. `@EXPLICIT` lines that carry the `<TOKEN>` placeholder now get the right channel, `conda list --explicit` no longer prints URLs like `https://host<TOKEN>/channel/...`, and a token with characters such as `_` or `.` is masked in full when conda writes the URL to disk. (#17105 via #17109)\n* Make `conda plugins install`, `update` and `remove` manage the `base` environment when neither `--name` nor `--prefix` is given, matching the running conda installation that `conda plugins list` and `info` inspect. Before, they acted on the active environment, so with another environment activated they missed the plugins conda actually loads, and `install` added a second copy of conda to that environment. To manage plugins in another environment, pass `--name` or `--prefix`. (#17127 via #17132)\n* Show the CEP 22 freeze reason and offer a one-time override when removing plugins from frozen base interactively, as `conda plugins install` and `conda plugins update` already do. Allow `conda plugins remove --dry-run` without a freeze override. (#17128 via #17129)\n* Apply the same downgrade protections to `conda upgrade` and `conda update` by passing `update` to the solver for both commands. (conda/conda-rattler-solver#276 via #17097)\n\n### Other\n\n* Make solver tests compatible with py-rattler >= 0.30.0 error messages. (#17106)\n\n### Contributors\n\n* @artemyk made their first contribution in <https://github.com/conda/conda/pull/17097>\n* @danyeaw\n* @jezdez\n* @kenodegard\n\n**Full Changelog**: https://github.com/conda/conda/compare/26.11.0...26.11.1\n","mentions_count":4}
+{"id":492912146,"author":{"login":"jezdez","id":1610,"node_id":"MDQ6VXNlcjE2MTA=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAF8kJs4dYT4S","tag_name":"26.11.1","target_commitish":"26.11.x","name":"26.11.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-22T13:33:54Z","updated_at":"2026-12-22T16:00:59Z","published_at":"2026-12-22T15:58:16Z","assets":[{"id":922525936,"node_id":"RA_kwDOAF8kJs42_KDw","name":"conda-26.11.1.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":26178879,"digest":"sha256:7ad69691baa10636a96d953b150d3dfff2c62c66448c2760af791164d26a6c59","download_count":189,"created_at":"2026-12-22T16:00:55Z","updated_at":"2026-12-22T16:00:58Z"},{"id":922525943,"node_id":"RA_kwDOAF8kJs42_KD3","name":"conda-26.11.1.tar.gz.sha256sum","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":65,"digest":"sha256:360bb17af1c3e615104f32f3e9dff7e248eb2f8a0bcc2a7b575dd4e067479396","download_count":27,"created_at":"2026-12-22T16:00:55Z","updated_at":"2026-12-22T16:00:55Z"}],"body":"### Bug fixes\n\n* Treat an empty `md5` or `sha256` in package records as a missing checksum. conda-libmamba-solver 24.11 and later wrote `\"\"` to package caches and `conda-meta` for packages whose repodata has no checksums, and conda-rattler-solver rejected those records as invalid digests. (#17100 via #17131)\n* Show the CEP 22 freeze reason and offer a one-time override when updating plugins in frozen base interactively, as `conda plugins install` already does. Allow dry runs and cache-only downloads without a freeze override. (#17101 via #17102)\n* Fix package cache lookups for `@EXPLICIT` URLs with credentials, which broke offline installs from private channels in 26.11.0. URL matching now ignores credentials. (#17105 via #17109)\n* Read an anaconda.org token in a URL up to the next `/`, `?` or `#`. `@EXPLICIT` lines that carry the `<TOKEN>` placeholder now get the right channel, `conda list --explicit` no longer prints URLs like `https://host<TOKEN>/channel/...`, and a token with characters such as `_` or `.` is masked in full when conda writes the URL to disk. (#17105 via #17109)\n* Make `conda plugins install`, `update` and `remove` manage the `base` environment when neither `--name` nor `--prefix` is given, matching the running conda installation that `conda plugins list` and `info` inspect. Before, they acted on the active environment, so with another environment activated they missed the plugins conda actually loads, and `install` added a second copy of conda to that environment. To manage plugins in another environment, pass `--name` or `--prefix`. (#17127 via #17132)\n* Show the CEP 22 freeze reason and offer a one-time override when removing plugins from frozen base interactively, as `conda plugins install` and `conda plugins update` already do. Allow `conda plugins remove --dry-run` without a freeze override. (#17128 via #17129)\n* Apply the same downgrade protections to `conda upgrade` and `conda update` by passing `update` to the solver for both commands. (conda/conda-rattler-solver#276 via #17097)\n\n### Other\n\n* Make solver tests compatible with py-rattler >= 0.30.0 error messages. (#17106)\n\n### Contributors\n\n* @artemyk made their first contribution in <https://github.com/conda/conda/pull/17097>\n* @danyeaw\n* @jezdez\n* @kenodegard\n\n**Full Changelog**: https://github.com/conda/conda/compare/26.11.0...26.11.1\n","mentions_count":4}
