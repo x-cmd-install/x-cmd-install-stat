@@ -7,7 +7,7 @@ about:
   latestVersion: "3.1.7"
   latestRelease: "3.1.7"
   latestPrerelease: ""
-  collectedAt: 2026-12-27T06:03:08Z
+  collectedAt: 2026-12-29T07:26:30Z
 timeline:
   created: 2013-12-10
   lastCommit: 2026-11-20
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-06-25
   lastPrerelease: 
 popularity:
-  star: 17045
-  watcher: 337
+  star: 17064
+  watcher: 336
   fork: 1674
   release: 66
   contributor: 257
   pullRequest: 824
-  issue: 990
+  issue: 992
 language:
   Shell: 1490143
   Roff: 5746
@@ -29,63 +29,63 @@ language:
 totalBytes: 1496561
 recent:
   last30d:
-    since: 2026-11-27
+    since: 2026-11-29
     release: 0
     mergedPR: 0
     openPR: 17
     closedIssue: 1
-    openIssue: 7
+    openIssue: 9
     commit: 0
   last60d:
-    since: 2026-10-28
+    since: 2026-10-30
     release: 0
     mergedPR: 1
-    openPR: 25
-    closedIssue: 3
-    openIssue: 12
-    commit: 4
+    openPR: 24
+    closedIssue: 2
+    openIssue: 14
+    commit: 3
   last90d:
-    since: 2026-09-28
+    since: 2026-09-30
     release: 0
     mergedPR: 1
     openPR: 27
     closedIssue: 5
-    openIssue: 26
+    openIssue: 28
     commit: 4
   last180d:
-    since: 2026-06-30
+    since: 2026-07-02
     release: 0
     mergedPR: 8
     openPR: 33
     closedIssue: 8
-    openIssue: 31
+    openIssue: 32
     commit: 19
   last360d:
-    since: 2026-01-01
+    since: 2026-01-03
     release: 1
     mergedPR: 17
     openPR: 50
-    closedIssue: 21
-    openIssue: 46
+    closedIssue: 20
+    openIssue: 47
     commit: 30
   last720d:
-    since: 2025-01-06
+    since: 2025-01-08
     release: 4
     mergedPR: 48
     openPR: 69
     closedIssue: 39
-    openIssue: 83
+    openIssue: 85
     commit: 153
 total:
   release: 66
   mergedPR: 623
   openPR: 74
   closedIssue: 793
-  openIssue: 197
+  openIssue: 199
   commit: 3951
 ---
 path: /home/runner/.x-repo/github.com/CISOfy/lynis
-collectedAt: 2026-12-27T06:03:12Z
+collectedAt: 2026-12-29T07:26:32Z
 loc:
   Sh:
     code: 20908
@@ -113,7 +113,7 @@ total:
   blanks: 2417
   files: 73
 ---
-date: "2026-12-21"
+date: "2026-12-28"
 repo:
   name: github.com/CISOfy/lynis
   commit: a9527dc768f447bce71205fa3f2b0f78492844c0
@@ -122,17 +122,22 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 5
 checks:
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Code-Review
     score: 5
     reason: Found 12/23 approved changesets -- score normalized to 5
     details: null
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Maintained
     score: 8
     reason: 8 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 8
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Token-Permissions
     score: 0
@@ -140,11 +145,6 @@ checks:
     details:
       - 'Warn: no topLevel permission defined: .github/workflows/publiccode-yml-validation.yml:1'
       - 'Info: no jobLevel write permissions found'
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -161,17 +161,17 @@ checks:
     score: 5
     reason: 'badge detected: Passing'
     details: null
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: GNU General Public License v3.0: LICENSE:0'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
   - name: Signed-Releases
     score: -1
     reason: no releases found
