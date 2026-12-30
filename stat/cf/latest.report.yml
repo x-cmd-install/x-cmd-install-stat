@@ -1,0 +1,145 @@
+about:
+  description: "The agentic CLI for the entire Cloudflare API"
+  license: Apache-2.0
+  homepage: https://developers.cloudflare.com/cf/
+  head: e4e6acb
+  archived: false
+  latestVersion: "cf@1.4.0"
+  latestRelease: "cf@1.4.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-30T07:11:48Z
+timeline:
+  created: 2026-09-21
+  lastCommit: 2026-12-29
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
+  lastPrerelease: 
+popularity:
+  star: 1327
+  watcher: 6
+  fork: 110
+  release: 44
+  contributor: 100
+  pullRequest: 749
+  issue: 244
+language:
+  TypeScript: 4391672
+  JavaScript: 34716
+  PowerShell: 3320
+  HTML: 490
+  Dockerfile: 115
+totalBytes: 4430313
+recent:
+  last30d:
+    since: 2026-11-30
+    release: 8
+    mergedPR: 152
+    openPR: 23
+    closedIssue: 26
+    openIssue: 37
+    commit: 146
+  last60d:
+    since: 2026-10-31
+    release: 21
+    mergedPR: 383
+    openPR: 27
+    closedIssue: 73
+    openIssue: 47
+    commit: 370
+  last90d:
+    since: 2026-10-01
+    release: 38
+    mergedPR: 577
+    openPR: 27
+    closedIssue: 112
+    openIssue: 51
+    commit: 583
+  last180d:
+    since: 2026-07-03
+    release: 44
+    mergedPR: 640
+    openPR: 27
+    closedIssue: 189
+    openIssue: 55
+    commit: 641
+  last360d:
+    since: 2026-01-04
+    release: 44
+    mergedPR: 640
+    openPR: 27
+    closedIssue: 189
+    openIssue: 55
+    commit: 641
+  last720d:
+    since: 2025-01-09
+    release: 44
+    mergedPR: 640
+    openPR: 27
+    closedIssue: 189
+    openIssue: 55
+    commit: 642
+total:
+  release: 44
+  mergedPR: 640
+  openPR: 27
+  closedIssue: 189
+  openIssue: 55
+  commit: 642
+---
+path: /home/runner/.x-repo/github.com/cloudflare/cf
+collectedAt: 2026-12-30T07:12:05Z
+loc:
+  TypeScript:
+    code: 572290
+    comments: 29240
+    blanks: 35140
+    files: 8222
+  Json:
+    code: 322029
+    comments: 0
+    blanks: 0
+    files: 15
+  Yaml:
+    code: 5884
+    comments: 21
+    blanks: 1453
+    files: 3
+  JavaScript:
+    code: 948
+    comments: 25
+    blanks: 62
+    files: 9
+  PowerShell:
+    code: 77
+    comments: 3
+    blanks: 7
+    files: 1
+  Html:
+    code: 22
+    comments: 0
+    blanks: 0
+    files: 2
+  Dockerfile:
+    code: 5
+    comments: 0
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 11428
+    blanks: 1999
+    files: 18
+  Text:
+    code: 0
+    comments: 2
+    blanks: 0
+    files: 2
+total:
+  code: 901284
+  comments: 40721
+  blanks: 38663
+  files: 8273
+---
+
+---
+{"id":494861486,"author":{"login":"ant-release-bot","id":273110211,"node_id":"U_kgDOEEdUww","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOUkEpZM4dfvyu","tag_name":"cf@1.4.0","target_commitish":"main","name":"cf@1.4.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-23T16:10:53Z","updated_at":"2026-12-23T16:10:56Z","published_at":"2026-12-23T16:10:56Z","assets":[],"body":"### Minor Changes\n\n-   3082341: Skip setup's questions with `cf migrate --force`\n\n    `cf migrate --force` now skips setup's questions and uses the detected settings, as `--force` skips confirmation in other cf commands. Without a terminal, setup already goes ahead without asking.\n\n-   2e56008: Update the generated command surface for Cloudflare API schemas revision\n    `194ec6f335455631b89ae8d33a1ceb991831076b`.\n\n-   98a9ce3: Update the generated command surface for Cloudflare API schemas revision\n    `241f92d3ed9cfab80bed436be22a18e8d86aadec`.\n\n-   ab2e041: Update the generated command surface for Cloudflare API schemas revision\n    `2a4b5bfc26573c7951063cb8da89dc706d8ca395`.\n\n### Patch Changes\n\n-   a221629: Make `--dry-run` show the request a generated command actually sends\n\n    A generated command's `--dry-run` output now matches the request the command sends without it. For example, `cf kv keys put --body hello --dry-run` now shows `hello` in the `value` field the command sends it in, not in a `body` field. Fields the command always adds are included, query values are shown as sent, and `CLOUDFLARE_API_BASE_URL` and `CLOUDFLARE_ZONE_ID` apply as they do for the real command.\n\n    A dry run also fails where the real command would, such as when an upload file can't be read or no zone is given. An uploaded file shows as its path and size, such as `\"<pics/photo.png (48213 bytes)>\"`, so it can't be mistaken for text sent as written.\n\n-   3082341: Migrate a Wrangler config during project setup\n\n    `cf migrate` now migrates a Wrangler config as part of project setup, and no longer stops when the Git worktree has uncommitted changes. A framework's entry point replaces a Wrangler `main` that points at build output cf no longer produces, such as Nitro's `.output/server/index.mjs`.\n\n-   2cb916f: Suggest `cf auth create <profile>` when a named profile's OAuth token can't be refreshed\n\n    The error previously told every user to run `cf auth login`, which only re-authenticates the `default` profile. With a named profile active, it now names the command that re-authenticates that profile.\n\n-   e87903d: Update dependencies published from the Workers SDK repository:\n\n    -   `@cloudflare/autoconfig`: `0.22.0` → `0.23.0`\n    -   `@cloudflare/deploy-helpers`: `0.38.0` → `0.38.1`\n\n-   4a91142: Update dependencies published from the Workers SDK repository:\n\n    -   `@cloudflare/deploy-helpers`: `0.37.1` → `0.38.0`\n"}
