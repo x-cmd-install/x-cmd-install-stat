@@ -7,7 +7,7 @@ about:
   latestVersion: "3.10.1"
   latestRelease: "3.10.1"
   latestPrerelease: "3.8.2.0rc1"
-  collectedAt: 2026-12-29T07:59:30Z
+  collectedAt: 2026-12-30T07:42:31Z
 timeline:
   created: 2012-05-15
   lastCommit: 2026-08-19
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2025-10-20
   lastPrerelease: 2022-01-18
 popularity:
-  star: 4669
+  star: 4668
   watcher: 143
   fork: 617
   release: 66
@@ -29,7 +29,7 @@ language:
 totalBytes: 435054
 recent:
   last30d:
-    since: 2026-11-29
+    since: 2026-11-30
     release: 0
     mergedPR: 0
     openPR: 4
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 0
     mergedPR: 0
     openPR: 9
@@ -45,7 +45,7 @@ recent:
     openIssue: 1
     commit: 0
   last90d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 0
     mergedPR: 0
     openPR: 16
@@ -53,7 +53,7 @@ recent:
     openIssue: 3
     commit: 0
   last180d:
-    since: 2026-07-02
+    since: 2026-07-03
     release: 0
     mergedPR: 5
     openPR: 26
@@ -61,15 +61,15 @@ recent:
     openIssue: 6
     commit: 8
   last360d:
-    since: 2026-01-03
+    since: 2026-01-04
     release: 0
     mergedPR: 9
     openPR: 35
     closedIssue: 2
-    openIssue: 15
+    openIssue: 14
     commit: 13
   last720d:
-    since: 2025-01-08
+    since: 2025-01-09
     release: 1
     mergedPR: 10
     openPR: 37
@@ -85,7 +85,7 @@ total:
   commit: 2510
 ---
 path: /home/runner/.x-repo/github.com/Guake/guake
-collectedAt: 2026-12-29T07:59:37Z
+collectedAt: 2026-12-30T07:42:36Z
 loc:
   Python:
     code: 8770
@@ -158,7 +158,7 @@ total:
   blanks: 2830
   files: 122
 ---
-date: "2026-12-21"
+date: "2026-12-28"
 repo:
   name: github.com/Guake/guake
   commit: 0911ddfe25a0c4019d2516b90982854d192e91cd
@@ -167,10 +167,6 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4.1
 checks:
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Maintained
     score: 0
     reason: 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
@@ -179,9 +175,9 @@ checks:
     score: 5
     reason: Found 12/21 approved changesets -- score normalized to 5
     details: null
-  - name: Binary-Artifacts
+  - name: Dangerous-Workflow
     score: 10
-    reason: no binaries found in the repo
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Token-Permissions
     score: 0
@@ -190,6 +186,10 @@ checks:
       - 'Warn: no topLevel permission defined: .github/workflows/ci.yml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/release.yml:1'
       - 'Info: no jobLevel write permissions found'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
@@ -221,6 +221,11 @@ checks:
     score: -1
     reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
     details: null
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/ci.yml:70'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -240,11 +245,6 @@ checks:
       - 'Info:   0 out of   6 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   3 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   3 pipCommand dependencies pinned'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/ci.yml:70'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0

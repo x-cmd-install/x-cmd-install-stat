@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.4.6"
   latestRelease: "v1.4.6"
   latestPrerelease: ""
-  collectedAt: 2026-12-29T07:15:49Z
+  collectedAt: 2026-12-30T06:30:39Z
 timeline:
   created: 2021-04-27
   lastCommit: 2026-10-22
@@ -29,7 +29,7 @@ language:
 totalBytes: 154136
 recent:
   last30d:
-    since: 2026-11-29
+    since: 2026-11-30
     release: 0
     mergedPR: 0
     openPR: 5
@@ -37,7 +37,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 0
     mergedPR: 1
     openPR: 7
@@ -45,7 +45,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 0
     mergedPR: 1
     openPR: 7
@@ -53,15 +53,15 @@ recent:
     openIssue: 0
     commit: 1
   last180d:
-    since: 2026-07-02
+    since: 2026-07-03
     release: 0
-    mergedPR: 2
+    mergedPR: 1
     openPR: 8
     closedIssue: 0
     openIssue: 0
     commit: 2
   last360d:
-    since: 2026-01-03
+    since: 2026-01-04
     release: 2
     mergedPR: 17
     openPR: 8
@@ -69,7 +69,7 @@ recent:
     openIssue: 0
     commit: 22
   last720d:
-    since: 2025-01-08
+    since: 2025-01-09
     release: 8
     mergedPR: 55
     openPR: 8
@@ -85,7 +85,7 @@ total:
   commit: 755
 ---
 path: /home/runner/.x-repo/github.com/edoardottt/cariddi
-collectedAt: 2026-12-29T07:15:50Z
+collectedAt: 2026-12-30T06:30:40Z
 loc:
   Go:
     code: 3863
@@ -118,30 +118,30 @@ total:
   blanks: 659
   files: 35
 ---
-date: "2026-12-14"
+date: "2026-12-28"
 repo:
   name: github.com/edoardottt/cariddi
   commit: 39aebc1ce7e43a2c59de194d0d1e29a034c8ab3c
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 5.6
+score: 5.5
 checks:
-  - name: Maintained
-    score: 3
-    reason: 2 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 3
-    details: null
   - name: Code-Review
     score: 0
     reason: Found 0/10 approved changesets -- score normalized to 0
     details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
+  - name: Maintained
+    score: 2
+    reason: 1 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 2
     details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
     details: null
   - name: Pinned-Dependencies
     score: 10
@@ -153,8 +153,8 @@ checks:
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
     details:
-      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yml:19'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql.yml:20'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yml:19'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/go.yml:16'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release-test.yml:16'
       - 'Info: found token with ''none'' permissions: .github/workflows/codeql.yml:1'
@@ -186,15 +186,6 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: GNU General Public License v3.0: LICENSE:0'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release-binary.yml:12'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -214,10 +205,19 @@ checks:
       - 'Warn: release artifact v1.4.4 does not have provenance: https://api.github.com/repos/edoardottt/cariddi/releases/262051567'
       - 'Warn: release artifact v1.4.3 does not have provenance: https://api.github.com/repos/edoardottt/cariddi/releases/246742040'
       - 'Warn: release artifact v1.4.2 does not have provenance: https://api.github.com/repos/edoardottt/cariddi/releases/241136516'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: SAST
-    score: 8
+    score: 7
     reason: SAST tool detected but not run on all commits
     details:
       - 'Info: SAST configuration detected: CodeQL'
-      - 'Warn: 16 commits out of 27 are checked with a SAST tool'
+      - 'Warn: 7 commits out of 27 are checked with a SAST tool'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release-test.yml:13'
 ---

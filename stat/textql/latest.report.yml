@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.2.0"
   latestRelease: "v2.2.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-29T08:18:56Z
+  collectedAt: 2026-12-30T07:43:48Z
 timeline:
   created: 2014-02-03
   lastCommit: 2026-12-21
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 9108
   watcher: 153
-  fork: 294
+  fork: 295
   release: 2
   contributor: 25
-  pullRequest: 51
+  pullRequest: 52
   issue: 93
 language:
   Go: 166076
@@ -31,63 +31,63 @@ language:
 totalBytes: 187225
 recent:
   last30d:
-    since: 2026-11-29
+    since: 2026-11-30
     release: 2
     mergedPR: 2
-    openPR: 1
+    openPR: 2
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 17
   last60d:
-    since: 2026-10-30
+    since: 2026-10-31
     release: 2
     mergedPR: 2
-    openPR: 1
+    openPR: 2
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 17
   last90d:
-    since: 2026-09-30
+    since: 2026-10-01
     release: 2
     mergedPR: 2
-    openPR: 1
+    openPR: 2
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 17
   last180d:
-    since: 2026-07-02
+    since: 2026-07-03
     release: 2
     mergedPR: 2
-    openPR: 1
+    openPR: 2
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 17
   last360d:
-    since: 2026-01-03
+    since: 2026-01-04
     release: 2
     mergedPR: 2
-    openPR: 1
+    openPR: 2
     closedIssue: 0
     openIssue: 0
-    commit: 0
+    commit: 17
   last720d:
-    since: 2025-01-08
+    since: 2025-01-09
     release: 2
     mergedPR: 2
-    openPR: 1
+    openPR: 2
     closedIssue: 1
     openIssue: 0
     commit: 18
 total:
   release: 2
   mergedPR: 33
-  openPR: 1
+  openPR: 2
   closedIssue: 87
   openIssue: 6
   commit: 180
 ---
 path: /home/runner/.x-repo/github.com/dinedal/textql
-collectedAt: 2026-12-29T08:18:58Z
+collectedAt: 2026-12-30T07:43:49Z
 loc:
   Go:
     code: 5592
@@ -130,57 +130,62 @@ total:
   blanks: 655
   files: 41
 ---
-date: "2026-12-14"
+date: "2026-12-28"
 repo:
   name: github.com/dinedal/textql
-  commit: e6545d501ca9c523110526e7b842d9301451e159
+  commit: 3ca14803ee6e51fa5e8a9997d92c1747607fb9df
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 3
+score: 5.9
 checks:
-  - name: Dangerous-Workflow
-    score: -1
-    reason: no workflows found
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Code-Review
+    score: 2
+    reason: Found 6/22 approved changesets -- score normalized to 2
     details: null
-  - name: Token-Permissions
-    score: -1
-    reason: No tokens found
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Maintained
-    score: 0
-    reason: 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-    details: null
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Code-Review
-    score: 5
-    reason: Found 10/17 approved changesets -- score normalized to 5
+    score: 10
+    reason: 18 commit(s) and 27 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
     details: null
+  - name: Token-Permissions
+    score: 10
+    reason: GitHub workflow tokens follow principle of least privilege
+    details:
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/ci.yml:147'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:10'
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Security-Policy
-    score: 0
-    reason: security policy file not detected
-    details:
-      - 'Warn: no security policy file detected'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
-      - 'Warn: no security file to analyze'
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
+  - name: Pinned-Dependencies
+    score: 8
+    reason: dependency not pinned by hash detected -- score normalized to 8
+    details:
+      - 'Warn: containerImage not pinned by hash: Dockerfile:1: pin your Docker image by updating golang:1.27-alpine3.24 to golang:1.27-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868'
+      - 'Warn: containerImage not pinned by hash: Dockerfile:9: pin your Docker image by updating alpine:3.25 to alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e'
+      - 'Info:  12 out of  12 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   2 containerImage dependencies pinned'
   - name: License
     score: 10
     reason: license file detected
@@ -188,27 +193,29 @@ checks:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
-  - name: Pinned-Dependencies
-    score: 5
-    reason: dependency not pinned by hash detected -- score normalized to 5
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
     details:
-      - 'Warn: containerImage not pinned by hash: Dockerfile:1: pin your Docker image by updating golang:1.10 to golang:1.10@sha256:6d5e79878a3e4f1b30b7aa4d24fb6ee6184e905a9b172fc72593935633be4c46'
-      - 'Warn: containerImage not pinned by hash: Dockerfile.alpine:1: pin your Docker image by updating golang:1.10-alpine3.7 to golang:1.10-alpine3.7@sha256:157d84f6624060d6af2715b56917b87d72772832e32acd49386cf43895e9f3bf'
-      - 'Warn: containerImage not pinned by hash: Dockerfile.alpine:11: pin your Docker image by updating alpine:3.7 to alpine:3.7@sha256:8421d9a84432575381bfabd248f1eb56f3aa21d9d7cd2511583c68c9b7511d10'
-      - 'Info:   0 out of   3 containerImage dependencies pinned'
-      - 'Info:   4 out of   4 goCommand dependencies pinned'
+      - 'Warn: release artifact v2.2.0 not signed: https://api.github.com/repos/dinedal/textql/releases/490660118'
+      - 'Warn: release artifact v2.1.0 not signed: https://api.github.com/repos/dinedal/textql/releases/489491453'
+      - 'Warn: release artifact v2.2.0 is not immutable: https://api.github.com/repos/dinedal/textql/releases/490660118'
+      - 'Warn: release artifact v2.1.0 is not immutable: https://api.github.com/repos/dinedal/textql/releases/489491453'
+      - 'Warn: release artifact v2.2.0 does not have provenance: https://api.github.com/repos/dinedal/textql/releases/490660118'
+      - 'Warn: release artifact v2.1.0 does not have provenance: https://api.github.com/repos/dinedal/textql/releases/489491453'
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''master'''
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/ci.yml:139'
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
-      - 'Warn: 0 commits out of 23 are checked with a SAST tool'
+      - 'Warn: 0 commits out of 14 are checked with a SAST tool'
 ---
-{"id":490660118,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAPtNLM4dPuEW","tag_name":"v2.2.0","target_commitish":"master","name":null,"draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-21T03:22:53Z","updated_at":"2026-12-21T03:25:48Z","published_at":"2026-12-21T03:25:48Z","assets":[{"id":913791158,"node_id":"RA_kwDOAPtNLM42d1i2","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":491,"digest":"sha256:de2bc89d51dc4ca05d33b73b348d4cbf1a5aaf36165069e59880e0008a7d758c","download_count":11,"created_at":"2026-12-21T03:25:48Z","updated_at":"2026-12-21T03:25:48Z"},{"id":913791078,"node_id":"RA_kwDOAPtNLM42d1hm","name":"textql_2.2.0_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5934454,"digest":"sha256:888fb55c0c80874c551adb452b071dd8ed33cedd13169fd827d4282fec619bc9","download_count":20,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"},{"id":913791077,"node_id":"RA_kwDOAPtNLM42d1hl","name":"textql_2.2.0_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5459772,"digest":"sha256:ba88a59e5d240564aa1bb2110130940d3e3b4cd1b66f971472f9ca35a1d44ddc","download_count":29,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:48Z"},{"id":913791080,"node_id":"RA_kwDOAPtNLM42d1ho","name":"textql_2.2.0_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5756384,"digest":"sha256:9de8af9477328ca612f39d3766be31d240cf49228efd88334e72a305c6de41f6","download_count":48,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"},{"id":913791075,"node_id":"RA_kwDOAPtNLM42d1hj","name":"textql_2.2.0_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5485663,"digest":"sha256:430085dddca14e182afd3357b8a20cf6f6c138109da1d51b6ae9ee915f2eade1","download_count":21,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"},{"id":913791083,"node_id":"RA_kwDOAPtNLM42d1hr","name":"textql_2.2.0_windows_amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6151683,"digest":"sha256:c4f6491005d3057f7582403ded9548033dababc551cb3cc0d2dbb1780573b3d7","download_count":45,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"}],"body":"\n- Read CSV and TSV files with CR-only line endings without splitting quoted fields at embedded carriage returns. LF and CRLF still work. (#74)\n- Use `-H` for `-header`, `-q` for `-quiet` and `-S` for `-save-to`. `-h` still shows help. (#73)\n- Use `-exit-on-empty` to return status `3` when SQL produces result sets but no data rows across all statements. Headers do not count. Without this flag, empty results still return `0`. (#116)\n- Update the Docker runtime to Alpine 3.25. (#148)\n\n"}
+{"id":490660118,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAPtNLM4dPuEW","tag_name":"v2.2.0","target_commitish":"master","name":null,"draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-21T03:22:53Z","updated_at":"2026-12-21T03:25:48Z","published_at":"2026-12-21T03:25:48Z","assets":[{"id":913791158,"node_id":"RA_kwDOAPtNLM42d1i2","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":491,"digest":"sha256:de2bc89d51dc4ca05d33b73b348d4cbf1a5aaf36165069e59880e0008a7d758c","download_count":12,"created_at":"2026-12-21T03:25:48Z","updated_at":"2026-12-21T03:25:48Z"},{"id":913791078,"node_id":"RA_kwDOAPtNLM42d1hm","name":"textql_2.2.0_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5934454,"digest":"sha256:888fb55c0c80874c551adb452b071dd8ed33cedd13169fd827d4282fec619bc9","download_count":22,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"},{"id":913791077,"node_id":"RA_kwDOAPtNLM42d1hl","name":"textql_2.2.0_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5459772,"digest":"sha256:ba88a59e5d240564aa1bb2110130940d3e3b4cd1b66f971472f9ca35a1d44ddc","download_count":32,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:48Z"},{"id":913791080,"node_id":"RA_kwDOAPtNLM42d1ho","name":"textql_2.2.0_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5756384,"digest":"sha256:9de8af9477328ca612f39d3766be31d240cf49228efd88334e72a305c6de41f6","download_count":52,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"},{"id":913791075,"node_id":"RA_kwDOAPtNLM42d1hj","name":"textql_2.2.0_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5485663,"digest":"sha256:430085dddca14e182afd3357b8a20cf6f6c138109da1d51b6ae9ee915f2eade1","download_count":23,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"},{"id":913791083,"node_id":"RA_kwDOAPtNLM42d1hr","name":"textql_2.2.0_windows_amd64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":6151683,"digest":"sha256:c4f6491005d3057f7582403ded9548033dababc551cb3cc0d2dbb1780573b3d7","download_count":47,"created_at":"2026-12-21T03:25:46Z","updated_at":"2026-12-21T03:25:47Z"}],"body":"\n- Read CSV and TSV files with CR-only line endings without splitting quoted fields at embedded carriage returns. LF and CRLF still work. (#74)\n- Use `-H` for `-header`, `-q` for `-quiet` and `-S` for `-save-to`. `-h` still shows help. (#73)\n- Use `-exit-on-empty` to return status `3` when SQL produces result sets but no data rows across all statements. Headers do not count. Without this flag, empty results still return `0`. (#116)\n- Update the Docker runtime to Alpine 3.25. (#148)\n\n"}
