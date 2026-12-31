@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.15.0"
   latestRelease: "v1.15.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-30T06:14:32Z
+  collectedAt: 2026-12-31T06:16:43Z
 timeline:
   created: 2016-03-18
   lastCommit: 2026-12-29
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-10-21
   lastPrerelease: 
 popularity:
-  star: 14544
+  star: 14548
   watcher: 221
-  fork: 2625
+  fork: 2629
   release: 86
   contributor: 527
-  pullRequest: 6192
+  pullRequest: 6201
   issue: 2591
 language:
   Go: 3499727
@@ -29,63 +29,63 @@ language:
 totalBytes: 3502642
 recent:
   last30d:
-    since: 2026-11-30
+    since: 2026-12-01
     release: 0
     mergedPR: 59
-    openPR: 78
+    openPR: 87
     closedIssue: 3
     openIssue: 16
     commit: 65
   last60d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
-    mergedPR: 120
-    openPR: 107
+    mergedPR: 117
+    openPR: 116
     closedIssue: 11
     openIssue: 28
     commit: 129
   last90d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 1
-    mergedPR: 200
-    openPR: 128
-    closedIssue: 25
+    mergedPR: 199
+    openPR: 137
+    closedIssue: 24
     openIssue: 30
     commit: 212
   last180d:
-    since: 2026-07-03
+    since: 2026-07-04
     release: 4
-    mergedPR: 482
-    openPR: 148
-    closedIssue: 44
+    mergedPR: 481
+    openPR: 157
+    closedIssue: 43
     openIssue: 34
     commit: 493
   last360d:
-    since: 2026-01-04
+    since: 2026-01-05
     release: 9
-    mergedPR: 801
-    openPR: 156
+    mergedPR: 800
+    openPR: 165
     closedIssue: 84
     openIssue: 41
     commit: 806
   last720d:
-    since: 2025-01-09
+    since: 2025-01-10
     release: 16
     mergedPR: 1293
-    openPR: 162
+    openPR: 171
     closedIssue: 149
     openIssue: 90
     commit: 1309
 total:
   release: 86
   mergedPR: 4850
-  openPR: 172
+  openPR: 181
   closedIssue: 2409
   openIssue: 182
   commit: 5354
 ---
 path: /home/runner/.x-repo/github.com/coredns/coredns
-collectedAt: 2026-12-30T06:14:43Z
+collectedAt: 2026-12-31T06:16:51Z
 loc:
   Go:
     code: 109460
@@ -128,7 +128,7 @@ total:
   blanks: 17202
   files: 983
 ---
-date: "2026-12-29T04:57:26Z"
+date: "2026-12-30T10:39:41Z"
 repo:
   name: github.com/coredns/coredns
   commit: 693c880d5ae9b846d6cc1e721e3cd166dfebf2bb
@@ -137,10 +137,11 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 8.5
 checks:
-  - name: Dangerous-Workflow
+  - name: Dependency-Update-Tool
     score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
+    reason: update tool detected
+    details:
+      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -149,6 +150,10 @@ checks:
       - 'Info: Found linked content: .github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: .github/SECURITY.md:1'
       - 'Info: Found text in security policy: .github/SECURITY.md:1'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
@@ -161,8 +166,8 @@ checks:
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
     details:
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:18'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql-analysis.yml:17'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:18'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/make.doc.yml:14'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:18'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecards.yml:21'
@@ -180,15 +185,16 @@ checks:
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/verify-make-gen.yml:8'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/yamllint.yml:5'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/zizmor.yml:9'
-  - name: Dependency-Update-Tool
-    score: 10
-    reason: update tool detected
-    details:
-      - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
     details: null
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: CII-Best-Practices
     score: 5
     reason: 'badge detected: Passing'
@@ -197,6 +203,13 @@ checks:
     score: 10
     reason: 0 existing vulnerabilities detected
     details: null
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
+      - 'Info: GoBuiltInFuzzer integration found: core/dnsserver/udp_test.go:359'
+      - 'Info: GoBuiltInFuzzer integration found: plugin/dynupdate/store_test.go:502'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -216,13 +229,17 @@ checks:
       - 'Warn: release artifact v1.14.6 does not have provenance: https://api.github.com/repos/coredns/coredns/releases/351913726'
       - 'Warn: release artifact v1.14.5 does not have provenance: https://api.github.com/repos/coredns/coredns/releases/351835523'
       - 'Warn: release artifact v1.14.4 does not have provenance: https://api.github.com/repos/coredns/coredns/releases/336410432'
-  - name: Fuzzing
+  - name: SAST
     score: 10
-    reason: project is fuzzed
+    reason: SAST tool is run on all commits
     details:
-      - 'Info: OSSFuzz integration found'
-      - 'Info: GoBuiltInFuzzer integration found: core/dnsserver/udp_test.go:359'
-      - 'Info: GoBuiltInFuzzer integration found: plugin/dynupdate/store_test.go:502'
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/docker.yml:16'
   - name: Pinned-Dependencies
     score: 7
     reason: dependency not pinned by hash detected -- score normalized to 7
@@ -234,17 +251,6 @@ checks:
       - 'Info:  38 out of  38 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   7 out of   9 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   2 containerImage dependencies pinned'
-  - name: Packaging
-    score: 10
-    reason: packaging workflow detected
-    details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/docker.yml:16'
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Branch-Protection
     score: 3
     reason: branch protection is not maximal on development and all release branches
@@ -259,12 +265,6 @@ checks:
       - 'Warn: ''up-to-date branches'' is disabled on branch ''master'''
       - 'Warn: no status checks found to merge onto branch ''master'''
       - 'Info: PRs are required in order to make changes on branch ''master'''
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
   - name: CI-Tests
     score: 10
     reason: 30 out of 30 merged PRs checked by a CI test -- score normalized to 10

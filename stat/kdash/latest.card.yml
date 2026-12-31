@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.1.2"
   latestRelease: "v2.1.2"
   latestPrerelease: "v0.0.1"
-  collectedAt: 2026-12-30T07:10:28Z
+  collectedAt: 2026-12-31T07:05:49Z
 timeline:
   created: 2021-04-13
   lastCommit: 2026-12-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-30
   lastPrerelease: 2021-04-17
 popularity:
-  star: 2568
+  star: 2569
   watcher: 13
   fork: 97
   release: 50
@@ -32,15 +32,15 @@ language:
 totalBytes: 961325
 recent:
   last30d:
-    since: 2026-11-30
-    release: 1
+    since: 2026-12-01
+    release: 0
     mergedPR: 0
-    openPR: 5
+    openPR: 0
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 1
     mergedPR: 1
     openPR: 5
@@ -48,7 +48,7 @@ recent:
     openIssue: 1
     commit: 6
   last90d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 1
     mergedPR: 2
     openPR: 5
@@ -56,15 +56,15 @@ recent:
     openIssue: 1
     commit: 7
   last180d:
-    since: 2026-07-03
+    since: 2026-07-04
     release: 3
     mergedPR: 24
     openPR: 5
-    closedIssue: 4
+    closedIssue: 3
     openIssue: 1
     commit: 40
   last360d:
-    since: 2026-01-04
+    since: 2026-01-05
     release: 10
     mergedPR: 51
     openPR: 5
@@ -72,7 +72,7 @@ recent:
     openIssue: 1
     commit: 211
   last720d:
-    since: 2025-01-09
+    since: 2025-01-10
     release: 11
     mergedPR: 54
     openPR: 5
@@ -88,7 +88,7 @@ total:
   commit: 1076
 ---
 path: /home/runner/.x-repo/github.com/kdash-rs/kdash
-collectedAt: 2026-12-30T07:10:32Z
+collectedAt: 2026-12-31T07:05:50Z
 loc:
   Rust:
     code: 25716
@@ -151,10 +151,10 @@ total:
   blanks: 3534
   files: 113
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/kdash-rs/kdash
-  commit: 674bb4248718ad9663881ac35f7c62ee4ecbf501
+  commit: 975b0f4221e2488638ae614a2ab9b383f33474fc
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -162,7 +162,11 @@ score: 4.2
 checks:
   - name: Code-Review
     score: 0
-    reason: Found 0/3 approved changesets -- score normalized to 0
+    reason: Found 0/5 approved changesets -- score normalized to 0
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 13 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
     details: null
   - name: Security-Policy
     score: 10
@@ -172,10 +176,6 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Maintained
-    score: 10
-    reason: 15 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
-    details: null
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -213,11 +213,15 @@ checks:
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/cd.yml:307'
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/cd.yml:338'
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -237,40 +241,15 @@ checks:
       - 'Warn: release artifact v2.1.0 does not have provenance: https://api.github.com/repos/kdash-rs/kdash/releases/352567903'
       - 'Warn: release artifact v2.0.2 does not have provenance: https://api.github.com/repos/kdash-rs/kdash/releases/346245845'
       - 'Warn: release artifact v2.0.1 does not have provenance: https://api.github.com/repos/kdash-rs/kdash/releases/341482082'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: SAST
     score: 10
     reason: SAST tool is run on all commits
     details:
-      - 'Info: all commits (28) are checked with a SAST tool'
+      - 'Info: all commits (26) are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
     details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:313: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:328: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:333: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:343: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:344: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:349: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:353: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:414: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:648: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:179: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:184: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:188: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:192: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:197: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:362: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:372: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:584: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:243: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:248: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:254: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:61: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:64: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:69: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
@@ -280,6 +259,27 @@ checks:
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:95: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:155: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:168: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:179: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:184: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:188: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:192: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:197: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:243: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:248: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:254: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:648: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:343: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:344: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:349: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:353: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:414: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:584: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:362: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:372: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:29: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/cd.yml:313: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:328: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/cd.yml:333: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/cd.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/ci.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:28: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/ci.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:33: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/ci.yml/main?enable=pin'
@@ -311,8 +311,8 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish-install-scripts-manual.yml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/publish-install-scripts-manual.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish-site-manual.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/publish-site-manual.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/publish-windows-packages-manual.yml:37: update your workflow using https://app.stepsecurity.io/secureworkflow/kdash-rs/kdash/publish-windows-packages-manual.yml/main?enable=pin'
-      - 'Warn: containerImage not pinned by hash: Dockerfile:5: pin your Docker image by updating clux/muslrust:stable to clux/muslrust:stable@sha256:89d1024d734561fe714a2b6b9aaf3b8af1673437106c4c99cf7172cbcdc37e56'
-      - 'Warn: containerImage not pinned by hash: Dockerfile:30: pin your Docker image by updating debian:stable-slim to debian:stable-slim@sha256:a64d9dbf633e2a2503afac76be521dc25d9b5765150b30d31a3914d4ae969cab'
+      - 'Warn: containerImage not pinned by hash: Dockerfile:5: pin your Docker image by updating clux/muslrust:stable to clux/muslrust:stable@sha256:6d94a3a5e8a2cd57889523f0baf9f9ac26f93931b98ceacacb72726a63e9ee9f'
+      - 'Warn: containerImage not pinned by hash: Dockerfile:30: pin your Docker image by updating debian:stable-slim to debian:stable-slim@sha256:09afc6087a444deec19abd798c3329eb75ced50e45e37455e4fe638ef4bc84db'
       - 'Info:   0 out of  44 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of  17 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   2 containerImage dependencies pinned'

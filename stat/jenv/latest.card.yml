@@ -7,7 +7,7 @@ about:
   latestVersion: "0.6.0"
   latestRelease: "0.6.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-30T06:10:06Z
+  collectedAt: 2026-12-31T06:10:46Z
 timeline:
   created: 2013-01-24
   lastCommit: 2026-02-22
@@ -28,7 +28,7 @@ language:
 totalBytes: 64457
 recent:
   last30d:
-    since: 2026-11-30
+    since: 2026-12-01
     release: 0
     mergedPR: 0
     openPR: 4
@@ -36,7 +36,7 @@ recent:
     openIssue: 2
     commit: 0
   last60d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 0
     mergedPR: 0
     openPR: 5
@@ -44,7 +44,7 @@ recent:
     openIssue: 2
     commit: 0
   last90d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 0
     mergedPR: 0
     openPR: 5
@@ -52,7 +52,7 @@ recent:
     openIssue: 2
     commit: 0
   last180d:
-    since: 2026-07-03
+    since: 2026-07-04
     release: 0
     mergedPR: 0
     openPR: 5
@@ -60,7 +60,7 @@ recent:
     openIssue: 2
     commit: 0
   last360d:
-    since: 2026-01-04
+    since: 2026-01-05
     release: 0
     mergedPR: 1
     openPR: 6
@@ -68,7 +68,7 @@ recent:
     openIssue: 4
     commit: 3
   last720d:
-    since: 2025-01-09
+    since: 2025-01-10
     release: 3
     mergedPR: 16
     openPR: 6
@@ -84,7 +84,7 @@ total:
   commit: 388
 ---
 path: /home/runner/.x-repo/github.com/jenv/jenv
-collectedAt: 2026-12-30T06:10:07Z
+collectedAt: 2026-12-31T06:10:46Z
 loc:
   Bash:
     code: 1721
@@ -127,7 +127,7 @@ total:
   blanks: 693
   files: 83
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/jenv/jenv
   commit: a771525269be4637e5b29d6adbba28be93953c02
@@ -136,11 +136,6 @@ scorecard:
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 3.1
 checks:
-  - name: Packaging
-    score: -1
-    reason: packaging workflow not detected
-    details:
-      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Code-Review
     score: 3
     reason: Found 6/17 approved changesets -- score normalized to 3
@@ -159,6 +154,11 @@ checks:
     details:
       - 'Warn: no topLevel permission defined: .github/workflows/release.yml:1'
       - 'Info: no jobLevel write permissions found'
+  - name: Packaging
+    score: -1
+    reason: packaging workflow not detected
+    details:
+      - 'Warn: no GitHub/GitLab publishing workflow detected.'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -166,6 +166,29 @@ checks:
   - name: CII-Best-Practices
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Pinned-Dependencies
+    score: 0
+    reason: dependency not pinned by hash detected -- score normalized to 0
+    details:
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:12: update your workflow using https://app.stepsecurity.io/secureworkflow/jenv/jenv/release.yml/master?enable=pin'
+      - 'Warn: containerImage not pinned by hash: test/Dockerfile:1: pin your Docker image by updating redhat/ubi8 to redhat/ubi8@sha256:4d3ec8c2caa9f3ae0fb31926c6d8791158ffb2ff80adb953ab558d6e1405bf0d'
+      - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   1 containerImage dependencies pinned'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
     details: null
   - name: Security-Policy
     score: 0
@@ -175,34 +198,11 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
-  - name: Fuzzing
-    score: 0
-    reason: project is not fuzzed
-    details:
-      - 'Warn: no fuzzer integrations found'
-  - name: Pinned-Dependencies
-    score: 0
-    reason: dependency not pinned by hash detected -- score normalized to 0
-    details:
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:12: update your workflow using https://app.stepsecurity.io/secureworkflow/jenv/jenv/release.yml/master?enable=pin'
-      - 'Warn: containerImage not pinned by hash: test/Dockerfile:1: pin your Docker image by updating redhat/ubi8 to redhat/ubi8@sha256:feee2655217a224861662f6de35e11e6c0925e6afa603d490895b5a4e2a9bc10'
-      - 'Info:   0 out of   1 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   1 containerImage dependencies pinned'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches
     details:
       - 'Warn: branch protection not enabled for branch ''master'''
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0

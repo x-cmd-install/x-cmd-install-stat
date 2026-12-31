@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.8.0"
   latestRelease: "v3.8.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-30T06:57:11Z
+  collectedAt: 2026-12-31T06:59:28Z
 timeline:
   created: 2020-05-08
   lastCommit: 2026-12-03
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-03
   lastPrerelease: 
 popularity:
-  star: 95179
-  watcher: 569
-  fork: 11861
+  star: 95223
+  watcher: 568
+  fork: 11866
   release: 34
   contributor: 311
-  pullRequest: 4160
-  issue: 10813
+  pullRequest: 4166
+  issue: 10814
 language:
   Python: 4187790
   C++: 677366
@@ -46,63 +46,63 @@ language:
 totalBytes: 6144128
 recent:
   last30d:
-    since: 2026-11-30
+    since: 2026-12-01
     release: 1
     mergedPR: 0
-    openPR: 51
+    openPR: 55
     closedIssue: 1
     openIssue: 28
     commit: 0
   last60d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 1
     mergedPR: 1
-    openPR: 78
+    openPR: 82
     closedIssue: 1
-    openIssue: 58
+    openIssue: 59
     commit: 1
   last90d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 1
     mergedPR: 1
-    openPR: 93
+    openPR: 98
     closedIssue: 2
-    openIssue: 73
+    openIssue: 74
     commit: 1
   last180d:
-    since: 2026-07-03
+    since: 2026-07-04
     release: 1
     mergedPR: 5
-    openPR: 116
-    closedIssue: 47
-    openIssue: 88
+    openPR: 122
+    closedIssue: 49
+    openIssue: 87
     commit: 5
   last360d:
-    since: 2026-01-04
+    since: 2026-01-05
     release: 7
-    mergedPR: 139
-    openPR: 159
-    closedIssue: 256
-    openIssue: 170
+    mergedPR: 138
+    openPR: 165
+    closedIssue: 257
+    openIssue: 168
     commit: 137
   last720d:
-    since: 2025-01-09
+    since: 2025-01-10
     release: 18
     mergedPR: 632
-    openPR: 163
-    closedIssue: 1170
-    openIssue: 187
-    commit: 539
+    openPR: 169
+    closedIssue: 1171
+    openIssue: 186
+    commit: 538
 total:
   release: 34
   mergedPR: 3202
-  openPR: 163
-  closedIssue: 10614
-  openIssue: 199
+  openPR: 169
+  closedIssue: 10616
+  openIssue: 198
   commit: 6928
 ---
 path: /home/runner/.x-repo/github.com/PaddlePaddle/PaddleOCR
-collectedAt: 2026-12-30T07:00:24Z
+collectedAt: 2026-12-31T07:04:43Z
 loc:
   Json:
     code: 109162
@@ -250,19 +250,15 @@ total:
   blanks: 48490
   files: 2063
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/PaddlePaddle/PaddleOCR
-  commit: dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf
+  commit: 5cf92330404ea5860077b488557bdce2268e980e
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 4
+score: 4.1
 checks:
-  - name: Maintained
-    score: 1
-    reason: 2 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 1
-    details: null
   - name: Code-Review
     score: 5
     reason: Found 16/30 approved changesets -- score normalized to 5
@@ -270,6 +266,10 @@ checks:
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
+    details: null
+  - name: Maintained
+    score: 1
+    reason: 1 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 1
     details: null
   - name: Token-Permissions
     score: 0
@@ -319,19 +319,96 @@ checks:
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/python_publish.yml:19'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Signed-Releases
     score: -1
     reason: no releases found
     details: null
+  - name: Branch-Protection
+    score: 5
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/3.3'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/3.2'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/3.1'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/3.0'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/2.10'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/2.8'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/2.7'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/2.7.1'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/2.6'''
+      - 'Info: ''allow deletion'' disabled on branch ''release/2.5'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''release/3.3'''
+      - 'Info: ''force pushes'' disabled on branch ''release/3.2'''
+      - 'Info: ''force pushes'' disabled on branch ''release/3.1'''
+      - 'Info: ''force pushes'' disabled on branch ''release/3.0'''
+      - 'Info: ''force pushes'' disabled on branch ''release/2.10'''
+      - 'Info: ''force pushes'' disabled on branch ''release/2.8'''
+      - 'Info: ''force pushes'' disabled on branch ''release/2.7'''
+      - 'Info: ''force pushes'' disabled on branch ''release/2.7.1'''
+      - 'Info: ''force pushes'' disabled on branch ''release/2.6'''
+      - 'Info: ''force pushes'' disabled on branch ''release/2.5'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''main'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/3.3'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/3.2'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/3.1'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/3.0'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/2.10'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/2.8'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/2.7'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/2.7.1'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/2.6'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''release/2.5'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''release/3.3'''
+      - 'Warn: required approving review count is 1 on branch ''release/3.2'''
+      - 'Warn: required approving review count is 1 on branch ''release/3.1'''
+      - 'Warn: required approving review count is 1 on branch ''release/3.0'''
+      - 'Warn: required approving review count is 1 on branch ''release/2.10'''
+      - 'Warn: required approving review count is 1 on branch ''release/2.8'''
+      - 'Warn: required approving review count is 1 on branch ''release/2.7'''
+      - 'Warn: branch ''release/2.7.1'' does not require approvers'
+      - 'Warn: required approving review count is 1 on branch ''release/2.6'''
+      - 'Warn: required approving review count is 1 on branch ''release/2.5'''
+      - 'Warn: codeowners review is not required on branch ''main'''
+      - 'Warn: codeowners review is not required on branch ''release/3.3'''
+      - 'Warn: codeowners review is not required on branch ''release/3.2'''
+      - 'Warn: codeowners review is not required on branch ''release/3.1'''
+      - 'Warn: codeowners review is not required on branch ''release/3.0'''
+      - 'Warn: codeowners review is not required on branch ''release/2.10'''
+      - 'Warn: codeowners review is not required on branch ''release/2.8'''
+      - 'Warn: codeowners review is not required on branch ''release/2.7'''
+      - 'Warn: codeowners review is not required on branch ''release/2.7.1'''
+      - 'Warn: codeowners review is not required on branch ''release/2.6'''
+      - 'Warn: codeowners review is not required on branch ''release/2.5'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Warn: no status checks found to merge onto branch ''release/3.3'''
+      - 'Warn: no status checks found to merge onto branch ''release/3.2'''
+      - 'Warn: no status checks found to merge onto branch ''release/3.1'''
+      - 'Warn: no status checks found to merge onto branch ''release/3.0'''
+      - 'Warn: no status checks found to merge onto branch ''release/2.10'''
+      - 'Warn: no status checks found to merge onto branch ''release/2.8'''
+      - 'Warn: no status checks found to merge onto branch ''release/2.7'''
+      - 'Warn: no status checks found to merge onto branch ''release/2.7.1'''
+      - 'Warn: no status checks found to merge onto branch ''release/2.6'''
+      - 'Warn: no status checks found to merge onto branch ''release/2.5'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''release/3.3'''
+      - 'Info: PRs are required in order to make changes on branch ''release/3.2'''
+      - 'Info: PRs are required in order to make changes on branch ''release/3.1'''
+      - 'Info: PRs are required in order to make changes on branch ''release/3.0'''
+      - 'Info: PRs are required in order to make changes on branch ''release/2.10'''
+      - 'Info: PRs are required in order to make changes on branch ''release/2.8'''
+      - 'Info: PRs are required in order to make changes on branch ''release/2.7'''
+      - 'Warn: PRs are not required to make changes on branch ''release/2.7.1''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
+      - 'Info: PRs are required in order to make changes on branch ''release/2.6'''
+      - 'Info: PRs are required in order to make changes on branch ''release/2.5'''
   - name: SAST
     score: 0
     reason: SAST tool is not run on all commits -- score normalized to 0
     details:
-      - 'Warn: 0 commits out of 28 are checked with a SAST tool'
+      - 'Warn: 0 commits out of 29 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
@@ -353,15 +430,15 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/link_check.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/link_check.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/python_publish.yml:24: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/python_publish.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/python_publish.yml:26: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/python_publish.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:75: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:38: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:66: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:27: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test_gpu.yml:63: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/test_gpu.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:33: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:40: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:34: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:36: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/tests.yml:41: update your workflow using https://app.stepsecurity.io/secureworkflow/PaddlePaddle/PaddleOCR/tests.yml/main?enable=pin'
       - 'Warn: containerImage not pinned by hash: deploy/docker/hubserving/cpu/Dockerfile:2: pin your Docker image by updating registry.baidubce.com/paddlepaddle/paddle:2.0.0 to registry.baidubce.com/paddlepaddle/paddle:2.0.0@sha256:f33d1b340bf7680a5c2eec57b932934cb8afc5656cf4e8596941674c827ec309'
       - 'Warn: containerImage not pinned by hash: deploy/docker/hubserving/gpu/Dockerfile:2: pin your Docker image by updating registry.baidubce.com/paddlepaddle/paddle:2.0.0-gpu-cuda10.1-cudnn7 to registry.baidubce.com/paddlepaddle/paddle:2.0.0-gpu-cuda10.1-cudnn7@sha256:0b099b511d69f6cea151e848251aa1292407b8083edf8878d309045c01421b8c'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/amd-gpu/pipeline.Dockerfile:1: pin your Docker image by updating vivienfanghua/vllm_paddle:base to vivienfanghua/vllm_paddle:base@sha256:0af2fa03bb2c6dc6b26a0d5f3aa2ee26660f35145014c69d983e48858ecb1b28'
@@ -373,7 +450,7 @@ checks:
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/huawei-npu/vlm.Dockerfile:6: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-vllm-huawei-npu:0.12.0rc1 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-vllm-huawei-npu:0.12.0rc1@sha256:fc752b59bfbfe5665b2cd2ec2c7321d8ee749f0cc86dc6b8a56c416a15ce556c'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/huawei-npu/vlm.Dockerfile:9'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/hygon-dcu/pipeline.Dockerfile:3: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddle-dcu:dtk24.04.1-kylinv10-gcc82 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddle-dcu:dtk24.04.1-kylinv10-gcc82@sha256:a22380ebb538b44571acc54d6db58e28a72fa3d31692286a9f42a111ac7a6b52'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/hygon-dcu/vlm.Dockerfile:6: pin your Docker image by updating image.sourcefind.cn:5000/dcu/admin/base/vllm:0.9.2-ubuntu22.04-dtk25.04.2-py3.10 to image.sourcefind.cn:5000/dcu/admin/base/vllm:0.9.2-ubuntu22.04-dtk25.04.2-py3.10@sha256:b4f64f1e50e37e8f505271cdc7038dcf6d2bf4ce5e6c6542e72486385847bebd'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/hygon-dcu/vlm.Dockerfile:6'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/hygon-dcu/vlm.Dockerfile:9'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/iluvatar-gpu/pipeline.Dockerfile:3: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/device/paddle-ixuca:3.3.0 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/device/paddle-ixuca:3.3.0@sha256:c7d5dfca3db1255fb541247cfb3dff84e8cef7df21f155a7c18a22673aa82110'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/iluvatar-gpu/vlm.Dockerfile:6: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/device/paddle-ixuca:paddle-ocr-vl-1107 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/device/paddle-ixuca:paddle-ocr-vl-1107@sha256:a057708458b3b30cfb49dd205f401dfe3f055a9b0cc55f2fd2b645a3d4753557'
@@ -388,14 +465,12 @@ checks:
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/metax-gpu/vlm.Dockerfile:6: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-fastdeploy-metax-gpu:2.3.0 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-fastdeploy-metax-gpu:2.3.0@sha256:26fd8667ac70d6850f9b54cf9084298464712da0e19093442b64077c36656c8c'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/metax-gpu/vlm.Dockerfile:9'
       - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu-sm120/pipeline.Dockerfile:1: pin your Docker image by updating python:3.10 to python:3.10@sha256:c10791e6f69086d5216f7b5d3b839929c454e24305867ed9bc5152f0355b5423'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu-sm120/vlm.Dockerfile:4: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-genai-vllm-server:latest-sm120 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-genai-vllm-server:latest-sm120@sha256:0bf80278a86e8f2c911ec02f2ef298f6699a85a2db8fe84bc337e5d8fddf3c8d'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu-sm120/vlm.Dockerfile:7'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/pipeline.Dockerfile:1: pin your Docker image by updating python:3.10 to python:3.10@sha256:c10791e6f69086d5216f7b5d3b839929c454e24305867ed9bc5152f0355b5423'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:4: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-genai-vllm-server:latest to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-genai-vllm-server:latest@sha256:18defea8c4e2d829d6b9db3a616ad6023ad12ae2d8a243a4a6fae9c750814603'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:7: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/fastdeploy-cuda-12.6:2.3.0 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/fastdeploy-cuda-12.6:2.3.0@sha256:ead5d79d9ff6a1d9a8d0b1024b7816d265b1648bfc5aa937d60e19a65bafb16a'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:10'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/hps/gateway.Dockerfile:1: pin your Docker image by updating python:3.10-slim to python:3.10-slim@sha256:6ff506466f8b1e981719b468cc0023b8ef000b983cdec0eafe119d01f379e31d'
-      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/hps/pipeline.Dockerfile:4: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlex/hps:paddlex3.6-gpu to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlex/hps:paddlex3.6-gpu@sha256:033e882c841cc6ef772b06b4b34d60f86140a33d189680cc8f9a14d7c35b979d'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/pipeline.Dockerfile:1: pin your Docker image by updating python:3.10-bookworm to python:3.10-bookworm@sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:5: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-genai-vllm-server:paddlex3.8-vllm0.19.0 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddlex-genai-vllm-server:paddlex3.8-vllm0.19.0@sha256:82c4ba83699d0a0fddb773a46aa32bbd1750db2eac4deef07e0e9978ccd38691'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:8: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/fastdeploy-cuda-12.6:2.3.0 to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/fastdeploy-cuda-12.6:2.3.0@sha256:ead5d79d9ff6a1d9a8d0b1024b7816d265b1648bfc5aa937d60e19a65bafb16a'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:11'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/hps/gateway.Dockerfile:1: pin your Docker image by updating python:3.10-slim-bookworm to python:3.10-slim-bookworm@sha256:5be5aaecb962a41567bc8041f1e9e3432cb085b037fe057f9a562630b2e4b370'
+      - 'Warn: containerImage not pinned by hash: deploy/paddleocr_vl_docker/hps/pipeline.Dockerfile:4: pin your Docker image by updating ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlex/hps:paddlex3.8-gpu to ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlex/hps:paddlex3.8-gpu@sha256:683f6f35a0ca16ac2ddac1db9db62814a5d85051451c017d00dc6b7b1e2da302'
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/amd-gpu/pipeline.Dockerfile:25-26'
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/amd-gpu/vlm.Dockerfile:11-12'
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/huawei-npu/pipeline.Dockerfile:38-40'
@@ -422,12 +497,11 @@ checks:
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/metax-gpu/vlm.Dockerfile:13-14'
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu-sm120/pipeline.Dockerfile:20-21'
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu-sm120/pipeline.Dockerfile:25-26'
-      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu-sm120/vlm.Dockerfile:11-12'
       - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/pipeline.Dockerfile:20-21'
-      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/pipeline.Dockerfile:25-26'
-      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:14-15'
-      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/hps/gateway.Dockerfile:16-19'
-      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/hps/gateway.Dockerfile:16-19'
+      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/pipeline.Dockerfile:25-28'
+      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/pipeline.Dockerfile:25-28'
+      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/accelerators/nvidia-gpu/vlm.Dockerfile:17-18'
+      - 'Warn: pipCommand not pinned by hash: deploy/paddleocr_vl_docker/hps/gateway.Dockerfile:16-17'
       - 'Warn: pipCommand not pinned by hash: .clang_format.hook:16'
       - 'Warn: pipCommand not pinned by hash: .clang_format.hook:17'
       - 'Warn: pipCommand not pinned by hash: benchmark/run_det.sh:6'
@@ -443,21 +517,19 @@ checks:
       - 'Warn: pipCommand not pinned by hash: .github/workflows/docs_anchor_check.yml:32'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/python_publish.yml:31'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/python_publish.yml:32'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:106'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:109'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:110'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:113'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:52'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:53'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:54'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:59'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:62'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:71'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:74'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:115'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:118'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:119'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/test_gpu.yml:122'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:55'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:56'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:57'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:58'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/tests.yml:68'
       - 'Info:   0 out of  26 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   4 out of   4 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of  34 containerImage dependencies pinned'
-      - 'Info:   3 out of  61 pipCommand dependencies pinned'
+      - 'Info:   0 out of  32 containerImage dependencies pinned'
+      - 'Info:   2 out of  57 pipCommand dependencies pinned'
       - 'Info:   4 out of   4 goCommand dependencies pinned'
 ---
 {"id":467317770,"author":{"login":"scyyh11","id":98971614,"node_id":"U_kgDOBeYv3g","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOD6JSOs4b2rQK","tag_name":"v3.8.0","target_commitish":"main","name":"v3.8.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-03T05:53:21Z","updated_at":"2026-12-03T06:06:06Z","published_at":"2026-12-03T06:06:06Z","assets":[],"body":"## 2026.12.03 v3.8.0 released\n\n- **PaddleOCR-VL-1.8** is the default document parsing pipeline in PaddleOCR 3.8.0. It scores **97.44%** on OmniDocBench v1.6 and **91.02%** on MDPBench, and ranks first among the evaluated systems on Real5-OmniDocBench and Wild-OmniDocBench.\n- **Long-tail recognition** improves from **47.92% to 98.91%** on rare Chinese characters. VL-1.8 scores **86.8%** across eight Chinese ethnic-minority scripts on CMLOCRBench and natively supports traditional Mongolian and Liangshan Standard Yi.\n- **PP-DocLayoutV4** predicts quadrilateral boxes, reading order, and page geometry in one forward pass. The pipeline supports optional page rectification and reconstructs tables, heading hierarchies, and paragraphs across pages.\n- **Deployment** includes online and offline images for standard NVIDIA and SM120 pipelines, with shared vLLM 0.19.0 server images. VL-1.8 high-stability serving uses PaddleX 3.8 images and the matching SDK.\n- **Python requirements** are Python 3.9 or later and PaddleX 3.8.x.\n\n[Technical report](https://arxiv.org/abs/2612.04209) · [Hugging Face](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8) · [Usage guide](https://github.com/PaddlePaddle/PaddleOCR/blob/v3.8.0/docs/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.en.md)\n\n## 2026.12.03 v3.8.0 发布\n\n- **PaddleOCR-VL-1.8** 成为 PaddleOCR 3.8.0 的默认文档解析产线。OmniDocBench v1.6 达到 **97.44%**，MDPBench 达到 **91.02%**，在 Real5-OmniDocBench 和 Wild-OmniDocBench 的参评模型中均列第一。\n- **长尾文字识别**方面，生僻字精度从 **47.92% 提升至 98.91%**。在覆盖 8 种中国少数民族文字的 CMLOCRBench 上，平均精度达到 **86.8%**，并原生支持传统蒙古文与凉山规范彝文。\n- **PP-DocLayoutV4** 在一次前向中预测四点框、阅读顺序和页面形变。产线支持按需开启形变矫正，并可合并跨页表格、重建标题层级、衔接跨页段落。\n- **部署**方面，通用 NVIDIA 和 SM120 产线均提供在线和离线镜像，共用 vLLM 0.19.0 服务镜像。VL-1.8 高稳定性服务化使用 PaddleX 3.8 镜像和配套 SDK。\n- **运行环境**要求 Python 3.9 或以上版本，并使用 PaddleX 3.8.x。\n\n[技术报告](https://arxiv.org/abs/2612.04209) · [Hugging Face](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8) · [使用指南](https://github.com/PaddlePaddle/PaddleOCR/blob/v3.8.0/docs/version3.x/algorithm/PaddleOCR-VL/PaddleOCR-VL-1.8.md)\n\n[Full changelog](https://github.com/PaddlePaddle/PaddleOCR/compare/v3.7.0...v3.8.0)\n","reactions":{"total_count":15,"+1":0,"-1":0,"laugh":0,"hooray":8,"confused":0,"heart":4,"rocket":3,"eyes":0}}
