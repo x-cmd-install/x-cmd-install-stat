@@ -7,7 +7,7 @@ about:
   latestVersion: "cedar-policy-cli-v4.16.0"
   latestRelease: "cedar-policy-cli-v4.16.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-31T07:03:01Z
+  collectedAt: 2027-01-01T07:27:00Z
 timeline:
   created: 2023-04-25
   lastCommit: 2026-12-30
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 
 popularity:
-  star: 1999
+  star: 2001
   watcher: 18
   fork: 221
   release: 95
   contributor: 86
-  pullRequest: 2228
-  issue: 574
+  pullRequest: 2229
+  issue: 575
 language:
   Rust: 8956332
   Cedar: 54325
@@ -31,63 +31,63 @@ language:
 totalBytes: 9027900
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 3
-    mergedPR: 35
-    openPR: 15
+    mergedPR: 32
+    openPR: 16
     closedIssue: 6
-    openIssue: 12
+    openIssue: 11
     commit: 34
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 10
-    mergedPR: 85
-    openPR: 18
+    mergedPR: 83
+    openPR: 19
     closedIssue: 15
     openIssue: 14
     commit: 84
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 13
     mergedPR: 128
-    openPR: 28
+    openPR: 29
     closedIssue: 21
-    openIssue: 22
+    openIssue: 23
     commit: 121
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 19
     mergedPR: 232
-    openPR: 33
+    openPR: 34
     closedIssue: 32
-    openIssue: 36
+    openIssue: 37
     commit: 214
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 30
     mergedPR: 538
-    openPR: 36
+    openPR: 37
     closedIssue: 51
-    openIssue: 51
+    openIssue: 52
     commit: 474
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 63
     mergedPR: 1051
-    openPR: 41
+    openPR: 42
     closedIssue: 111
-    openIssue: 84
+    openIssue: 85
     commit: 885
 total:
   release: 95
   mergedPR: 2000
-  openPR: 41
+  openPR: 42
   closedIssue: 422
-  openIssue: 152
+  openIssue: 153
   commit: 1655
 ---
 path: /home/runner/.x-repo/github.com/cedar-policy/cedar
-collectedAt: 2026-12-31T07:03:06Z
+collectedAt: 2027-01-01T07:27:06Z
 loc:
   Rust:
     code: 198797
@@ -145,15 +145,23 @@ total:
   blanks: 21026
   files: 580
 ---
-date: "2026-12-31T00:11:11Z"
+date: "2027-01-01T00:12:55Z"
 repo:
   name: github.com/cedar-policy/cedar
   commit: ea84370b4f6f00face3c5c2e3c1fcac237565e4d
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 7.2
+score: 7.1
 checks:
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
   - name: Code-Review
     score: 10
     reason: all changesets reviewed
@@ -171,14 +179,6 @@ checks:
     score: 10
     reason: no dangerous workflow patterns detected
     details: null
-  - name: Security-Policy
-    score: 10
-    reason: security policy file detected
-    details:
-      - 'Info: security policy file detected: SECURITY.md:1'
-      - 'Info: Found linked content: SECURITY.md:1'
-      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
-      - 'Info: Found text in security policy: SECURITY.md:1'
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -188,8 +188,8 @@ checks:
     reason: detected GitHub workflow tokens with excessive permissions
     details:
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/cargo_audit.yml:15'
-      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/create_release.yml:236'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/create_release.yml:237'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/create_release.yml:236'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/osps-baseline-publish.yml:29'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/osps-baseline-publish.yml:49'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/publish.yml:401'
@@ -199,9 +199,9 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/cargo_audit.yml:9'
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/cedar-policy-cli-release.yml:18'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/ci.yml:9'
+      - 'Info: topLevel ''statuses'' permission set to ''read'': .github/workflows/comment_pr.yml:6'
       - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/comment_pr.yml:3'
       - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/comment_pr.yml:5'
-      - 'Info: topLevel ''statuses'' permission set to ''read'': .github/workflows/comment_pr.yml:6'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/create_release.yml:62'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/mirror_release_tags.yml:16'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/nightly_build.yml:8'
@@ -212,14 +212,24 @@ checks:
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/run_integration_tests_reusable.yml:16'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/scorecard.yml:18'
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/set_release_title.yml:15'
-  - name: Vulnerabilities
-    score: 10
-    reason: 0 existing vulnerabilities detected
-    details: null
   - name: CII-Best-Practices
     score: 2
     reason: 'badge detected: InProgress'
     details: null
+  - name: Vulnerabilities
+    score: 10
+    reason: 0 existing vulnerabilities detected
+    details: null
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact cedar-policy-cli-v4.16.0 not signed: https://api.github.com/repos/cedar-policy/cedar/releases/485330630'
+      - 'Warn: release artifact cedar-policy-cli-v4.15.0 not signed: https://api.github.com/repos/cedar-policy/cedar/releases/447700659'
+      - 'Warn: release artifact cedar-policy-cli-v4.16.0 is not immutable: https://api.github.com/repos/cedar-policy/cedar/releases/485330630'
+      - 'Warn: release artifact cedar-policy-cli-v4.15.0 is not immutable: https://api.github.com/repos/cedar-policy/cedar/releases/447700659'
+      - 'Warn: release artifact cedar-policy-cli-v4.16.0 does not have provenance: https://api.github.com/repos/cedar-policy/cedar/releases/485330630'
+      - 'Warn: release artifact cedar-policy-cli-v4.15.0 does not have provenance: https://api.github.com/repos/cedar-policy/cedar/releases/447700659'
   - name: SAST
     score: 6
     reason: SAST tool is not run on all commits -- score normalized to 6
@@ -235,17 +245,7 @@ checks:
     score: 10
     reason: packaging workflow detected
     details:
-      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:258'
-  - name: Signed-Releases
-    score: 0
-    reason: Project has not signed or included provenance with any releases.
-    details:
-      - 'Warn: release artifact cedar-policy-cli-v4.16.0 not signed: https://api.github.com/repos/cedar-policy/cedar/releases/485330630'
-      - 'Warn: release artifact cedar-policy-cli-v4.15.0 not signed: https://api.github.com/repos/cedar-policy/cedar/releases/447700659'
-      - 'Warn: release artifact cedar-policy-cli-v4.16.0 is not immutable: https://api.github.com/repos/cedar-policy/cedar/releases/485330630'
-      - 'Warn: release artifact cedar-policy-cli-v4.15.0 is not immutable: https://api.github.com/repos/cedar-policy/cedar/releases/447700659'
-      - 'Warn: release artifact cedar-policy-cli-v4.16.0 does not have provenance: https://api.github.com/repos/cedar-policy/cedar/releases/485330630'
-      - 'Warn: release artifact cedar-policy-cli-v4.15.0 does not have provenance: https://api.github.com/repos/cedar-policy/cedar/releases/447700659'
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/publish.yml:201'
   - name: Fuzzing
     score: 0
     reason: project is not fuzzed
@@ -256,27 +256,27 @@ checks:
     reason: dependency not pinned by hash detected -- score normalized to 6
     details:
       - 'Info: Possibly incomplete results: error parsing shell code: invalid parameter name: .github/workflows/cedar-policy-cli-release.yml:78'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:39: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:32: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:60: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:39: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:53: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:67: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build_downstream_deps.yml:25: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/build_downstream_deps.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/nightly_build_downstream.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/nightly_build_downstream.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/osps-baseline-publish.yml:52: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/osps-baseline-publish.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/publish_wasm.yml:120: update your workflow using https://app.stepsecurity.io/secureworkflow/cedar-policy/cedar/publish_wasm.yml/main?enable=pin'
       - 'Warn: downloadThenRun not pinned by hash: .github/workflows/cedar-policy-cli-release.yml:67'
       - 'Warn: downloadThenRun not pinned by hash: .github/workflows/cedar-policy-cli-release.yml:126'
       - 'Warn: downloadThenRun not pinned by hash: .github/workflows/ci.yml:77'
-      - 'Warn: npmCommand not pinned by hash: .github/workflows/publish_wasm.yml:201'
       - 'Warn: npmCommand not pinned by hash: .github/workflows/publish_wasm.yml:92'
+      - 'Warn: npmCommand not pinned by hash: .github/workflows/publish_wasm.yml:201'
       - 'Info:  67 out of  67 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   8 out of  18 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   3 downloadThenRun dependencies pinned'
       - 'Info:   0 out of   2 npmCommand dependencies pinned'
+      - 'Info:   0 out of   3 downloadThenRun dependencies pinned'
   - name: Branch-Protection
-    score: 6
+    score: 5
     reason: branch protection is not maximal on development and all release branches
     details:
       - 'Info: ''allow deletion'' disabled on branch ''main'''

@@ -7,7 +7,7 @@ about:
   latestVersion: "4.1.0"
   latestRelease: "4.1.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-31T07:16:43Z
+  collectedAt: 2027-01-01T07:35:03Z
 timeline:
   created: 2017-06-16
   lastCommit: 2026-12-30
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-30
   lastPrerelease: 
 popularity:
-  star: 11248
+  star: 11252
   watcher: 79
   fork: 480
   release: 27
@@ -34,15 +34,15 @@ language:
 totalBytes: 3526566
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 2
-    mergedPR: 38
+    mergedPR: 37
     openPR: 4
-    closedIssue: 5
+    closedIssue: 4
     openIssue: 2
     commit: 134
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 3
     mergedPR: 61
     openPR: 4
@@ -50,7 +50,7 @@ recent:
     openIssue: 2
     commit: 313
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 3
     mergedPR: 72
     openPR: 5
@@ -58,7 +58,7 @@ recent:
     openIssue: 2
     commit: 328
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 3
     mergedPR: 90
     openPR: 5
@@ -66,7 +66,7 @@ recent:
     openIssue: 3
     commit: 412
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 6
     mergedPR: 112
     openPR: 5
@@ -74,7 +74,7 @@ recent:
     openIssue: 3
     commit: 488
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 7
     mergedPR: 135
     openPR: 5
@@ -90,7 +90,7 @@ total:
   commit: 1210
 ---
 path: /home/runner/.x-repo/github.com/Syllo/nvtop
-collectedAt: 2026-12-31T07:16:47Z
+collectedAt: 2027-01-01T07:35:05Z
 loc:
   C:
     code: 47256
@@ -279,4 +279,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 28 are checked with a SAST tool'
 ---
-{"id":503826211,"author":{"login":"Syllo","id":2741868,"node_id":"MDQ6VXNlcjI3NDE4Njg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBaJscs4eB8cj","tag_name":"4.1.0","target_commitish":"master","name":"Release 4.1.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T11:18:20Z","updated_at":"2026-12-30T11:26:18Z","published_at":"2026-12-30T11:24:55Z","assets":[{"id":971267231,"node_id":"RA_kwDOBaJscs455Fyf","name":"nvtop-4.1.0-aarch64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.appimage","state":"uploaded","size":1575432,"digest":"sha256:7adcff693fc1265a50d5989b13cb0ce5dd5a83e5c5d776c84c2c2be995a4a1f1","download_count":9,"created_at":"2026-12-30T11:26:16Z","updated_at":"2026-12-30T11:26:18Z"},{"id":971267232,"node_id":"RA_kwDOBaJscs455Fyg","name":"nvtop-4.1.0-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.appimage","state":"uploaded","size":1595896,"digest":"sha256:d8c5cb60cbdb92b9d5d55bb6c6ea0bbf9031ebc7c2d4dc1d51358dc1f05ebe38","download_count":68,"created_at":"2026-12-30T11:26:16Z","updated_at":"2026-12-30T11:26:18Z"}],"body":"# New in this release\r\n\r\n## Target support\r\n\r\n- NVIDIA GPUs driven by the `nouveau` driver - @Syllo\r\n\r\n## Improvements\r\n\r\n- Interface:\r\n  - Hide the main function bar (`--no-function-bar`) - @Syllo\r\n  - Show process elapsed time and CPU time - @Syllo\r\n  - Support a default `[Device]` configuration section for all GPUs - @Syllo\r\n  - Default charts changed in the setup window apply to all GPUs - @Syllo\r\n- Power management:\r\n  - Let idle devices sleep after inactivity, in setup or with `--sleep-after` - @Syllo\r\n  - Shared runtime PM pacing for AMD, Intel and nouveau; AMD GPUs can suspend while monitored - @Syllo\r\n- AMDGPU:\r\n  - PCIe throughput reads off by default on older GPUs; enable with `--amdgpu-pcie-bw` - @Syllo\r\n- Intel:\r\n  - Fan speed percentage from hwmon `fan1_input`/`fan1_max`, falling back to `pwm1` - @juanhuttemann\r\n- Snapshot:\r\n  - Reserved memory and firmware-reserved regions in JSON - @Syllo\r\n  - Process CPU and elapsed times in JSON - @Syllo\r\n  - Default charts in JSON - @Syllo\r\n- Documentation:\r\n  - Add a CSV export guide for recordings - @Chorispora\r\n  - Clarify PCIe RX/TX traffic direction - @Syllo\r\n\r\n# Fixes\r\n\r\n- Iluvatar:\r\n  - Report a PCI bus ID that fits and normalise it - @stezpy, @Syllo\r\n- Interface:\r\n  - Right-align N/A in process utilization columns - @Syllo\r\n\r\n# Misc\r\n\r\n- README: add Homebrew installation - @Syllo\r\n- Configuration: read indented keys under sections - @Syllo\r\n- CMake: look for libudev and libsystemd only when a backend needs them - @Syllo\r\n- CI: run tests with `_FORTIFY_SOURCE=3` - @Syllo\r\n- Tests: tolerate scheduling delays in the out-of-phase aggregator test - @Syllo\r\n- Snap: update the ghostty link - @Syllo\r\n\r\n**Full Changelog**: https://github.com/Syllo/nvtop/compare/4.0.0...4.1.0","reactions":{"total_count":5,"+1":4,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0},"mentions_count":4}
+{"id":503826211,"author":{"login":"Syllo","id":2741868,"node_id":"MDQ6VXNlcjI3NDE4Njg=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOBaJscs4eB8cj","tag_name":"4.1.0","target_commitish":"master","name":"Release 4.1.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T11:18:20Z","updated_at":"2026-12-30T11:26:18Z","published_at":"2026-12-30T11:24:55Z","assets":[{"id":971267231,"node_id":"RA_kwDOBaJscs455Fyf","name":"nvtop-4.1.0-aarch64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.appimage","state":"uploaded","size":1575432,"digest":"sha256:7adcff693fc1265a50d5989b13cb0ce5dd5a83e5c5d776c84c2c2be995a4a1f1","download_count":17,"created_at":"2026-12-30T11:26:16Z","updated_at":"2026-12-30T11:26:18Z"},{"id":971267232,"node_id":"RA_kwDOBaJscs455Fyg","name":"nvtop-4.1.0-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.appimage","state":"uploaded","size":1595896,"digest":"sha256:d8c5cb60cbdb92b9d5d55bb6c6ea0bbf9031ebc7c2d4dc1d51358dc1f05ebe38","download_count":120,"created_at":"2026-12-30T11:26:16Z","updated_at":"2026-12-30T11:26:18Z"}],"body":"# New in this release\r\n\r\n## Target support\r\n\r\n- NVIDIA GPUs driven by the `nouveau` driver - @Syllo\r\n\r\n## Improvements\r\n\r\n- Interface:\r\n  - Hide the main function bar (`--no-function-bar`) - @Syllo\r\n  - Show process elapsed time and CPU time - @Syllo\r\n  - Support a default `[Device]` configuration section for all GPUs - @Syllo\r\n  - Default charts changed in the setup window apply to all GPUs - @Syllo\r\n- Power management:\r\n  - Let idle devices sleep after inactivity, in setup or with `--sleep-after` - @Syllo\r\n  - Shared runtime PM pacing for AMD, Intel and nouveau; AMD GPUs can suspend while monitored - @Syllo\r\n- AMDGPU:\r\n  - PCIe throughput reads off by default on older GPUs; enable with `--amdgpu-pcie-bw` - @Syllo\r\n- Intel:\r\n  - Fan speed percentage from hwmon `fan1_input`/`fan1_max`, falling back to `pwm1` - @juanhuttemann\r\n- Snapshot:\r\n  - Reserved memory and firmware-reserved regions in JSON - @Syllo\r\n  - Process CPU and elapsed times in JSON - @Syllo\r\n  - Default charts in JSON - @Syllo\r\n- Documentation:\r\n  - Add a CSV export guide for recordings - @Chorispora\r\n  - Clarify PCIe RX/TX traffic direction - @Syllo\r\n\r\n# Fixes\r\n\r\n- Iluvatar:\r\n  - Report a PCI bus ID that fits and normalise it - @stezpy, @Syllo\r\n- Interface:\r\n  - Right-align N/A in process utilization columns - @Syllo\r\n\r\n# Misc\r\n\r\n- README: add Homebrew installation - @Syllo\r\n- Configuration: read indented keys under sections - @Syllo\r\n- CMake: look for libudev and libsystemd only when a backend needs them - @Syllo\r\n- CI: run tests with `_FORTIFY_SOURCE=3` - @Syllo\r\n- Tests: tolerate scheduling delays in the out-of-phase aggregator test - @Syllo\r\n- Snap: update the ghostty link - @Syllo\r\n\r\n**Full Changelog**: https://github.com/Syllo/nvtop/compare/4.0.0...4.1.0","reactions":{"total_count":6,"+1":5,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0},"mentions_count":4}

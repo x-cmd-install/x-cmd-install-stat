@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.4.4"
   latestRelease: "v0.4.4"
   latestPrerelease: ""
-  collectedAt: 2026-12-31T07:40:38Z
+  collectedAt: 2027-01-01T07:48:59Z
 timeline:
   created: 2018-08-01
   lastCommit: 2026-11-19
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-11-19
   lastPrerelease: 
 popularity:
-  star: 15716
+  star: 15719
   watcher: 111
   fork: 572
   release: 25
@@ -30,23 +30,23 @@ language:
 totalBytes: 4222678
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 0
     mergedPR: 0
-    openPR: 10
+    openPR: 8
     closedIssue: 0
     openIssue: 1
     commit: 0
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 2
-    mergedPR: 8
+    mergedPR: 7
     openPR: 13
-    closedIssue: 1
+    closedIssue: 0
     openIssue: 1
     commit: 11
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 2
     mergedPR: 24
     openPR: 14
@@ -54,7 +54,7 @@ recent:
     openIssue: 2
     commit: 31
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 2
     mergedPR: 31
     openPR: 18
@@ -62,7 +62,7 @@ recent:
     openIssue: 5
     commit: 39
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 3
     mergedPR: 48
     openPR: 26
@@ -70,7 +70,7 @@ recent:
     openIssue: 10
     commit: 55
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 4
     mergedPR: 74
     openPR: 33
@@ -86,7 +86,7 @@ total:
   commit: 605
 ---
 path: /home/runner/.x-repo/github.com/benfred/py-spy
-collectedAt: 2026-12-31T07:40:39Z
+collectedAt: 2027-01-01T07:49:00Z
 loc:
   Rust:
     code: 129981
@@ -144,7 +144,7 @@ total:
   blanks: 1647
   files: 72
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/benfred/py-spy
   commit: dd52a68d37ffc8eb7a2b6da02f3c9c21dec0a043
@@ -157,14 +157,6 @@ checks:
     score: 3
     reason: Found 8/26 approved changesets -- score normalized to 3
     details: null
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10
-    details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -173,6 +165,14 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 10
+    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -200,10 +200,6 @@ checks:
     reason: project is not fuzzed
     details:
       - 'Warn: no fuzzer integrations found'
-  - name: Branch-Protection
-    score: -1
-    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
-    details: null
   - name: Signed-Releases
     score: 0
     reason: Project has not signed or included provenance with any releases.
@@ -223,23 +219,24 @@ checks:
       - 'Warn: release artifact v0.4.2 does not have provenance: https://api.github.com/repos/benfred/py-spy/releases/313450635'
       - 'Warn: release artifact v0.4.1 does not have provenance: https://api.github.com/repos/benfred/py-spy/releases/236685015'
       - 'Warn: release artifact v0.4.0 does not have provenance: https://api.github.com/repos/benfred/py-spy/releases/183153175'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
   - name: Packaging
     score: 10
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/build.yml:383'
+  - name: SAST
+    score: 6
+    reason: SAST tool is not run on all commits -- score normalized to 6
+    details:
+      - 'Warn: 17 commits out of 25 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 0
     reason: dependency not pinned by hash detected -- score normalized to 0
     details:
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:116: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build.yml:117: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:134: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:148: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:177: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:331: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:332: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:348: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:393: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:398: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build.yml:402: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
@@ -253,22 +250,25 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:85: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:91: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:116: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/build.yml:117: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:134: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:148: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:177: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:331: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:332: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/build.yml:348: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/build.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release-drafter.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/release-drafter.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/update_python_test.yml:13: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/update_python_test.yml/master?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/update_python_test.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/update_python_test.yml/master?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/update_python_test.yml:26: update your workflow using https://app.stepsecurity.io/secureworkflow/benfred/py-spy/update_python_test.yml/master?enable=pin'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/build.yml:353'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/build.yml:51'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/build.yml:76'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/build.yml:120'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/build.yml:126'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/build.yml:353'
       - 'Warn: pipCommand not pinned by hash: .github/workflows/update_python_test.yml:21'
       - 'Info:   0 out of  18 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:   0 out of   7 third-party GitHubAction dependencies pinned'
       - 'Info:   0 out of   6 pipCommand dependencies pinned'
-  - name: SAST
-    score: 6
-    reason: SAST tool is not run on all commits -- score normalized to 6
-    details:
-      - 'Warn: 17 commits out of 25 are checked with a SAST tool'
 ---

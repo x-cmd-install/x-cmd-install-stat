@@ -7,7 +7,7 @@ about:
   latestVersion: "2.45.0-credsd-preview"
   latestRelease: ""
   latestPrerelease: "2.45.0-credsd-preview"
-  collectedAt: 2026-12-31T06:58:30Z
+  collectedAt: 2027-01-01T07:22:42Z
 timeline:
   created: 2012-11-20
   lastCommit: 2026-12-30
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 17439
   watcher: 554
-  fork: 4856
+  fork: 4861
   release: 4
   contributor: 408
-  pullRequest: 5759
+  pullRequest: 5761
   issue: 5090
 language:
   Python: 24507893
@@ -35,63 +35,63 @@ language:
 totalBytes: 24601945
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 2
-    mergedPR: 132
-    openPR: 170
+    mergedPR: 127
+    openPR: 168
     closedIssue: 8
-    openIssue: 20
+    openIssue: 18
     commit: 181
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 3
-    mergedPR: 207
-    openPR: 212
+    mergedPR: 206
+    openPR: 213
     closedIssue: 14
     openIssue: 34
     commit: 315
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 3
     mergedPR: 274
-    openPR: 224
+    openPR: 226
     closedIssue: 21
     openIssue: 44
     commit: 415
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 3
-    mergedPR: 370
-    openPR: 271
+    mergedPR: 368
+    openPR: 273
     closedIssue: 48
     openIssue: 79
     commit: 660
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 3
-    mergedPR: 633
-    openPR: 329
-    closedIssue: 105
+    mergedPR: 628
+    openPR: 331
+    closedIssue: 104
     openIssue: 114
     commit: 1181
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 3
     mergedPR: 1014
-    openPR: 360
+    openPR: 362
     closedIssue: 274
     openIssue: 140
-    commit: 2233
+    commit: 2227
 total:
   release: 4
   mergedPR: 4071
-  openPR: 420
+  openPR: 422
   closedIssue: 4555
   openIssue: 535
   commit: 18227
 ---
 path: /home/runner/.x-repo/github.com/aws/aws-cli
-collectedAt: 2026-12-31T06:59:28Z
+collectedAt: 2027-01-01T07:23:50Z
 loc:
   Json:
     code: 3073371
@@ -214,15 +214,19 @@ total:
   blanks: 119922
   files: 10949
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/aws/aws-cli
-  commit: 7c14db12ec8edfca9b4a5ef6869836c039e8bf81
+  commit: f810bb90e3379ce98ba21eef8890d50b6f995091
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
-score: 5
+score: 5.9
 checks:
+  - name: Code-Review
+    score: 9
+    reason: Found 27/30 approved changesets -- score normalized to 9
+    details: null
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10
@@ -232,10 +236,6 @@ checks:
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Code-Review
-    score: 1
-    reason: Found 3/23 approved changesets -- score normalized to 1
-    details: null
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
@@ -252,9 +252,11 @@ checks:
       - 'Warn: no topLevel permission defined: .github/workflows/handle-stale-discussions.yml:1'
       - 'Info: topLevel permissions set to ''read-all'': .github/workflows/issue-regression-labeler.yml:6'
       - 'Warn: no topLevel permission defined: .github/workflows/pull-request-build.yml:1'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/run-dep-tests.yml:9'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/run-tests.yml:10'
-      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/source-dist-tests.yml:10'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/run-changelog-check.yml:18'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/run-dep-tests.yml:15'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/run-ruff.yml:15'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/run-tests.yml:16'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/source-dist-tests.yml:16'
       - 'Info: found token with ''none'' permissions: .github/workflows/stale_community_prs.yml:1'
       - 'Warn: no topLevel permission defined: .github/workflows/stale_issue.yml:1'
       - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/update-lockfiles.yml:24'
@@ -273,11 +275,22 @@ checks:
     score: 10
     reason: no binaries found in the repo
     details: null
-  - name: Fuzzing
+  - name: Signed-Releases
     score: 0
-    reason: project is not fuzzed
+    reason: Project has not signed or included provenance with any releases.
     details:
-      - 'Warn: no fuzzer integrations found'
+      - 'Warn: release artifact 2.45.0-credsd-preview not signed: https://api.github.com/repos/aws/aws-cli/releases/494695576'
+      - 'Warn: release artifact 2.44.0-credsd-preview not signed: https://api.github.com/repos/aws/aws-cli/releases/482362833'
+      - 'Warn: release artifact 2.43.0-credsd-preview not signed: https://api.github.com/repos/aws/aws-cli/releases/463857294'
+      - 'Warn: release artifact 2.0.0dev0 not signed: https://api.github.com/repos/aws/aws-cli/releases/14177054'
+      - 'Warn: release artifact 2.45.0-credsd-preview is not immutable: https://api.github.com/repos/aws/aws-cli/releases/494695576'
+      - 'Warn: release artifact 2.44.0-credsd-preview is not immutable: https://api.github.com/repos/aws/aws-cli/releases/482362833'
+      - 'Warn: release artifact 2.43.0-credsd-preview is not immutable: https://api.github.com/repos/aws/aws-cli/releases/463857294'
+      - 'Warn: release artifact 2.0.0dev0 is not immutable: https://api.github.com/repos/aws/aws-cli/releases/14177054'
+      - 'Warn: release artifact 2.45.0-credsd-preview does not have provenance: https://api.github.com/repos/aws/aws-cli/releases/494695576'
+      - 'Warn: release artifact 2.44.0-credsd-preview does not have provenance: https://api.github.com/repos/aws/aws-cli/releases/482362833'
+      - 'Warn: release artifact 2.43.0-credsd-preview does not have provenance: https://api.github.com/repos/aws/aws-cli/releases/463857294'
+      - 'Warn: release artifact 2.0.0dev0 does not have provenance: https://api.github.com/repos/aws/aws-cli/releases/14177054'
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -286,16 +299,24 @@ checks:
       - 'Info: Found linked content: github.com/aws/.github/SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: github.com/aws/.github/SECURITY.md:1'
       - 'Info: Found text in security policy: github.com/aws/.github/SECURITY.md:1'
-  - name: Signed-Releases
+  - name: Fuzzing
     score: 0
-    reason: Project has not signed or included provenance with any releases.
+    reason: project is not fuzzed
     details:
-      - 'Warn: release artifact 2.43.0-credsd-preview not signed: https://api.github.com/repos/aws/aws-cli/releases/463857294'
-      - 'Warn: release artifact 2.0.0dev0 not signed: https://api.github.com/repos/aws/aws-cli/releases/14177054'
-      - 'Warn: release artifact 2.43.0-credsd-preview is not immutable: https://api.github.com/repos/aws/aws-cli/releases/463857294'
-      - 'Warn: release artifact 2.0.0dev0 is not immutable: https://api.github.com/repos/aws/aws-cli/releases/14177054'
-      - 'Warn: release artifact 2.43.0-credsd-preview does not have provenance: https://api.github.com/repos/aws/aws-cli/releases/463857294'
-      - 'Warn: release artifact 2.0.0dev0 does not have provenance: https://api.github.com/repos/aws/aws-cli/releases/14177054'
+      - 'Warn: no fuzzer integrations found'
+  - name: Pinned-Dependencies
+    score: 6
+    reason: dependency not pinned by hash detected -- score normalized to 6
+    details:
+      - 'Warn: containerImage not pinned by hash: docker/Dockerfile:1: pin your Docker image by updating public.ecr.aws/amazonlinux/amazonlinux:2023 to public.ecr.aws/amazonlinux/amazonlinux:2023@sha256:9e9af0f7601231ecd771b27e649d6a6e857f3b527d269950c648cc5eaf4cfa1f'
+      - 'Warn: containerImage not pinned by hash: docker/Dockerfile:14: pin your Docker image by updating public.ecr.aws/amazonlinux/amazonlinux:2023 to public.ecr.aws/amazonlinux/amazonlinux:2023@sha256:9e9af0f7601231ecd771b27e649d6a6e857f3b527d269950c648cc5eaf4cfa1f'
+      - 'Warn: containerImage not pinned by hash: scripts/regenerate-configure/Dockerfile:1: pin your Docker image by updating public.ecr.aws/amazonlinux/amazonlinux:2 to public.ecr.aws/amazonlinux/amazonlinux:2@sha256:1602a9cf792f1e4cab61c92f1a0355b51d1be648c662f109ddb925950e4cea7e'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/run-ruff.yml:33'
+      - 'Warn: pipCommand not pinned by hash: .github/workflows/update-lockfiles.yml:50'
+      - 'Info:  17 out of  17 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   6 out of   6 third-party GitHubAction dependencies pinned'
+      - 'Info:   0 out of   3 containerImage dependencies pinned'
+      - 'Info:   0 out of   2 pipCommand dependencies pinned'
   - name: Branch-Protection
     score: 2
     reason: branch protection is not maximal on development and all release branches
@@ -322,20 +343,4 @@ checks:
     score: 8
     reason: SAST tool is not run on all commits -- score normalized to 8
     details:
-      - 'Warn: 8 commits out of 10 are checked with a SAST tool'
-  - name: Pinned-Dependencies
-    score: 3
-    reason: dependency not pinned by hash detected -- score normalized to 3
-    details:
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/handle-stale-discussions.yml:17: update your workflow using https://app.stepsecurity.io/secureworkflow/aws/aws-cli/handle-stale-discussions.yml/v2?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/pull-request-build.yml:31: update your workflow using https://app.stepsecurity.io/secureworkflow/aws/aws-cli/pull-request-build.yml/v2?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/run-tests.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/aws/aws-cli/run-tests.yml/v2?enable=pin'
-      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/stale_issue.yml:18: update your workflow using https://app.stepsecurity.io/secureworkflow/aws/aws-cli/stale_issue.yml/v2?enable=pin'
-      - 'Warn: containerImage not pinned by hash: docker/Dockerfile:1: pin your Docker image by updating public.ecr.aws/amazonlinux/amazonlinux:2023 to public.ecr.aws/amazonlinux/amazonlinux:2023@sha256:47a249649c57ca32b2d4bd5f46149383d5852610eb2c6230e33ce9c3ab8c8459'
-      - 'Warn: containerImage not pinned by hash: docker/Dockerfile:14: pin your Docker image by updating public.ecr.aws/amazonlinux/amazonlinux:2023 to public.ecr.aws/amazonlinux/amazonlinux:2023@sha256:47a249649c57ca32b2d4bd5f46149383d5852610eb2c6230e33ce9c3ab8c8459'
-      - 'Warn: containerImage not pinned by hash: scripts/regenerate-configure/Dockerfile:1: pin your Docker image by updating public.ecr.aws/amazonlinux/amazonlinux:2 to public.ecr.aws/amazonlinux/amazonlinux:2@sha256:058877f6e69996025fb5ddb331ac7d4d6e6e5b605097b8edce61fa31024cffb7'
-      - 'Warn: pipCommand not pinned by hash: .github/workflows/update-lockfiles.yml:47'
-      - 'Info:  13 out of  13 GitHub-owned GitHubAction dependencies pinned'
-      - 'Info:   2 out of   6 third-party GitHubAction dependencies pinned'
-      - 'Info:   0 out of   3 containerImage dependencies pinned'
-      - 'Info:   0 out of   1 pipCommand dependencies pinned'
+      - 'Warn: 23 commits out of 27 are checked with a SAST tool'

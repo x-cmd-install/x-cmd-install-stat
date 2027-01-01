@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.58.0"
   latestRelease: "v1.58.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-31T06:58:41Z
+  collectedAt: 2027-01-01T07:22:35Z
 timeline:
   created: 2020-05-07
   lastCommit: 2026-12-28
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-16
   lastPrerelease: 
 popularity:
-  star: 10154
+  star: 10160
   watcher: 74
-  fork: 1175
+  fork: 1178
   release: 250
   contributor: 308
-  pullRequest: 4076
+  pullRequest: 4075
   issue: 1697
 language:
   Go: 7495324
@@ -31,63 +31,63 @@ language:
 totalBytes: 7572638
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 1
     mergedPR: 41
-    openPR: 101
+    openPR: 98
     closedIssue: 0
-    openIssue: 31
+    openIssue: 27
     commit: 44
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 5
-    mergedPR: 81
-    openPR: 151
+    mergedPR: 80
+    openPR: 152
     closedIssue: 9
     openIssue: 69
     commit: 93
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 7
     mergedPR: 141
-    openPR: 188
+    openPR: 190
     closedIssue: 13
     openIssue: 91
     commit: 157
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 14
     mergedPR: 335
-    openPR: 236
+    openPR: 238
     closedIssue: 45
     openIssue: 121
     commit: 355
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 29
-    mergedPR: 589
-    openPR: 271
+    mergedPR: 586
+    openPR: 273
     closedIssue: 112
     openIssue: 163
     commit: 592
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 56
     mergedPR: 1194
-    openPR: 291
+    openPR: 293
     closedIssue: 224
     openIssue: 265
     commit: 1221
 total:
   release: 250
   mergedPR: 3342
-  openPR: 301
+  openPR: 303
   closedIssue: 1116
   openIssue: 581
   commit: 3764
 ---
 path: /home/runner/.x-repo/github.com/anchore/syft
-collectedAt: 2026-12-31T06:58:45Z
+collectedAt: 2027-01-01T07:22:40Z
 loc:
   Json:
     code: 592425
@@ -235,10 +235,10 @@ total:
   blanks: 27241
   files: 2096
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/anchore/syft
-  commit: 83a542ed8da49fcbbba3cc48e11074b1d583c826
+  commit: 27ab970e6e46037d4802438d82b2a22d2e7d594b
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -248,10 +248,6 @@ checks:
     score: 10
     reason: all changesets reviewed
     details: null
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Security-Policy
     score: 10
     reason: security policy file detected
@@ -260,40 +256,44 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
-  - name: Maintained
-    score: 10
-    reason: 30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10
-    details: null
   - name: Token-Permissions
     score: 10
     reason: GitHub workflow tokens follow principle of least privilege
     details:
-      - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/codeql.yaml:18'
       - 'Info: jobLevel ''packages'' permission set to ''read'': .github/workflows/codeql.yaml:19'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql.yaml:20'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql.yaml:21'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yaml:34'
+      - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/codeql.yaml:18'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yaml:42'
       - 'Info: jobLevel ''checks'' permission set to ''read'': .github/workflows/release.yaml:43'
       - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yaml:74'
       - 'Warn: jobLevel ''packages'' permission set to ''write'': .github/workflows/release.yaml:75'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yaml:131'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yaml:34'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validate-github-actions.yaml:20'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:212'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:32'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:153'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:182'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:243'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:245'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:286'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:72'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:284'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:321'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:122'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:155'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:93'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:120'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:184'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:323'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:32'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/validations.yaml:214'
       - 'Info: found token with ''none'' permissions: .github/workflows/codeql.yaml:1'
       - 'Info: found token with ''none'' permissions: .github/workflows/release.yaml:1'
       - 'Info: found token with ''none'' permissions: .github/workflows/validate-github-actions.yaml:1'
@@ -306,17 +306,17 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: GoBuiltInFuzzer integration found: syft/pkg/cataloger/parsers_fuzz_test.go:119'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE:0'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: GoBuiltInFuzzer integration found: syft/pkg/cataloger/parsers_fuzz_test.go:120'
   - name: Branch-Protection
     score: 4
     reason: branch protection is not maximal on development and all release branches
@@ -335,16 +335,21 @@ checks:
     score: 10
     reason: 5 out of the last 5 releases have a total of 5 signed artifacts and 5 immutable releases.
     details:
+      - 'Info: signed release artifact: syft_1.58.0_checksums.txt.sigstore.json: https://github.com/anchore/syft/releases/tag/v1.58.0'
       - 'Info: signed release artifact: syft_1.57.2_checksums.txt.sigstore.json: https://github.com/anchore/syft/releases/tag/v1.57.2'
       - 'Info: signed release artifact: syft_1.57.1_checksums.txt.sigstore.json: https://github.com/anchore/syft/releases/tag/v1.57.1'
       - 'Info: signed release artifact: syft_1.57.0_checksums.txt.sigstore.json: https://github.com/anchore/syft/releases/tag/v1.57.0'
       - 'Info: signed release artifact: syft_1.56.0_checksums.txt.sigstore.json: https://github.com/anchore/syft/releases/tag/v1.56.0'
-      - 'Info: signed release artifact: syft_1.55.0_checksums.txt.sigstore.json: https://github.com/anchore/syft/releases/tag/v1.55.0'
+      - 'Info: immutable release: v1.58.0: https://api.github.com/repos/anchore/syft/releases/485359994'
       - 'Info: immutable release: v1.57.2: https://api.github.com/repos/anchore/syft/releases/447546201'
       - 'Info: immutable release: v1.57.1: https://api.github.com/repos/anchore/syft/releases/439245901'
       - 'Info: immutable release: v1.57.0: https://api.github.com/repos/anchore/syft/releases/435716774'
       - 'Info: immutable release: v1.56.0: https://api.github.com/repos/anchore/syft/releases/431720418'
-      - 'Info: immutable release: v1.55.0: https://api.github.com/repos/anchore/syft/releases/417638733'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: all commits (30) are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 6
     reason: dependency not pinned by hash detected -- score normalized to 6
@@ -359,9 +364,4 @@ checks:
       - 'Info:  18 out of  18 GitHub-owned GitHubAction dependencies pinned'
       - 'Info:  13 out of  13 third-party GitHubAction dependencies pinned'
       - 'Info:   1 out of   8 containerImage dependencies pinned'
-  - name: SAST
-    score: 10
-    reason: SAST tool is run on all commits
-    details:
-      - 'Info: all commits (30) are checked with a SAST tool'
 ---

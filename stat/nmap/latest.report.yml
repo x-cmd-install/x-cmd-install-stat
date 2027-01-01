@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-31T07:28:19Z
+  collectedAt: 2027-01-01T07:41:14Z
 timeline:
   created: 2012-03-09
   lastCommit: 2026-12-27
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 14410
+  star: 14414
   watcher: 471
-  fork: 3072
+  fork: 3073
   release: 0
   contributor: 9
-  pullRequest: 1158
-  issue: 2140
+  pullRequest: 1159
+  issue: 2141
 language:
   C: 11077757
   Lua: 8383059
@@ -54,63 +54,63 @@ language:
 totalBytes: 30952926
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 0
     mergedPR: 0
     openPR: 17
-    closedIssue: 10
-    openIssue: 6
+    closedIssue: 9
+    openIssue: 7
     commit: 0
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
-    openPR: 31
-    closedIssue: 32
-    openIssue: 7
+    openPR: 30
+    closedIssue: 31
+    openIssue: 8
     commit: 6
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
-    openPR: 52
-    closedIssue: 60
-    openIssue: 13
+    openPR: 53
+    closedIssue: 59
+    openIssue: 14
     commit: 32
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 0
     mergedPR: 0
-    openPR: 82
-    closedIssue: 120
-    openIssue: 18
+    openPR: 83
+    closedIssue: 119
+    openIssue: 19
     commit: 233
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 0
     mergedPR: 0
-    openPR: 116
+    openPR: 117
     closedIssue: 173
     openIssue: 31
     commit: 466
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 0
     mergedPR: 0
-    openPR: 146
+    openPR: 147
     closedIssue: 286
-    openIssue: 78
+    openIssue: 79
     commit: 759
 total:
   release: 0
   mergedPR: 1
-  openPR: 377
+  openPR: 378
   closedIssue: 1774
-  openIssue: 366
+  openIssue: 367
   commit: 13907
 ---
 path: /home/runner/.x-repo/github.com/nmap/nmap
-collectedAt: 2026-12-31T07:28:43Z
+collectedAt: 2027-01-01T07:41:54Z
 loc:
   C:
     code: 175270
@@ -323,25 +323,15 @@ total:
   blanks: 97132
   files: 1574
 ---
-date: "2026-11-23"
+date: "2026-12-28"
 repo:
   name: github.com/nmap/nmap
-  commit: d058258800453124b3fa28eb2d8c6246c5f40a32
+  commit: 8a229adbab13afbcbc0ccdc3d67091392ae92031
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
 score: 4.2
 checks:
-  - name: Token-Permissions
-    score: 0
-    reason: detected GitHub workflow tokens with excessive permissions
-    details:
-      - 'Warn: no topLevel permission defined: .github/workflows/build.yml:1'
-      - 'Info: no jobLevel write permissions found'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: Code-Review
     score: 0
     reason: Found 0/30 approved changesets -- score normalized to 0
@@ -354,6 +344,16 @@ checks:
   - name: Maintained
     score: 10
     reason: 30 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Warn: no topLevel permission defined: .github/workflows/build.yml:1'
+      - 'Info: no jobLevel write permissions found'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: SAST
     score: 0
@@ -378,6 +378,10 @@ checks:
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
       - 'Warn: no security file to analyze'
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
+    details: null
   - name: License
     score: 9
     reason: license file detected
@@ -388,25 +392,21 @@ checks:
     score: 10
     reason: project is fuzzed
     details:
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_PacketParser.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_dns_packet_parseFromBuffer.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_gettcpopt_ts.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_hexutils.cc:9'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_ippackethdrinfo.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_traceroute_decode_reply.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_validatepkt.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_PacketParser.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_dns_packet_parseFromBuffer.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_gettcpopt_ts.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_hexutils.cc:9'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_ippackethdrinfo.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_traceroute_decode_reply.cc:8'
+      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_validatepkt.cc:8'
       - 'Info: CLibFuzzer integration found: ncat/fuzz/fuzz_http.c:7'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_PacketParser.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_dns_packet_parseFromBuffer.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_gettcpopt_ts.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_hexutils.cc:9'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_ippackethdrinfo.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_traceroute_decode_reply.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_validatepkt.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_PacketParser.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_dns_packet_parseFromBuffer.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_gettcpopt_ts.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_hexutils.cc:9'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_ippackethdrinfo.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_traceroute_decode_reply.cc:8'
-      - 'Info: CppLibFuzzer integration found: fuzz/fuzz_validatepkt.cc:8'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
   - name: Branch-Protection
     score: 0
     reason: branch protection not enabled on development/release branches

@@ -7,7 +7,7 @@ about:
   latestVersion: "release-1.12.2"
   latestRelease: "release-1.12.2"
   latestPrerelease: "release-1.10.0-rc2"
-  collectedAt: 2026-12-31T07:12:00Z
+  collectedAt: 2027-01-01T07:31:18Z
 timeline:
   created: 2009-05-21
   lastCommit: 2026-12-28
@@ -45,15 +45,15 @@ language:
 totalBytes: 10085520
 recent:
   last30d:
-    since: 2026-12-01
+    since: 2026-12-02
     release: 0
-    mergedPR: 30
+    mergedPR: 29
     openPR: 23
     closedIssue: 0
     openIssue: 0
     commit: 31
   last60d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 61
     openPR: 27
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 104
   last90d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 85
     openPR: 39
@@ -69,29 +69,29 @@ recent:
     openIssue: 0
     commit: 105
   last180d:
-    since: 2026-07-04
+    since: 2026-07-05
     release: 1
-    mergedPR: 161
+    mergedPR: 160
     openPR: 81
     closedIssue: 0
     openIssue: 0
     commit: 166
   last360d:
-    since: 2026-01-05
+    since: 2026-01-06
     release: 1
-    mergedPR: 336
+    mergedPR: 335
     openPR: 103
     closedIssue: 0
     openIssue: 0
     commit: 335
   last720d:
-    since: 2025-01-10
+    since: 2025-01-11
     release: 1
     mergedPR: 592
     openPR: 119
     closedIssue: 0
     openIssue: 0
-    commit: 624
+    commit: 617
 total:
   release: 23
   mergedPR: 3023
@@ -101,7 +101,7 @@ total:
   commit: 5216
 ---
 path: /home/runner/.x-repo/github.com/apache/avro
-collectedAt: 2026-12-31T07:12:11Z
+collectedAt: 2027-01-01T07:31:30Z
 loc:
   Java:
     code: 98503
@@ -294,10 +294,10 @@ total:
   blanks: 45341
   files: 1778
 ---
-date: "2026-11-30"
+date: "2026-12-28"
 repo:
   name: github.com/apache/avro
-  commit: 9569bfb5c26a05c4107735462af9e0b63b6c57fc
+  commit: 77ec2c4e7fbc503bc489e692c639f568618f26a2
 scorecard:
   version: v5.7.0
   commit: d7552fb3cdc05e9f6426177d3328887304fce554
@@ -314,6 +314,10 @@ checks:
   - name: Dangerous-Workflow
     score: 10
     reason: no dangerous workflow patterns detected
+    details: null
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
     details: null
   - name: Token-Permissions
     score: 0
@@ -346,21 +350,17 @@ checks:
     score: 0
     reason: no effort to earn an OpenSSF best practices badge detected
     details: null
-  - name: Binary-Artifacts
-    score: 10
-    reason: no binaries found in the repo
-    details: null
-  - name: Fuzzing
-    score: 10
-    reason: project is fuzzed
-    details:
-      - 'Info: OSSFuzz integration found'
   - name: License
     score: 10
     reason: license file detected
     details:
       - 'Info: project has a license file: LICENSE.txt:0'
       - 'Info: FSF or OSI recognized license: Apache License 2.0: LICENSE.txt:0'
+  - name: Fuzzing
+    score: 10
+    reason: project is fuzzed
+    details:
+      - 'Info: OSSFuzz integration found'
   - name: Signed-Releases
     score: -1
     reason: no releases found
@@ -378,6 +378,15 @@ checks:
     reason: packaging workflow detected
     details:
       - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/java-publish-snapshot.yml:33'
+  - name: SAST
+    score: 9
+    reason: SAST tool detected but not run on all commits
+    details:
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Warn: 23 commits out of 30 are checked with a SAST tool'
   - name: Branch-Protection
     score: 1
     reason: branch protection is not maximal on development and all release branches
@@ -390,15 +399,6 @@ checks:
       - 'Warn: codeowners review is not required on branch ''main'''
       - 'Warn: no status checks found to merge onto branch ''main'''
       - 'Warn: PRs are not required to make changes on branch ''main''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
-  - name: SAST
-    score: 9
-    reason: SAST tool detected but not run on all commits
-    details:
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Info: SAST configuration detected: CodeQL'
-      - 'Warn: 27 commits out of 30 are checked with a SAST tool'
   - name: Pinned-Dependencies
     score: 2
     reason: dependency not pinned by hash detected -- score normalized to 2
@@ -483,13 +483,13 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-java.yml:47: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-java.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-java.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-java.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-java.yml:58: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-java.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:79: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:81: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:85: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:93: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:50: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
-      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-js.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-js.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-perl.yml:46: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-perl.yml/main?enable=pin'
       - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/test-lang-perl.yml:48: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-perl.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-perl.yml:84: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-perl.yml/main?enable=pin'
@@ -519,7 +519,7 @@ checks:
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-ruby.yml:102: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-ruby.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-ruby.yml:113: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-ruby.yml/main?enable=pin'
       - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/test-lang-ruby.yml:121: update your workflow using https://app.stepsecurity.io/secureworkflow/apache/avro/test-lang-ruby.yml/main?enable=pin'
-      - 'Warn: containerImage not pinned by hash: share/docker/Dockerfile:22: pin your Docker image by updating ubuntu:24.04 to ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b'
+      - 'Warn: containerImage not pinned by hash: share/docker/Dockerfile:22: pin your Docker image by updating ubuntu:24.04 to ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09'
       - 'Warn: downloadThenRun not pinned by hash: share/docker/Dockerfile:102-108'
       - 'Warn: npmCommand not pinned by hash: share/docker/Dockerfile:102-108'
       - 'Warn: npmCommand not pinned by hash: share/docker/Dockerfile:102-108'
